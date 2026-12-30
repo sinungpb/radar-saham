@@ -1,7 +1,7 @@
 {
  "tanggal": "2026-12-30",
  "tanggal_teks": "30 Des 2026",
- "dibuat": "2026-12-30T20:29+07:00",
+ "dibuat": "2026-12-30T20:44+07:00",
  "pasar": {
   "ihsg": 5151.48877,
   "ubah": 0.006032,
@@ -35,7 +35,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 49,
+    "skor": 64,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -49,8 +49,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -73,16 +73,17 @@
      "PBV historis": 10550,
      "ROE terhadap biaya modal": 22525
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 40,
+    "skor": 60,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 42%, 12 bulan 13%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -105,8 +106,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.421339,
+    "kuartal": "Q2 2026",
     "masuk": [
      8600,
      8600
@@ -129,7 +130,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 85,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -143,8 +144,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -167,16 +168,17 @@
      "PBV historis": 2440,
      "ROE terhadap biaya modal": 1985
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 15%, 12 bulan 42%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -199,8 +201,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.152232,
+    "kuartal": "Q2 2026",
     "masuk": [
      955,
      955
@@ -223,7 +225,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 29,
+    "skor": 44,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -237,8 +239,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -261,16 +263,17 @@
      "PBV historis": 2630,
      "ROE terhadap biaya modal": 8050
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 40,
+    "skor": 60,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 84%, 12 bulan 48%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -293,8 +296,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.844676,
+    "kuartal": "Q2 2026",
     "masuk": [
      2260,
      2260
@@ -314,8 +317,8 @@
    "ubah": 0.016129,
    "peringatan": [],
    "panjang": {
-    "status": "data kurang",
-    "skor": 49,
+    "status": "pantau",
+    "skor": 64,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -329,8 +332,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -343,7 +346,7 @@
       "lolos": false
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 1310,
     "diskon": 0.040003,
@@ -353,16 +356,17 @@
      "PBV historis": 1450,
      "ROE terhadap biaya modal": 1310
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 26%, 12 bulan 23%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -385,8 +389,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.259305,
+    "kuartal": "Q2 2026",
     "masuk": [
      1225,
      1260
@@ -423,8 +427,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "1 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -447,16 +451,17 @@
      "PBV historis": 10675,
      "ROE terhadap biaya modal": 1650
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 3492%, 12 bulan 422%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -479,8 +484,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 34.921864,
+    "kuartal": "Q2 2026",
     "masuk": [
      3190,
      3190
@@ -500,8 +505,8 @@
    "ubah": 0.0,
    "peringatan": [],
    "panjang": {
-    "status": "data kurang",
-    "skor": 85,
+    "status": "lolos",
+    "skor": 100,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -515,8 +520,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -529,7 +534,7 @@
       "lolos": true
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 2120,
     "diskon": 0.504375,
@@ -539,16 +544,17 @@
      "PBV historis": 3450,
      "ROE terhadap biaya modal": 925
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 5%, 12 bulan 3%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -571,8 +577,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.045004,
+    "kuartal": "Q2 2026",
     "masuk": [
      1040,
      1055
@@ -594,8 +600,8 @@
     "sudah 11% di bawah puncak 20 hari"
    ],
    "panjang": {
-    "status": "data kurang",
-    "skor": 45,
+    "status": "pantau",
+    "skor": 60,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -609,8 +615,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -623,7 +629,7 @@
       "lolos": false
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 2120,
     "diskon": -0.177737,
@@ -633,6 +639,7 @@
      "PBV historis": 2590,
      "ROE terhadap biaya modal": 1850
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
@@ -641,7 +648,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "16%",
+      "nilai": "Q2 2026 16%",
       "lolos": true
      },
      {
@@ -666,7 +673,7 @@
      }
     ],
     "yoy": 0.162414,
-    "kuartal": "2026-06-30",
+    "kuartal": "Q2 2026",
     "masuk": [
      2500,
      2500
@@ -687,7 +694,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 51,
+    "skor": 66,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -701,8 +708,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -725,16 +732,17 @@
      "PBV historis": 6975,
      "ROE terhadap biaya modal": 7925
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
-    "status": "data kurang",
+    "status": "gugur",
     "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -22%, 12 bulan -9%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -757,8 +765,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.221368,
+    "kuartal": "Q2 2026",
     "masuk": [
      5525,
      5525
@@ -812,6 +820,7 @@
      "PBV historis": 10725,
      "ROE terhadap biaya modal": 4310
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
@@ -820,8 +829,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -0%, 12 bulan 3%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -844,8 +853,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.001342,
+    "kuartal": "Q2 2026",
     "masuk": [
      5925,
      6050
@@ -901,16 +910,17 @@
      "PBV historis": 5300,
      "ROE terhadap biaya modal": 4600
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 8%, 12 bulan 5%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -933,8 +943,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.080938,
+    "kuartal": "Q2 2026",
     "masuk": [
      3300,
      3300
@@ -988,16 +998,17 @@
      "PBV historis": 4980,
      "ROE terhadap biaya modal": 3700
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 22%, 12 bulan 12%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -1020,8 +1031,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.21972,
+    "kuartal": "Q2 2026",
     "masuk": [
      3000,
      3060
@@ -1077,6 +1088,7 @@
      "PBV historis": 1395,
      "ROE terhadap biaya modal": 1850
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
@@ -1085,7 +1097,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "61%",
+      "nilai": "Q2 2026 61%",
       "lolos": true
      },
      {
@@ -1110,7 +1122,7 @@
      }
     ],
     "yoy": 0.612392,
-    "kuartal": "2026-06-30",
+    "kuartal": "Q2 2026",
     "masuk": [
      900,
      900
@@ -1164,16 +1176,17 @@
      "PBV historis": 6350,
      "ROE terhadap biaya modal": 5675
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 33%, 12 bulan 14%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -1196,8 +1209,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.334911,
+    "kuartal": "Q2 2026",
     "masuk": [
      3950,
      4040
@@ -1234,8 +1247,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "2 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1258,6 +1271,7 @@
      "PBV historis": 1935,
      "ROE terhadap biaya modal": 103
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
@@ -1266,8 +1280,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -81%, 12 bulan -72%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -1290,8 +1304,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.809021,
+    "kuartal": "Q2 2026",
     "masuk": [
      655,
      655
@@ -1328,8 +1342,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "1 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1352,6 +1366,7 @@
      "PBV historis": 170,
      "ROE terhadap biaya modal": 60
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
@@ -1360,7 +1375,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "1266%",
+      "nilai": "Q2 2026 1266%",
       "lolos": true
      },
      {
@@ -1385,7 +1400,7 @@
      }
     ],
     "yoy": 12.66219,
-    "kuartal": "2026-06-30",
+    "kuartal": "Q2 2026",
     "masuk": [
      120,
      120
@@ -1407,8 +1422,8 @@
     "sudah 12% di bawah puncak 20 hari"
    ],
    "panjang": {
-    "status": "data kurang",
-    "skor": 85,
+    "status": "lolos",
+    "skor": 100,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1422,8 +1437,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1436,7 +1451,7 @@
       "lolos": true
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 6225,
     "diskon": 0.658798,
@@ -1446,16 +1461,17 @@
      "PBV historis": 6225,
      "ROE terhadap biaya modal": 1975
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 211%, 12 bulan 32%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -1478,8 +1494,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 2.110956,
+    "kuartal": "Q2 2026",
     "masuk": [
      2130,
      2130
@@ -1516,8 +1532,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "0 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1540,6 +1556,7 @@
      "PBV historis": 13100,
      "ROE terhadap biaya modal": 129
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
@@ -1548,8 +1565,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 5842%, 12 bulan -29%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -1572,8 +1589,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 58.417722,
+    "kuartal": "Q2 2026",
     "masuk": [
      334,
      334
@@ -1596,7 +1613,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 30,
+    "skor": 45,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1610,8 +1627,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1634,6 +1651,7 @@
      "PBV historis": 131,
      "ROE terhadap biaya modal": 168
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
@@ -1642,7 +1660,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "123%",
+      "nilai": "Q3 2026 123%",
       "lolos": true
      },
      {
@@ -1667,7 +1685,7 @@
      }
     ],
     "yoy": 1.232088,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      214,
      214
@@ -1690,7 +1708,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 45,
+    "skor": 60,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1704,8 +1722,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1728,6 +1746,7 @@
      "PBV historis": 860,
      "ROE terhadap biaya modal": 326
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
@@ -1736,8 +1755,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -97%, 12 bulan -99%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -1760,8 +1779,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.97422,
+    "kuartal": "Q2 2026",
     "masuk": [
      228,
      228
@@ -1783,8 +1802,8 @@
     "sudah 13% di bawah puncak 20 hari"
    ],
    "panjang": {
-    "status": "data kurang",
-    "skor": 67,
+    "status": "pantau",
+    "skor": 82,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1798,8 +1817,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1812,7 +1831,7 @@
       "lolos": false
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 605,
     "diskon": 0.216544,
@@ -1822,6 +1841,7 @@
      "PBV historis": 535,
      "ROE terhadap biaya modal": 630
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
@@ -1830,8 +1850,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -9%, 12 bulan 25%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -1854,8 +1874,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.092415,
+    "kuartal": "Q2 2026",
     "masuk": [
      474,
      474
@@ -1878,7 +1898,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 85,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1892,8 +1912,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1916,16 +1936,17 @@
      "PBV historis": 870,
      "ROE terhadap biaya modal": 725
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 70%, 12 bulan 74%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -1948,8 +1969,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.700201,
+    "kuartal": "Q2 2026",
     "masuk": [
      464,
      464
@@ -1970,7 +1991,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 0,
+    "skor": 15,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1984,8 +2005,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2006,6 +2027,7 @@
     "rinci_nilai": {
      "PBV historis": 1720
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
@@ -2014,7 +2036,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "56%",
+      "nilai": "Q3 2026 56%",
       "lolos": false
      },
      {
@@ -2039,7 +2061,7 @@
      }
     ],
     "yoy": 0.560213,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      1835,
      1885
@@ -2060,7 +2082,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 55,
+    "skor": 70,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2074,8 +2096,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2097,16 +2119,17 @@
      "PER historis": 38450,
      "PBV historis": 17525
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 11194%, 12 bulan 219%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -2129,8 +2152,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 111.940544,
+    "kuartal": "Q2 2026",
     "masuk": [
      16900,
      16900
@@ -2165,8 +2188,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "1 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2187,16 +2210,17 @@
     "rinci_nilai": {
      "PBV historis": 68
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 218%, 12 bulan 164%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -2219,8 +2243,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 2.178179,
+    "kuartal": "Q2 2026",
     "masuk": [
      25,
      25
@@ -2257,8 +2281,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "1 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2281,6 +2305,7 @@
      "PBV historis": 645,
      "ROE terhadap biaya modal": 1590
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
@@ -2289,7 +2314,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "-12%",
+      "nilai": "Q3 2026 -12%",
       "lolos": false
      },
      {
@@ -2314,7 +2339,7 @@
      }
     ],
     "yoy": -0.124951,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      1305,
      1305
@@ -2335,7 +2360,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 85,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2349,8 +2374,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2373,16 +2398,17 @@
      "PBV historis": 14125,
      "ROE terhadap biaya modal": 6400
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
-    "status": "data kurang",
+    "status": "gugur",
     "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -61%, 12 bulan -10%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -2405,8 +2431,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.608026,
+    "kuartal": "Q2 2026",
     "masuk": [
      6975,
      6975
@@ -2429,7 +2455,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 53,
+    "skor": 68,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2443,8 +2469,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2467,16 +2493,17 @@
      "PBV historis": 5725,
      "ROE terhadap biaya modal": 635
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 871%, 12 bulan 124%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -2499,8 +2526,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 8.709971,
+    "kuartal": "Q2 2026",
     "masuk": [
      3540,
      3540
@@ -2521,7 +2548,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 50,
+    "skor": 65,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2535,8 +2562,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2559,16 +2586,17 @@
      "PBV historis": 9050,
      "ROE terhadap biaya modal": 9500
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
-    "status": "data kurang",
+    "status": "gugur",
     "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -43%, 12 bulan -0%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -2591,8 +2619,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.432907,
+    "kuartal": "Q2 2026",
     "masuk": [
      7275,
      7275
@@ -2629,8 +2657,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "1 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2653,16 +2681,17 @@
      "PBV historis": 2120,
      "ROE terhadap biaya modal": 3920
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 584%, 12 bulan 327%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -2685,8 +2714,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 5.842839,
+    "kuartal": "Q2 2026",
     "masuk": [
      1260,
      1260
@@ -2709,7 +2738,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 55,
+    "skor": 70,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2723,8 +2752,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2747,6 +2776,7 @@
      "PBV historis": 11050,
      "ROE terhadap biaya modal": 11825
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
@@ -2755,7 +2785,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "-46%",
+      "nilai": "Q3 2026 -46%",
       "lolos": false
      },
      {
@@ -2780,7 +2810,7 @@
      }
     ],
     "yoy": -0.460955,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      5700,
      5700
@@ -2803,7 +2833,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 85,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2817,8 +2847,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2841,16 +2871,17 @@
      "PBV historis": 5475,
      "ROE terhadap biaya modal": 1500
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 175%, 12 bulan 24%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -2873,8 +2904,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 1.75098,
+    "kuartal": "Q2 2026",
     "masuk": [
      1390,
      1390
@@ -2895,7 +2926,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 41,
+    "skor": 56,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2909,8 +2940,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2933,6 +2964,7 @@
      "PBV historis": 33175,
      "ROE terhadap biaya modal": 82000
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
@@ -2941,7 +2973,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "44%",
+      "nilai": "Q3 2026 44%",
       "lolos": true
      },
      {
@@ -2966,7 +2998,7 @@
      }
     ],
     "yoy": 0.437386,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      24675,
      24675
@@ -2988,8 +3020,8 @@
     "sudah 18% di bawah puncak 20 hari"
    ],
    "panjang": {
-    "status": "data kurang",
-    "skor": 85,
+    "status": "lolos",
+    "skor": 100,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3003,8 +3035,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3017,7 +3049,7 @@
       "lolos": true
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 2420,
     "diskon": 0.488104,
@@ -3027,16 +3059,17 @@
      "PBV historis": 2420,
      "ROE terhadap biaya modal": 2240
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 19%, 12 bulan 20%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -3059,8 +3092,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.185591,
+    "kuartal": "Q2 2026",
     "masuk": [
      1240,
      1240
@@ -3082,8 +3115,8 @@
     "tembus ke bawah MA20"
    ],
    "panjang": {
-    "status": "data kurang",
-    "skor": 85,
+    "status": "lolos",
+    "skor": 100,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3097,8 +3130,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3111,7 +3144,7 @@
       "lolos": true
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 1725,
     "diskon": 0.55142,
@@ -3121,16 +3154,17 @@
      "PBV historis": 1725,
      "ROE terhadap biaya modal": 680
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
-    "status": "data kurang",
+    "status": "gugur",
     "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -1%, 12 bulan 3%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -3153,8 +3187,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.008495,
+    "kuartal": "Q2 2026",
     "masuk": [
      775,
      775
@@ -3191,8 +3225,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "2 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3214,6 +3248,7 @@
      "PER historis": 87,
      "PBV historis": 650
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
@@ -3222,7 +3257,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "163%",
+      "nilai": "Q2 2026 163%",
       "lolos": true
      },
      {
@@ -3247,7 +3282,7 @@
      }
     ],
     "yoy": 1.629958,
-    "kuartal": "2026-06-30",
+    "kuartal": "Q2 2026",
     "masuk": [
      348,
      348
@@ -3270,7 +3305,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 15,
+    "skor": 30,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3284,8 +3319,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3306,6 +3341,7 @@
     "rinci_nilai": {
      "PBV historis": 2800
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
@@ -3314,7 +3350,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "393%",
+      "nilai": "Q3 2026 393%",
       "lolos": true
      },
      {
@@ -3339,7 +3375,7 @@
      }
     ],
     "yoy": 3.930906,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      1650,
      1650
@@ -3362,7 +3398,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 32,
+    "skor": 47,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3376,8 +3412,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3400,6 +3436,7 @@
      "PBV historis": 1595,
      "ROE terhadap biaya modal": 2780
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
@@ -3408,7 +3445,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "282%",
+      "nilai": "Q1 2026 282%",
       "lolos": true
      },
      {
@@ -3433,7 +3470,7 @@
      }
     ],
     "yoy": 2.823402,
-    "kuartal": "2026-03-31",
+    "kuartal": "Q1 2026",
     "masuk": [
      1090,
      1090
@@ -3454,7 +3491,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 16,
+    "skor": 31,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3468,8 +3505,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3492,16 +3529,17 @@
      "PBV historis": 2010,
      "ROE terhadap biaya modal": 1530
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
-    "status": "data kurang",
-    "skor": 80,
+    "status": "lolos",
+    "skor": 100,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 36%, 12 bulan 26%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -3524,8 +3562,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 0.357051,
+    "kuartal": "Q2 2026",
     "masuk": [
      1570,
      1570
@@ -3548,7 +3586,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 43,
+    "skor": 58,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3562,8 +3600,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3586,16 +3624,17 @@
      "PBV historis": 3190,
      "ROE terhadap biaya modal": 5875
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 80,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 319%, 12 bulan 103%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -3618,8 +3657,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 3.185352,
+    "kuartal": "Q2 2026",
     "masuk": [
      2780,
      2780
@@ -3640,7 +3679,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 53,
+    "skor": 68,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3654,8 +3693,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3678,6 +3717,7 @@
      "PBV historis": 498,
      "ROE terhadap biaya modal": 306
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
@@ -3686,8 +3726,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -26%, 12 bulan -14%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -3710,8 +3750,8 @@
       "lolos": false
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.26144,
+    "kuartal": "Q2 2026",
     "masuk": [
      312,
      316
@@ -3734,7 +3774,7 @@
    ],
    "panjang": {
     "status": "gugur",
-    "skor": 55,
+    "skor": 70,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3748,8 +3788,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3771,16 +3811,17 @@
      "PER historis": 2250,
      "PBV historis": 4910
     },
+    "taksiran_berjauhan": false,
     "siklikal": true
    },
    "menengah": {
     "status": "gugur",
-    "skor": 40,
+    "skor": 60,
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 5785%, 12 bulan 219%",
+      "lolos": true
      },
      {
       "nama": "PER di bawah median historis",
@@ -3803,8 +3844,8 @@
       "lolos": false
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": 57.846272,
+    "kuartal": "Q2 2026",
     "masuk": [
      1350,
      1350
@@ -3825,7 +3866,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 39,
+    "skor": 54,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3839,8 +3880,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3863,6 +3904,7 @@
      "PBV historis": 3420,
      "ROE terhadap biaya modal": 1710
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
@@ -3871,7 +3913,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "-21%",
+      "nilai": "Q3 2026 -21%",
       "lolos": false
      },
      {
@@ -3896,7 +3938,7 @@
      }
     ],
     "yoy": -0.205032,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      2130,
      2170
@@ -3917,7 +3959,7 @@
    "peringatan": [],
    "panjang": {
     "status": "gugur",
-    "skor": 37,
+    "skor": 52,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3931,8 +3973,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3955,6 +3997,7 @@
      "PBV historis": 30525,
      "ROE terhadap biaya modal": 60125
     },
+    "taksiran_berjauhan": true,
     "siklikal": true
    },
    "menengah": {
@@ -3963,8 +4006,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -94%, 12 bulan -47%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -3987,8 +4030,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.936567,
+    "kuartal": "Q2 2026",
     "masuk": [
      23750,
      23750
@@ -4010,8 +4053,8 @@
     "sudah 15% di bawah puncak 20 hari"
    ],
    "panjang": {
-    "status": "data kurang",
-    "skor": 85,
+    "status": "lolos",
+    "skor": 100,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -4025,8 +4068,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "3 dari 3 tahun",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -4039,7 +4082,7 @@
       "lolos": true
      }
     ],
-    "sehat": false,
+    "sehat": true,
     "bank": false,
     "nilai_wajar": 4050,
     "diskon": 0.652467,
@@ -4049,6 +4092,7 @@
      "PBV historis": 4050,
      "ROE terhadap biaya modal": 276
     },
+    "taksiran_berjauhan": true,
     "siklikal": false
    },
    "menengah": {
@@ -4057,8 +4101,8 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "tidak ada data",
-      "lolos": null
+      "nilai": "Q2 2026 -10%, 12 bulan 11%",
+      "lolos": false
      },
      {
       "nama": "PER di bawah median historis",
@@ -4081,8 +4125,8 @@
       "lolos": true
      }
     ],
-    "yoy": null,
-    "kuartal": null,
+    "yoy": -0.097038,
+    "kuartal": "Q2 2026",
     "masuk": [
      1410,
      1410
@@ -4119,8 +4163,8 @@
      },
      {
       "nama": "Kas operasi positif 3 tahun",
-      "nilai": "0 dari 0 tahun",
-      "lolos": null
+      "nilai": "2 dari 3 tahun",
+      "lolos": false
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -4143,6 +4187,7 @@
      "PBV historis": 1455,
      "ROE terhadap biaya modal": 1355
     },
+    "taksiran_berjauhan": false,
     "siklikal": false
    },
    "menengah": {
@@ -4151,7 +4196,7 @@
     "syarat": [
      {
       "nama": "Laba kuartal naik dari tahun lalu",
-      "nilai": "357%",
+      "nilai": "Q3 2026 357%",
       "lolos": true
      },
      {
@@ -4176,7 +4221,7 @@
      }
     ],
     "yoy": 3.570026,
-    "kuartal": "2026-09-30",
+    "kuartal": "Q3 2026",
     "masuk": [
      690,
      690
