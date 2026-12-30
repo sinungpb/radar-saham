@@ -3,6 +3,7 @@ import math
 import os
 import sys
 import time
+import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -152,9 +153,7 @@ if __name__ == "__main__":
     try:
         jalan(paksa=os.environ.get("PAKSA") == "ya")
     except Exception as e:
-        print(f"GAGAL: {e}")
-        try:
-            kirim_telegram.kirim("Radar Saham gagal memperbarui data hari ini. Rekomendasi di web app masih yang lama. Cek tab Actions di GitHub.")
-        except RuntimeError as t:
-            print(t)
+        traceback.print_exc()
+        print(f"::error title=Analisa gagal::{type(e).__name__}: {e}")
+        kirim_telegram.kirim("Radar Saham gagal memperbarui data hari ini. Rekomendasi di web app masih yang lama. Cek tab Actions di GitHub.")
         sys.exit(1)

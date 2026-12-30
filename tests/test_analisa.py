@@ -182,3 +182,26 @@ def test_token_tidak_bocor(monkeypatch):
     with pytest.raises(RuntimeError) as x:
         kirim_telegram._panggil("getMe")
     assert "RAHASIA123" not in str(x.value)
+
+
+@pytest.mark.parametrize("chat,tolak,pesan_masuk,isi_log,terkirim_ke", [
+    ("", None, [555], "belum diisi. Chat ID yang benar sudah dikirim oleh bot @ujibot", [555]),
+    ("", None, [], "Kirim halo ke @ujibot", []),
+    ("@ujibot", None, [555], "harus angka", [555]),
+    ("99", None, [555], "nomor bot", [555]),
+    ("777", "Bad Request: chat not found", [555], "chat not found", [555]),
+    ("777", "Bad Request: can't parse entities", [555], "can't parse", []),
+    ("555", None, [555], "Pesan terkirim", [555]),
+])
+def test_kirim_tidak_pernah_menggagalkan(monkeypatch, capsys, chat, tolak, pesan_masuk, isi_log, terkirim_ke):
+    monkeypatch.setenv("TELEGRAM_TOKEN", "99:RAHASIA"); monkeypatch.setenv("TELEGRAM_CHAT_ID", chat)
+    ke = []
+    def palsu(metode, **isi):
+        if metode == "getMe": return {"username": "ujibot"}
+        if metode == "getUpdates": return [{"message": {"chat": {"id": i}}} for i in pesan_masuk] + [{"my_chat_member": {}}]
+        if tolak and str(isi["chat_id"]) == chat: raise RuntimeError(f"Telegram menolak: {tolak}")
+        ke.append(isi["chat_id"] if isinstance(isi["chat_id"], int) else int(isi["chat_id"]))
+    monkeypatch.setattr(kirim_telegram, "_panggil", palsu)
+    assert kirim_telegram.kirim("halo") is (isi_log == "Pesan terkirim")
+    log = capsys.readouterr().out
+    assert isi_log in log and "RAHASIA" not in log and ke == terkirim_ke

@@ -18,22 +18,49 @@ def _panggil(metode, **isi):
     return j["result"]
 
 
+def _catat(jenis, teks):
+    """Tampil di halaman ringkasan Actions, jadi tidak perlu membuka log."""
+    print(f"::{jenis} title=Telegram::{teks}")
+
+
+def _balas_chat_id(bot):
+    ids = {u["message"]["chat"]["id"] for u in _panggil("getUpdates") if "message" in u}
+    for i in ids:
+        _panggil("sendMessage", chat_id=i, text=f"Chat ID Anda: {i}\nSimpan angka ini di GitHub Secrets dengan nama TELEGRAM_CHAT_ID.")
+    return (f"Chat ID yang benar sudah dikirim oleh bot @{bot}. Simpan sebagai TELEGRAM_CHAT_ID." if ids else
+            f"Token ini milik bot @{bot}, dan belum ada pesan masuk ke bot itu. Kirim halo ke @{bot}, lalu jalankan lagi.")
+
+
 def kirim(teks):
-    """True bila terkirim. Bila Chat ID belum diisi, bot membalas dengan Chat ID pengirimnya."""
-    if not os.environ.get("TELEGRAM_TOKEN", "").strip():
-        print("TELEGRAM_TOKEN belum diisi, pesan tidak dikirim.")
+    """True bila terkirim. Gangguan Telegram tidak pernah menggagalkan analisa."""
+    token = os.environ.get("TELEGRAM_TOKEN", "").strip()
+    if not token:
+        _catat("warning", "TELEGRAM_TOKEN belum diisi, pesan tidak dikirim.")
         return False
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    if not chat:
-        ids = {u["message"]["chat"]["id"] for u in _panggil("getUpdates") if "message" in u}
-        for i in ids:
-            _panggil("sendMessage", chat_id=i, text=f"Chat ID Anda: {i}\nSimpan angka ini di GitHub Secrets dengan nama TELEGRAM_CHAT_ID.")
-        print("TELEGRAM_CHAT_ID belum diisi. " + ("Bot sudah membalas dengan Chat ID." if ids else
-              "Kirim pesan apa saja ke bot, lalu jalankan lagi."))
-        return False
-    _panggil("sendMessage", chat_id=chat, text=teks[:4000], parse_mode="HTML",
-             link_preview_options={"is_disabled": True})
-    return True
+    try:
+        bot = _panggil("getMe")["username"]
+        if not chat:
+            _catat("warning", "TELEGRAM_CHAT_ID belum diisi. " + _balas_chat_id(bot))
+            return False
+        if not chat.removeprefix("-").isdigit():
+            sebab = "isinya harus angka saja"
+        elif chat == token.split(":")[0]:
+            sebab = "yang diisi adalah nomor bot, bukan Chat ID Anda"
+        else:
+            try:
+                _panggil("sendMessage", chat_id=chat, text=teks[:4000], parse_mode="HTML",
+                         link_preview_options={"is_disabled": True})
+                print(f"Pesan terkirim lewat @{bot}.")
+                return True
+            except RuntimeError as e:
+                sebab = str(e)
+                if "chat" not in sebab.lower() and "blocked" not in sebab.lower():
+                    raise
+        _catat("error", f"TELEGRAM_CHAT_ID salah ({sebab}). " + _balas_chat_id(bot))
+    except RuntimeError as e:
+        _catat("error", f"{e}. " + ("Token salah, salin ulang dari BotFather." if "Unauthorized" in str(e) or "Not Found" in str(e) else ""))
+    return False
 
 
 def rp(x):
