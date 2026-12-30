@@ -1,0 +1,51 @@
+name: Analisa saham
+
+on:
+  schedule:
+    - cron: "17 11 * * 1-5"   # 18.17 WIB, Senin-Jumat
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: analisa
+  cancel-in-progress: false
+
+jobs:
+  analisa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.terbit.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Ambil data dan analisa
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PEGANGAN: ${{ secrets.PEGANGAN }}
+          URL_WEB: ${{ steps.pages.outputs.base_url }}
+          PAKSA: ${{ github.event_name == 'workflow_dispatch' && 'ya' || '' }}
+        run: python src/main.py
+      - name: Simpan hasil
+        run: |
+          git config user.name "radar-saham"
+          git config user.email "radar-saham@users.noreply.github.com"
+          git add web/data data
+          git diff --cached --quiet || (git commit -m "Perbarui data" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: terbit
+        uses: actions/deploy-pages@v4
