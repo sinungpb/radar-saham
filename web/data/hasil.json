@@ -1,0 +1,4198 @@
+{
+ "tanggal": "2026-12-30",
+ "tanggal_teks": "30 Des 2026",
+ "dibuat": "2026-12-30T20:29+07:00",
+ "pasar": {
+  "ihsg": 5151.48877,
+  "ubah": 0.006032,
+  "kondisi": "lemah"
+ },
+ "uji_harian": {
+  "transaksi": 279,
+  "batal": 26,
+  "persen_untung": 0.272401,
+  "rata_bersih": -0.010932,
+  "terburuk": -0.064192,
+  "kena_target": 0.086022,
+  "kena_cut_loss": 0.401434,
+  "dari": "2024-11-21",
+  "sampai": "2026-12-30"
+ },
+ "jejak": {
+  "transaksi": 0,
+  "batal": 0
+ },
+ "harian": [],
+ "saham": [
+  {
+   "kode": "AADI",
+   "nama": "PT Adaro Andalan Indonesia Tbk",
+   "sektor": "Energy",
+   "harga": 8600.0,
+   "ubah": 0.017751,
+   "peringatan": [
+    "sudah 21% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 49,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "23%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-31% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "19%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 10550,
+    "diskon": 0.185367,
+    "harga_masuk_maks": 7900,
+    "rinci_nilai": {
+     "PER historis": 7775,
+     "PBV historis": 10550,
+     "ROE terhadap biaya modal": 22525
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "4,2x vs median 3,8x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 10.075",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 34",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp127 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     8600,
+     8600
+    ],
+    "cut_loss": 8100,
+    "target": 9600
+   },
+   "per": 4.232417,
+   "pbv": 0.954411,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ADMR",
+   "nama": "PT Alamtri Minerals Indonesia Tbk",
+   "sektor": "Basic Materials",
+   "harga": 955.0,
+   "ubah": 0.0,
+   "peringatan": [
+    "sudah 22% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 70,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "22%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-7% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "52%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1985,
+    "diskon": 0.519838,
+    "harga_masuk_maks": 1490,
+    "rinci_nilai": {
+     "PER historis": 1800,
+     "PBV historis": 2440,
+     "ROE terhadap biaya modal": 1985
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "5,5x vs median 10,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.180",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 23",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp31 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     955,
+     955
+    ],
+    "cut_loss": 885,
+    "target": 1095
+   },
+   "per": 5.493813,
+   "pbv": 1.200405,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ADRO",
+   "nama": "PT Alamtri Resources Indonesia Tbk",
+   "sektor": "Energy",
+   "harga": 2260.0,
+   "ubah": 0.013453,
+   "peringatan": [
+    "sudah 13% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 29,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "13%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-44% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "14%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 2630,
+    "diskon": 0.141542,
+    "harga_masuk_maks": 1970,
+    "rinci_nilai": {
+     "PER historis": 1355,
+     "PBV historis": 2630,
+     "ROE terhadap biaya modal": 8050
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "5,3x vs median 3,2x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 2.400",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 37",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp91 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     2260,
+     2260
+    ],
+    "cut_loss": 2160,
+    "target": 2460
+   },
+   "per": 5.31516,
+   "pbv": 0.700031,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "AKRA",
+   "nama": "PT AKR Corporindo Tbk",
+   "sektor": "Energy",
+   "harga": 1260.0,
+   "ubah": 0.016129,
+   "peringatan": [],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 49,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "24%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "1% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "4%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1310,
+    "diskon": 0.040003,
+    "harga_masuk_maks": 980,
+    "rinci_nilai": {
+     "PER historis": 1265,
+     "PBV historis": 1450,
+     "ROE terhadap biaya modal": 1310
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "8,3x vs median 10,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.275",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 54",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp27 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1225,
+     1260
+    ],
+    "cut_loss": 1160,
+    "target": 1460
+   },
+   "per": 8.337261,
+   "pbv": 1.985455,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "AMMN",
+   "nama": "PT Amman Mineral Internasional Tbk",
+   "sektor": "Basic Materials",
+   "harga": 3190.0,
+   "ubah": -0.042042,
+   "peringatan": [
+    "sudah 15% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "21%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-39% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "10%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 3550,
+    "diskon": 0.103761,
+    "harga_masuk_maks": 2660,
+    "rinci_nilai": {
+     "PER historis": 3550,
+     "PBV historis": 10675,
+     "ROE terhadap biaya modal": 1650
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "9,6x vs median 111,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 3.580",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 35",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp122 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     3190,
+     3190
+    ],
+    "cut_loss": 2960,
+    "target": 3650
+   },
+   "per": 9.622752,
+   "pbv": 2.020545,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "AMRT",
+   "nama": "PT Sumber Alfaria Trijaya Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 1055.0,
+   "ubah": 0.0,
+   "peringatan": [],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 85,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "19%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "6% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "50%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 2120,
+    "diskon": 0.504375,
+    "harga_masuk_maks": 1595,
+    "rinci_nilai": {
+     "PER historis": 2120,
+     "PBV historis": 3450,
+     "ROE terhadap biaya modal": 925
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "12,4x vs median 36,7x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.020",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 52",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp26 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1040,
+     1055
+    ],
+    "cut_loss": 985,
+    "target": 1195
+   },
+   "per": 12.390635,
+   "pbv": 2.38534,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ANTM",
+   "nama": "PT Antam (Persero) Tbk",
+   "sektor": "Basic Materials",
+   "harga": 2500.0,
+   "ubah": 0.012146,
+   "peringatan": [
+    "sudah 11% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 45,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "19%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "24% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "-18%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 2120,
+    "diskon": -0.177737,
+    "harga_masuk_maks": 1590,
+    "rinci_nilai": {
+     "PER historis": 2120,
+     "PBV historis": 2590,
+     "ROE terhadap biaya modal": 1850
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "16%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "8,3x vs median 11,5x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 2.670",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 38",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp105 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 0.162414,
+    "kuartal": "2026-06-30",
+    "masuk": [
+     2500,
+     2500
+    ],
+    "cut_loss": 2370,
+    "target": 2760
+   },
+   "per": 8.33379,
+   "pbv": 1.611937,
+   "laporan": "2026-06-30"
+  },
+  {
+   "kode": "ASII",
+   "nama": "PT Astra International Tbk",
+   "sektor": "Industrials",
+   "harga": 5525.0,
+   "ubah": 0.004545,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 51,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "13%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,5x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "4% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "21%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 6975,
+    "diskon": 0.209012,
+    "harga_masuk_maks": 5225,
+    "rinci_nilai": {
+     "PER historis": 5525,
+     "PBV historis": 6975,
+     "ROE terhadap biaya modal": 7925
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "data kurang",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "7,3x vs median 7,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 5.325",
+      "lolos": true
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 50",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp183 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     5525,
+     5525
+    ],
+    "cut_loss": 5275,
+    "target": 6025
+   },
+   "per": 7.334068,
+   "pbv": 0.920921,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "BBCA",
+   "nama": "PT Bank Central Asia Tbk",
+   "sektor": "Financial Services",
+   "harga": 6050.0,
+   "ubah": 0.012552,
+   "peringatan": [],
+   "panjang": {
+    "status": "lolos",
+    "skor": 100,
+    "syarat": [
+     {
+      "nama": "ROE di atas 12%",
+      "nilai": "21%",
+      "lolos": true
+     },
+     {
+      "nama": "Ekuitas/aset di atas 10%",
+      "nilai": "17,3%",
+      "lolos": true
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "12% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "44%",
+      "lolos": true
+     }
+    ],
+    "sehat": true,
+    "bank": true,
+    "nilai_wajar": 10725,
+    "diskon": 0.436682,
+    "harga_masuk_maks": 8050,
+    "rinci_nilai": {
+     "PER historis": 11000,
+     "PBV historis": 10725,
+     "ROE terhadap biaya modal": 4310
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "12,5x vs median 22,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 5.575",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 58",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp688 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     5925,
+     6050
+    ],
+    "cut_loss": 5675,
+    "target": 6800
+   },
+   "per": 12.520998,
+   "pbv": 2.622237,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "BBNI",
+   "nama": "PT Bank Negara Indonesia (Persero) Tbk",
+   "sektor": "Financial Services",
+   "harga": 3300.0,
+   "ubah": -0.006024,
+   "peringatan": [
+    "sudah 11% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "lolos",
+    "skor": 94,
+    "syarat": [
+     {
+      "nama": "ROE di atas 12%",
+      "nilai": "12%",
+      "lolos": true
+     },
+     {
+      "nama": "Ekuitas/aset di atas 10%",
+      "nilai": "11,5%",
+      "lolos": true
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "3% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "34%",
+      "lolos": true
+     }
+    ],
+    "sehat": true,
+    "bank": true,
+    "nilai_wajar": 4990,
+    "diskon": 0.338963,
+    "harga_masuk_maks": 3740,
+    "rinci_nilai": {
+     "PER historis": 4990,
+     "PBV historis": 5300,
+     "ROE terhadap biaya modal": 4600
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "5,8x vs median 8,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 3.430",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 41",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp120 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     3300,
+     3300
+    ],
+    "cut_loss": 3170,
+    "target": 3560
+   },
+   "per": 5.847175,
+   "pbv": 0.724272,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "BBRI",
+   "nama": "PT Bank Rakyat Indonesia (Persero) Tbk",
+   "sektor": "Financial Services",
+   "harga": 3060.0,
+   "ubah": 0.006579,
+   "peringatan": [],
+   "panjang": {
+    "status": "lolos",
+    "skor": 99,
+    "syarat": [
+     {
+      "nama": "ROE di atas 12%",
+      "nilai": "19%",
+      "lolos": true
+     },
+     {
+      "nama": "Ekuitas/aset di atas 10%",
+      "nilai": "14,5%",
+      "lolos": true
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "3% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "39%",
+      "lolos": true
+     }
+    ],
+    "sehat": true,
+    "bank": true,
+    "nilai_wajar": 4980,
+    "diskon": 0.386035,
+    "harga_masuk_maks": 3730,
+    "rinci_nilai": {
+     "PER historis": 5175,
+     "PBV historis": 4980,
+     "ROE terhadap biaya modal": 3700
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "7,3x vs median 12,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 2.950",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 56",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp581 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     3000,
+     3060
+    ],
+    "cut_loss": 2880,
+    "target": 3420
+   },
+   "per": 7.253685,
+   "pbv": 1.360631,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "BBTN",
+   "nama": "PT Bank Tabungan Negara (Persero) Tbk",
+   "sektor": "Financial Services",
+   "harga": 900.0,
+   "ubah": 0.005587,
+   "peringatan": [
+    "sudah 15% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 56,
+    "syarat": [
+     {
+      "nama": "ROE di atas 12%",
+      "nilai": "9%",
+      "lolos": false
+     },
+     {
+      "nama": "Ekuitas/aset di atas 10%",
+      "nilai": "6,9%",
+      "lolos": false
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "5% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "36%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": true,
+    "nilai_wajar": 1395,
+    "diskon": 0.355105,
+    "harga_masuk_maks": 1045,
+    "rinci_nilai": {
+     "PER historis": 1210,
+     "PBV historis": 1395,
+     "ROE terhadap biaya modal": 1850
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "61%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "3,6x vs median 4,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 955",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 37",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp8 M per hari",
+      "lolos": false
+     }
+    ],
+    "yoy": 0.612392,
+    "kuartal": "2026-06-30",
+    "masuk": [
+     900,
+     900
+    ],
+    "cut_loss": 860,
+    "target": 980
+   },
+   "per": 3.607668,
+   "pbv": 0.336309,
+   "laporan": "2026-06-30"
+  },
+  {
+   "kode": "BMRI",
+   "nama": "PT Bank Mandiri (Persero) Tbk",
+   "sektor": "Financial Services",
+   "harga": 4040.0,
+   "ubah": 0.01,
+   "peringatan": [],
+   "panjang": {
+    "status": "lolos",
+    "skor": 97,
+    "syarat": [
+     {
+      "nama": "ROE di atas 12%",
+      "nilai": "22%",
+      "lolos": true
+     },
+     {
+      "nama": "Ekuitas/aset di atas 10%",
+      "nilai": "11,4%",
+      "lolos": true
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "11% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "37%",
+      "lolos": true
+     }
+    ],
+    "sehat": true,
+    "bank": true,
+    "nilai_wajar": 6350,
+    "diskon": 0.365055,
+    "harga_masuk_maks": 4770,
+    "rinci_nilai": {
+     "PER historis": 6775,
+     "PBV historis": 6350,
+     "ROE terhadap biaya modal": 5675
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "5,9x vs median 9,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 3.870",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 61",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp414 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     3950,
+     4040
+    ],
+    "cut_loss": 3820,
+    "target": 4480
+   },
+   "per": 5.882676,
+   "pbv": 1.282359,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "BRPT",
+   "nama": "PT Barito Pacific Tbk",
+   "sektor": "Basic Materials",
+   "harga": 655.0,
+   "ubah": 0.007692,
+   "peringatan": [
+    "sudah 15% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 17,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "5%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "3,5x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "553% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "2%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 670,
+    "diskon": 0.024537,
+    "harga_masuk_maks": 500,
+    "rinci_nilai": {
+     "PER historis": 670,
+     "PBV historis": 1935,
+     "ROE terhadap biaya modal": 103
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "24,4x vs median 202,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 835",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 42",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp252 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     655,
+     655
+    ],
+    "cut_loss": 570,
+    "target": 825
+   },
+   "per": 24.386587,
+   "pbv": 1.332992,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "BUMI",
+   "nama": "PT Bumi Resources Tbk",
+   "sektor": "Energy",
+   "harga": 120.0,
+   "ubah": 0.034483,
+   "peringatan": [
+    "sudah 21% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 15,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "5%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-46% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "-19%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 100,
+    "diskon": -0.190576,
+    "harga_masuk_maks": 75,
+    "rinci_nilai": {
+     "PER historis": 100,
+     "PBV historis": 170,
+     "ROE terhadap biaya modal": 60
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "1266%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "29,8x vs median 70,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 130",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 39",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp222 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 12.66219,
+    "kuartal": "2026-06-30",
+    "masuk": [
+     120,
+     120
+    ],
+    "cut_loss": 108,
+    "target": 144
+   },
+   "per": 29.764412,
+   "pbv": 1.448296,
+   "laporan": "2026-06-30"
+  },
+  {
+   "kode": "CPIN",
+   "nama": "PT Charoen Pokphand Indonesia Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 2130.0,
+   "ubah": 0.004717,
+   "peringatan": [
+    "sudah 12% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 85,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "21%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "24% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "66%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 6225,
+    "diskon": 0.658798,
+    "harga_masuk_maks": 4680,
+    "rinci_nilai": {
+     "PER historis": 11350,
+     "PBV historis": 6225,
+     "ROE terhadap biaya modal": 1975
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "4,7x vs median 26,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 2.360",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 35",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp29 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     2130,
+     2130
+    ],
+    "cut_loss": 2020,
+    "target": 2350
+   },
+   "per": 4.681382,
+   "pbv": 0.960263,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "CUAN",
+   "nama": "PT Petrindo Jaya Kreasi Tbk",
+   "sektor": "Energy",
+   "harga": 334.0,
+   "ubah": 0.037267,
+   "peringatan": [
+    "sudah 18% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 37,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "31%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "4,6x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "54% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "7%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 356,
+    "diskon": 0.065104,
+    "harga_masuk_maks": 266,
+    "rinci_nilai": {
+     "PER historis": 356,
+     "PBV historis": 13100,
+     "ROE terhadap biaya modal": 129
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "21,2x vs median 483,6x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 376",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 44",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp53 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     334,
+     334
+    ],
+    "cut_loss": 294,
+    "target": 414
+   },
+   "per": 21.154624,
+   "pbv": 6.467241,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "DEWA",
+   "nama": "PT Darma Henwa Tbk",
+   "sektor": "Energy",
+   "harga": 214.0,
+   "ubah": 0.028846,
+   "peringatan": [
+    "sudah 25% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 30,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "55%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,6x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "ada tahun rugi",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "-27%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 168,
+    "diskon": -0.270064,
+    "harga_masuk_maks": 126,
+    "rinci_nilai": {
+     "PER historis": 660,
+     "PBV historis": 131,
+     "ROE terhadap biaya modal": 168
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "123%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "1,8x vs median 37,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 244",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 36",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp141 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 1.232088,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     214,
+     214
+    ],
+    "cut_loss": 190,
+    "target": 262
+   },
+   "per": 1.824275,
+   "pbv": 1.012314,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "EMTK",
+   "nama": "PT Elang Mahkota Teknologi Tbk",
+   "sektor": "Communication Services",
+   "harga": 228.0,
+   "ubah": 0.0,
+   "peringatan": [
+    "sudah 22% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 45,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "0%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "8% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "30%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 326,
+    "diskon": 0.301046,
+    "harga_masuk_maks": 244,
+    "rinci_nilai": {
+     "PER historis": 18,
+     "PBV historis": 860,
+     "ROE terhadap biaya modal": 326
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "144,3x vs median 11,5x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 280",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 33",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp12 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     228,
+     228
+    ],
+    "cut_loss": 206,
+    "target": 272
+   },
+   "per": 144.275974,
+   "pbv": 0.368754,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ERAA",
+   "nama": "PT Erajaya Swasembada Tbk",
+   "sektor": "Consumer Cyclical",
+   "harga": 474.0,
+   "ubah": 0.004237,
+   "peringatan": [
+    "sudah 13% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 67,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "16%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "6% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "22%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 605,
+    "diskon": 0.216544,
+    "harga_masuk_maks": 452,
+    "rinci_nilai": {
+     "PER historis": 605,
+     "PBV historis": 535,
+     "ROE terhadap biaya modal": 630
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "4,8x vs median 6,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 505",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 41",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp13 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     474,
+     474
+    ],
+    "cut_loss": 446,
+    "target": 530
+   },
+   "per": 4.811998,
+   "pbv": 0.74988,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ESSA",
+   "nama": "PT ESSA Industries Indonesia Tbk.",
+   "sektor": "Basic Materials",
+   "harga": 464.0,
+   "ubah": 0.017544,
+   "peringatan": [
+    "sudah 14% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 70,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "16%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-34% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "47%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 870,
+    "diskon": 0.469057,
+    "harga_masuk_maks": 655,
+    "rinci_nilai": {
+     "PER historis": 1130,
+     "PBV historis": 870,
+     "ROE terhadap biaya modal": 725
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "6,2x vs median 16,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 498",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 38",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp14 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     464,
+     464
+    ],
+    "cut_loss": 438,
+    "target": 515
+   },
+   "per": 6.170808,
+   "pbv": 0.967105,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "EXCL",
+   "nama": "PT XLSMART Telecom Sejahtera Tbk",
+   "sektor": "Communication Services",
+   "harga": 1885.0,
+   "ubah": 0.013441,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 0,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "-12%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "2,2x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "ada tahun rugi",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "tidak ada data",
+      "lolos": null
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": null,
+    "diskon": null,
+    "harga_masuk_maks": null,
+    "rinci_nilai": {
+     "PBV historis": 1720
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "56%",
+      "lolos": false
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "PBV 1,2x vs median 1,1x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.725",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 57",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp24 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 0.560213,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     1835,
+     1885
+    ],
+    "cut_loss": 1725,
+    "target": 2200
+   },
+   "per": null,
+   "pbv": 1.213908,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "GGRM",
+   "nama": "PT Gudang Garam Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 16900.0,
+   "ubah": -0.007342,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 55,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "8%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-18% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "40%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 27975,
+    "diskon": 0.396274,
+    "harga_masuk_maks": 20975,
+    "rinci_nilai": {
+     "PER historis": 38450,
+     "PBV historis": 17525
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "6,5x vs median 14,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 16.400",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 52",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp14 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     16900,
+     16900
+    ],
+    "cut_loss": 16100,
+    "target": 18500
+   },
+   "per": 6.54053,
+   "pbv": 0.496063,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "GOTO",
+   "nama": "PT GoTo Gojek Tokopedia Tbk",
+   "sektor": "Technology",
+   "harga": 25.0,
+   "ubah": 0.0,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 15,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "2%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "ada tahun rugi",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "tidak ada data",
+      "lolos": null
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": null,
+    "diskon": null,
+    "harga_masuk_maks": null,
+    "rinci_nilai": {
+     "PBV historis": 68
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "PBV 0,8x vs median 2,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 25",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 47",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp93 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     25,
+     25
+    ],
+    "cut_loss": 22,
+    "target": 31
+   },
+   "per": 35.343585,
+   "pbv": 0.807663,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "HRTA",
+   "nama": "PT Hartadinata Abadi Tbk",
+   "sektor": "Consumer Cyclical",
+   "harga": 1305.0,
+   "ubah": 0.015564,
+   "peringatan": [
+    "sudah 8% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 30,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "33%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,1x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "57% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "-3%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1260,
+    "diskon": -0.034388,
+    "harga_masuk_maks": 945,
+    "rinci_nilai": {
+     "PER historis": 1260,
+     "PBV historis": 645,
+     "ROE terhadap biaya modal": 1590
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 20,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "-12%",
+      "lolos": false
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "4,6x vs median 4,5x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.400",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 42",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp8 M per hari",
+      "lolos": false
+     }
+    ],
+    "yoy": -0.124951,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     1305,
+     1305
+    ],
+    "cut_loss": 1215,
+    "target": 1485
+   },
+   "per": 4.617283,
+   "pbv": 1.527579,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ICBP",
+   "nama": "PT Indofood CBP Sukses Makmur Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 6975.0,
+   "ubah": -0.007117,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 70,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "15%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "26% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "46%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 12900,
+    "diskon": 0.46009,
+    "harga_masuk_maks": 9675,
+    "rinci_nilai": {
+     "PER historis": 12900,
+     "PBV historis": 14125,
+     "ROE terhadap biaya modal": 6400
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "data kurang",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "9,8x vs median 18,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 6.650",
+      "lolos": true
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 52",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp24 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     6975,
+     6975
+    ],
+    "cut_loss": 6675,
+    "target": 7575
+   },
+   "per": 9.820882,
+   "pbv": 1.470102,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "INCO",
+   "nama": "PT Vale Indonesia Tbk",
+   "sektor": "Basic Materials",
+   "harga": 3540.0,
+   "ubah": -0.016667,
+   "peringatan": [
+    "sudah 9% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 53,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "6%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-28% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "38%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 5725,
+    "diskon": 0.382343,
+    "harga_masuk_maks": 4290,
+    "rinci_nilai": {
+     "PER historis": 6650,
+     "PBV historis": 5725,
+     "ROE terhadap biaya modal": 635
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "11,8x vs median 32,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 3.530",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 48",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp32 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     3540,
+     3540
+    ],
+    "cut_loss": 3310,
+    "target": 4000
+   },
+   "per": 11.824907,
+   "pbv": 0.702407,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "INDF",
+   "nama": "PT Indofood Sukses Makmur Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 7275.0,
+   "ubah": 0.0,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 50,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "13%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "19% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "20%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 9050,
+    "diskon": 0.198168,
+    "harga_masuk_maks": 6800,
+    "rinci_nilai": {
+     "PER historis": 8975,
+     "PBV historis": 9050,
+     "ROE terhadap biaya modal": 9500
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "data kurang",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "6,0x vs median 7,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 7.025",
+      "lolos": true
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 51",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp33 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     7275,
+     7275
+    ],
+    "cut_loss": 7000,
+    "target": 7825
+   },
+   "per": 5.987174,
+   "pbv": 0.799865,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "INDY",
+   "nama": "PT. Indika Energy Tbk",
+   "sektor": "Energy",
+   "harga": 1260.0,
+   "ubah": -0.034483,
+   "peringatan": [
+    "sudah 25% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "2%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,0x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-76% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "45%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 2280,
+    "diskon": 0.44866,
+    "harga_masuk_maks": 1710,
+    "rinci_nilai": {
+     "PER historis": 2280,
+     "PBV historis": 2120,
+     "ROE terhadap biaya modal": 3920
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "13,8x vs median 26,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.680",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 27",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp25 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1260,
+     1260
+    ],
+    "cut_loss": 1135,
+    "target": 1510
+   },
+   "per": 13.783495,
+   "pbv": 0.292103,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "INKP",
+   "nama": "PT Indah Kiat Pulp & Paper Tbk",
+   "sektor": "Basic Materials",
+   "harga": 5700.0,
+   "ubah": -0.004367,
+   "peringatan": [
+    "sudah 10% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 55,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "8%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,7x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-19% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "48%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 11050,
+    "diskon": 0.484194,
+    "harga_masuk_maks": 8275,
+    "rinci_nilai": {
+     "PER historis": 10500,
+     "PBV historis": 11050,
+     "ROE terhadap biaya modal": 11825
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "-46%",
+      "lolos": false
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "2,9x vs median 5,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 6.300",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 36",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp16 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": -0.460955,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     5700,
+     5700
+    ],
+    "cut_loss": 5375,
+    "target": 6350
+   },
+   "per": 2.873796,
+   "pbv": 0.231816,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ISAT",
+   "nama": "PT Indosat Tbk",
+   "sektor": "Communication Services",
+   "harga": 1390.0,
+   "ubah": -0.007143,
+   "peringatan": [
+    "tembus ke bawah MA20"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 70,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "18%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,9x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "5% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "74%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 5300,
+    "diskon": 0.738002,
+    "harga_masuk_maks": 3970,
+    "rinci_nilai": {
+     "PER historis": 5300,
+     "PBV historis": 5475,
+     "ROE terhadap biaya modal": 1500
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "6,5x vs median 29,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.450",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 46",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp41 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1390,
+     1390
+    ],
+    "cut_loss": 1305,
+    "target": 1560
+   },
+   "per": 6.549947,
+   "pbv": 1.190235,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "ITMG",
+   "nama": "PT Indo Tambangraya Megah Tbk",
+   "sektor": "Energy",
+   "harga": 24675.0,
+   "ubah": 0.018576,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 41,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "12%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-46% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "26%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 33175,
+    "diskon": 0.256746,
+    "harga_masuk_maks": 24875,
+    "rinci_nilai": {
+     "PER historis": 16900,
+     "PBV historis": 33175,
+     "ROE terhadap biaya modal": 82000
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "44%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "6,4x vs median 4,4x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 24.725",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 47",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp22 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 0.437386,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     24675,
+     24675
+    ],
+    "cut_loss": 24025,
+    "target": 25975
+   },
+   "per": 6.392935,
+   "pbv": 0.75212,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "JPFA",
+   "nama": "PT Japfa Comfeed Indonesia Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 1240.0,
+   "ubah": -0.004016,
+   "peringatan": [
+    "sudah 18% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 85,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "22%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,9x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "41% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "49%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 2420,
+    "diskon": 0.488104,
+    "harga_masuk_maks": 1815,
+    "rinci_nilai": {
+     "PER historis": 3750,
+     "PBV historis": 2420,
+     "ROE terhadap biaya modal": 2240
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "3,0x vs median 9,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.490",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 25",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp23 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1240,
+     1240
+    ],
+    "cut_loss": 1175,
+    "target": 1370
+   },
+   "per": 3.008735,
+   "pbv": 0.675179,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "KLBF",
+   "nama": "PT Kalbe Farma Tbk.",
+   "sektor": "Healthcare",
+   "harga": 775.0,
+   "ubah": -0.00641,
+   "peringatan": [
+    "tembus ke bawah MA20"
+   ],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 85,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "15%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "3% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "55%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1725,
+    "diskon": 0.55142,
+    "harga_masuk_maks": 1295,
+    "rinci_nilai": {
+     "PER historis": 1925,
+     "PBV historis": 1725,
+     "ROE terhadap biaya modal": 680
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "data kurang",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "9,3x vs median 23,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 760",
+      "lolos": true
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 50",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp19 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     775,
+     775
+    ],
+    "cut_loss": 735,
+    "target": 855
+   },
+   "per": 9.289054,
+   "pbv": 1.39491,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "MBMA",
+   "nama": "PT Merdeka Battery Materials Tbk.",
+   "sektor": "Basic Materials",
+   "harga": 348.0,
+   "ubah": -0.027933,
+   "peringatan": [
+    "sudah 14% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 36,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "5%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "11% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "6%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 370,
+    "diskon": 0.060395,
+    "harga_masuk_maks": 276,
+    "rinci_nilai": {
+     "PER historis": 87,
+     "PBV historis": 650
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "163%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "25,9x vs median 135,0x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 350",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 39",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp47 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 1.629958,
+    "kuartal": "2026-06-30",
+    "masuk": [
+     348,
+     348
+    ],
+    "cut_loss": 318,
+    "target": 408
+   },
+   "per": 25.868194,
+   "pbv": 1.238544,
+   "laporan": "2026-06-30"
+  },
+  {
+   "kode": "MDKA",
+   "nama": "PT Merdeka Copper Gold Tbk",
+   "sektor": "Basic Materials",
+   "harga": 1650.0,
+   "ubah": -0.014925,
+   "peringatan": [
+    "sudah 20% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 15,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "15%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "3,4x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "ada tahun rugi",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "tidak ada data",
+      "lolos": null
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": null,
+    "diskon": null,
+    "harga_masuk_maks": null,
+    "rinci_nilai": {
+     "PBV historis": 2800
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "393%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "PBV 2,6x vs median 4,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.940",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 30",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp45 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 3.930906,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     1650,
+     1650
+    ],
+    "cut_loss": 1515,
+    "target": 1920
+   },
+   "per": 16.796356,
+   "pbv": 2.576122,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "MEDC",
+   "nama": "PT Medco Energi Internasional Tbk",
+   "sektor": "Energy",
+   "harga": 1090.0,
+   "ubah": 0.009259,
+   "peringatan": [
+    "sudah 16% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 32,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "5%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,7x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-43% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "32%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1595,
+    "diskon": 0.318077,
+    "harga_masuk_maks": 1195,
+    "rinci_nilai": {
+     "PER historis": 388,
+     "PBV historis": 1595,
+     "ROE terhadap biaya modal": 2780
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "282%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "14,5x vs median 5,2x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.230",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 34",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp44 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 2.823402,
+    "kuartal": "2026-03-31",
+    "masuk": [
+     1090,
+     1090
+    ],
+    "cut_loss": 1020,
+    "target": 1230
+   },
+   "per": 14.451128,
+   "pbv": 0.664035,
+   "laporan": "2026-03-31"
+  },
+  {
+   "kode": "PGAS",
+   "nama": "PT Perusahaan Gas Negara (Persero) Tbk",
+   "sektor": "Utilities",
+   "harga": 1570.0,
+   "ubah": 0.00641,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 16,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "9%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-13% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "1%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1590,
+    "diskon": 0.012988,
+    "harga_masuk_maks": 1190,
+    "rinci_nilai": {
+     "PER historis": 1590,
+     "PBV historis": 2010,
+     "ROE terhadap biaya modal": 1530
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "data kurang",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "7,6x vs median 7,7x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.490",
+      "lolos": true
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 53",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp33 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1570,
+     1570
+    ],
+    "cut_loss": 1505,
+    "target": 1700
+   },
+   "per": 7.615766,
+   "pbv": 0.723333,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "PTBA",
+   "nama": "PT Bukit Asam (Persero) Tbk",
+   "sektor": "Energy",
+   "harga": 2780.0,
+   "ubah": 0.010909,
+   "peringatan": [
+    "sudah 13% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 43,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "22%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-38% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "13%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 3190,
+    "diskon": 0.130208,
+    "harga_masuk_maks": 2390,
+    "rinci_nilai": {
+     "PER historis": 2780,
+     "PBV historis": 3190,
+     "ROE terhadap biaya modal": 5875
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "5,4x vs median 5,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 3.030",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 35",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp39 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     2780,
+     2780
+    ],
+    "cut_loss": 2630,
+    "target": 3080
+   },
+   "per": 5.383,
+   "pbv": 1.18058,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "PWON",
+   "nama": "PT Pakuwon Jati Tbk",
+   "sektor": "Real Estate",
+   "harga": 316.0,
+   "ubah": 0.006369,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 53,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "9%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "15% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "23%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 410,
+    "diskon": 0.229545,
+    "harga_masuk_maks": 306,
+    "rinci_nilai": {
+     "PER historis": 410,
+     "PBV historis": 498,
+     "ROE terhadap biaya modal": 306
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "7,6x vs median 9,8x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 292",
+      "lolos": true
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 57",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp8 M per hari",
+      "lolos": false
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     312,
+     316
+    ],
+    "cut_loss": 296,
+    "target": 356
+   },
+   "per": 7.559872,
+   "pbv": 0.656447,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "SMGR",
+   "nama": "PT Semen Indonesia (Persero) Tbk",
+   "sektor": "Basic Materials",
+   "harga": 1350.0,
+   "ubah": -0.007353,
+   "peringatan": [
+    "sudah 15% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 55,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "1%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-57% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "62%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 3580,
+    "diskon": 0.623616,
+    "harga_masuk_maks": 2690,
+    "rinci_nilai": {
+     "PER historis": 2250,
+     "PBV historis": 4910
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "15,0x vs median 25,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.480",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 31",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp10 M per hari",
+      "lolos": false
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1350,
+     1350
+    ],
+    "cut_loss": 1280,
+    "target": 1490
+   },
+   "per": 14.959208,
+   "pbv": 0.206763,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "TLKM",
+   "nama": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+   "sektor": "Communication Services",
+   "harga": 2170.0,
+   "ubah": -0.004587,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 39,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "13%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,6x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-6% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "24%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 2860,
+    "diskon": 0.241455,
+    "harga_masuk_maks": 2140,
+    "rinci_nilai": {
+     "PER historis": 2860,
+     "PBV historis": 3420,
+     "ROE terhadap biaya modal": 1710
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "-21%",
+      "lolos": false
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "13,2x vs median 17,4x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 2.090",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 54",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp239 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": -0.205032,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     2130,
+     2170
+    ],
+    "cut_loss": 2020,
+    "target": 2470
+   },
+   "per": 13.232302,
+   "pbv": 1.747197,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "UNTR",
+   "nama": "PT United Tractors Tbk",
+   "sektor": "Basic Materials",
+   "harga": 23750.0,
+   "ubah": -0.014523,
+   "peringatan": [],
+   "panjang": {
+    "status": "gugur",
+    "skor": 37,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "8%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,3x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "-11% per tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "22%",
+      "lolos": false
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 30525,
+    "diskon": 0.221967,
+    "harga_masuk_maks": 22875,
+    "rinci_nilai": {
+     "PER historis": 10775,
+     "PBV historis": 30525,
+     "ROE terhadap biaya modal": 60125
+    },
+    "siklikal": true
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 40,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "10,5x vs median 4,7x",
+      "lolos": false
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 24.400",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 42",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp58 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     23750,
+     23750
+    ],
+    "cut_loss": 22725,
+    "target": 25800
+   },
+   "per": 10.453663,
+   "pbv": 0.826331,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "UNVR",
+   "nama": "PT Unilever Indonesia Tbk",
+   "sektor": "Consumer Defensive",
+   "harga": 1410.0,
+   "ubah": -0.010526,
+   "peringatan": [
+    "sudah 15% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "data kurang",
+    "skor": 85,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "202%",
+      "lolos": true
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "0,1x",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "13% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "65%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 4050,
+    "diskon": 0.652467,
+    "harga_masuk_maks": 3040,
+    "rinci_nilai": {
+     "PER historis": 5525,
+     "PBV historis": 4050,
+     "ROE terhadap biaya modal": 276
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 60,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "tidak ada data",
+      "lolos": null
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "6,3x vs median 24,7x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 1.500",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 36",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp21 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": null,
+    "kuartal": null,
+    "masuk": [
+     1410,
+     1410
+    ],
+    "cut_loss": 1340,
+    "target": 1550
+   },
+   "per": 6.295231,
+   "pbv": 12.734927,
+   "laporan": "2026-09-30"
+  },
+  {
+   "kode": "WIFI",
+   "nama": "PT Solusi Sinergi Digital Tbk",
+   "sektor": "Communication Services",
+   "harga": 690.0,
+   "ubah": 0.0,
+   "peringatan": [
+    "sudah 25% di bawah puncak 20 hari"
+   ],
+   "panjang": {
+    "status": "gugur",
+    "skor": 55,
+    "syarat": [
+     {
+      "nama": "ROE di atas 15%",
+      "nilai": "8%",
+      "lolos": false
+     },
+     {
+      "nama": "Utang/ekuitas di bawah 1,0x",
+      "nilai": "1,5x",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi positif 3 tahun",
+      "nilai": "0 dari 0 tahun",
+      "lolos": null
+     },
+     {
+      "nama": "Laba tumbuh, tanpa tahun rugi",
+      "nilai": "164% per tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Diskon minimal 25%",
+      "nilai": "49%",
+      "lolos": true
+     }
+    ],
+    "sehat": false,
+    "bank": false,
+    "nilai_wajar": 1355,
+    "diskon": 0.492437,
+    "harga_masuk_maks": 1015,
+    "rinci_nilai": {
+     "PER historis": 730,
+     "PBV historis": 1455,
+     "ROE terhadap biaya modal": 1355
+    },
+    "siklikal": false
+   },
+   "menengah": {
+    "status": "gugur",
+    "skor": 80,
+    "syarat": [
+     {
+      "nama": "Laba kuartal naik dari tahun lalu",
+      "nilai": "357%",
+      "lolos": true
+     },
+     {
+      "nama": "PER di bawah median historis",
+      "nilai": "5,8x vs median 6,2x",
+      "lolos": true
+     },
+     {
+      "nama": "Tren naik (di atas MA50, MA50 menanjak)",
+      "nilai": "MA50 845",
+      "lolos": false
+     },
+     {
+      "nama": "Belum terlalu panas",
+      "nilai": "RSI 35",
+      "lolos": true
+     },
+     {
+      "nama": "Likuid",
+      "nilai": "Rp33 M per hari",
+      "lolos": true
+     }
+    ],
+    "yoy": 3.570026,
+    "kuartal": "2026-09-30",
+    "masuk": [
+     690,
+     690
+    ],
+    "cut_loss": 610,
+    "target": 850
+   },
+   "per": 5.844913,
+   "pbv": 0.47186,
+   "laporan": "2026-09-30"
+  }
+ ],
+ "biaya": [
+  0.0015,
+  0.0025
+ ],
+ "tidak_terbaca": [],
+ "tanpa_laporan": []
+}
