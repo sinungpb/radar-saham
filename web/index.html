@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Radar Saham</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="ikon-192.png">
+<meta name="theme-color" content="#10312F">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--latar:#EEF2F0;--kartu:#fff;--tinta:#13211F;--redup:#566662;--garis:#D5DEDA;--kepala:#10312F;--kepala-teks:#EAF3F0;--kepala-redup:#A5C1BA;
+--naik:#0B6E46;--naik-l:#DCF1E6;--turun:#B3261E;--turun-l:#FBE4E1;--awas:#7A4B00;--awas-l:#FBEBCB;--biru:#1D4F91;--biru-l:#DEE9F7}
+@media(prefers-color-scheme:dark){:root{--latar:#0D1514;--kartu:#152120;--tinta:#E5EDEA;--redup:#9AADA7;--garis:#2A3A37;--kepala:#0A2220;
+--naik:#6FD3A3;--naik-l:#15382A;--turun:#FF9A8F;--turun-l:#43201D;--awas:#F2C26B;--awas-l:#3D2D10;--biru:#93BDF3;--biru-l:#1B304B}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--latar);color:var(--tinta);font:400 16px/1.5 "IBM Plex Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.w{max-width:860px;margin:0 auto;padding:0 16px}
+header{background:var(--kepala);color:var(--kepala-teks);padding:18px 0 0}
+.atas{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-.01em}
+.sub{color:var(--kepala-redup);font-size:14px;margin:2px 0 0}
+.ihsg{text-align:right}.ihsg b{font:600 22px/1.2 "IBM Plex Sans Condensed",sans-serif}
+nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
+nav button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;color:var(--kepala-redup);font:500 15px/1 inherit;font-family:inherit;padding:14px 12px;cursor:pointer}
+nav button[aria-selected=true]{color:#fff;border-color:#7FD6B4}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--biru);outline-offset:2px}
+nav button:focus-visible{outline-color:#fff;outline-offset:-4px}
+main.w{padding-top:24px;padding-bottom:40px}
+h2{font-size:19px;font-weight:600;margin:0 0 4px}
+.ket{color:var(--redup);font-size:15px;margin:0 0 16px;max-width:62ch}
+.kotak{background:var(--kartu);border:1px solid var(--garis);border-radius:10px;padding:16px;margin-bottom:12px}
+.pita{border-radius:10px;padding:12px 16px;margin-bottom:16px;font-size:15px}
+.pita.awas{background:var(--awas-l);color:var(--awas)}.pita.turun{background:var(--turun-l);color:var(--turun)}.pita.biru{background:var(--biru-l);color:var(--biru)}
+.baris{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.kode{font:600 20px/1.2 "IBM Plex Sans Condensed",sans-serif}
+.nama{color:var(--redup);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kiri{min-width:0}.kanan{text-align:right;white-space:nowrap}
+.kanan b{font:600 18px/1.2 "IBM Plex Sans Condensed",sans-serif}
+.naik{color:var(--naik)}.turun-t{color:var(--turun)}.kecil{font-size:14px;color:var(--redup)}
+.cap{display:inline-block;font-size:13px;font-weight:500;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.cap.lolos{background:var(--naik-l);color:var(--naik)}.cap.pantau,.cap.pola{background:var(--biru-l);color:var(--biru)}.cap.gugur{background:var(--turun-l);color:var(--turun)}.cap.data{background:var(--awas-l);color:var(--awas)}
+.tangga{position:relative;height:10px;border-radius:5px;background:var(--garis);margin:20px 0 10px}
+.tangga i{position:absolute;top:0;bottom:0}
+.tangga .r{background:var(--turun);opacity:.45;border-radius:5px 0 0 5px}.tangga .m{background:var(--biru);top:-4px;bottom:-4px;border-radius:3px}.tangga .u{background:var(--naik);opacity:.45;border-radius:0 5px 5px 0}
+.tangga .t{width:3px;margin-left:-1px;background:var(--tinta);top:-6px;bottom:-6px;border-radius:2px}
+.tiga{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:8px;font-size:14px}
+.tiga>:nth-child(2){text-align:center}.tiga>:nth-child(3){text-align:right}
+.tiga span{color:var(--redup);display:block}.tiga b{font:600 18px/1.3 "IBM Plex Sans Condensed",sans-serif}
+details{border-top:1px solid var(--garis)}details:first-child{border-top:0}
+summary{list-style:none;cursor:pointer;padding:14px 16px}summary::-webkit-details-marker{display:none}
+summary:hover{background:color-mix(in srgb,var(--garis) 30%,transparent)}
+.isi{padding:0 16px 16px}
+ul{list-style:none;margin:12px 0 0;padding:0}
+li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--garis);font-size:15px}
+li span:last-child{text-align:right;color:var(--redup)}
+li.y::before,li.n::before,li.q::before{flex:0 0 18px;font-weight:600}li.y::before{content:"✓";color:var(--naik)}li.n::before{content:"✕";color:var(--turun)}li.q::before{content:"?";color:var(--awas)}
+li span:first-of-type{flex:1}
+.saring{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.saring button{border:1px solid var(--garis);background:var(--kartu);color:var(--tinta);border-radius:8px;padding:9px 12px;font:500 14px/1.2 inherit;font-family:inherit;cursor:pointer}
+.saring button[aria-pressed=true]{background:var(--tinta);color:var(--latar);border-color:var(--tinta)}
+.saring input{flex:1 1 130px;min-width:0;border:1px solid var(--garis);background:var(--kartu);color:var(--tinta);border-radius:8px;padding:8px 12px;font:inherit;font-size:16px}
+.daftar{padding:0;overflow:hidden}
+.angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}
+.angka span{color:var(--redup);font-size:14px;display:block}.angka b{font:600 22px/1.3 "IBM Plex Sans Condensed",sans-serif}
+.kosong{color:var(--redup);padding:24px 16px;text-align:center}
+footer.w{color:var(--redup);font-size:14px;padding-bottom:32px}
+.gulir{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}th,td{text-align:right;padding:9px 12px;border-top:1px solid var(--garis);white-space:nowrap}th{font-weight:500;color:var(--redup);border-top:0}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+h3{font-size:16px;font-weight:600;margin:24px 0 8px}
+@media(max-width:560px){.ihsg{text-align:left;display:flex;gap:8px;align-items:baseline}.ihsg .sub{margin:0}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="atas"><div><h1>Radar Saham</h1><p class="sub" id="tgl">Memuat data…</p></div><div class="ihsg" id="ihsg"></div></div>
+<nav role="tablist" aria-label="Jangka waktu" id="nav"></nav></div></header>
+<main class="w" id="isi" role="tabpanel" aria-live="off"></main>
+<footer class="w">Hasil saringan aturan dari data penutupan Yahoo Finance, bukan jaminan untung dan bukan nasihat investasi. Cek lagi harga dan laporan keuangannya di Stockbit sebelum membeli.</footer>
+<script>
+const $=q=>document.querySelector(q),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const rp=x=>x==null?'–':Math.round(x).toLocaleString('id-ID');
+const pc=(x,d=1,t=true)=>x==null?'–':(t&&x>0?'+':'')+(x*100).toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d})+'%';
+const x1=x=>x==null?'–':x.toLocaleString('id-ID',{minimumFractionDigits:1,maximumFractionDigits:1})+'x';
+const warna=x=>x>0?'naik':x<0?'turun-t':'';
+const TAB={harian:'Harian',menengah:'Menengah',panjang:'Panjang',jejak:'Hasil uji'};
+let H,J=[],tab='harian',saring={menengah:'lolos',panjang:'lolos'},cari='';
+function tangga(sl,lo,hi,tp,kini){const a=sl-(tp-sl)*.04,b=tp+(tp-sl)*.04,p=v=>Math.max(0,Math.min(100,(v-a)/(b-a)*100));
+return `<div class="tangga" aria-hidden="true"><i class="r" style="left:${p(sl)}%;width:${p(lo)-p(sl)}%"></i><i class="u" style="left:${p(hi)}%;width:${p(tp)-p(hi)}%"></i><i class="m" style="left:${p(lo)}%;width:${Math.max(1.5,p(hi)-p(lo))}%"></i>${kini==null?'':`<i class="t" style="left:${p(kini)}%"></i>`}</div>
+<div class="tiga"><div><span>Cut loss</span><b class="turun-t">${rp(sl)}</b> <small class="kecil">${pc(sl/hi-1)}</small></div><div><span>Area masuk</span><b>${rp(lo)}–${rp(hi)}</b></div><div><span>Target</span><b class="naik">${rp(tp)}</b> <small class="kecil">${pc(tp/hi-1)}</small></div></div>`}
+const kepala=(s,cap='')=>`<div class="baris"><div class="kiri"><span class="kode">${e(s.kode)}</span>${cap}<div class="nama">${e(s.nama)}</div></div>`;
+const syarat=l=>'<ul>'+l.map(s=>`<li class="${s.lolos===true?'y':s.lolos===false?'n':'q'}"><span>${e(s.nama)}</span><span>${e(s.nilai)}</span></li>`).join('')+'</ul>';
+const CAP={lolos:'Lolos',pantau:'Sehat, belum murah',gugur:'Gugur','data kurang':'Data kurang'};
+const cap=s=>`<span class="cap ${s.split(' ')[0]}">${CAP[s]}</span>`;
+function lihatHarian(){const u=H.uji_harian,buruk=!u.transaksi||u.rata_bersih<=0;
+let h=`<h2>Rencana untuk hari bursa berikutnya</h2><p class="ket">Beli hanya jika harga masuk ke area masuk. Jual di target atau cut loss, atau sebelum bursa tutup.</p>`;
+h+=u.transaksi?`<div class="pita ${buruk?'turun':'biru'}">${buruk?'<b>Pakai untuk simulasi saja.</b> ':''}Pada uji historis ${rp(u.transaksi)} transaksi, aturan ini menghasilkan rata-rata ${pc(u.rata_bersih,2)} per transaksi setelah biaya. ${buruk?'Artinya aturan ini belum terbukti untung.':'Hasil masa lalu tidak menjamin hasil berikutnya.'}</div>`:`<div class="pita awas">Belum ada transaksi pada uji historis, jadi aturan ini belum terbukti. Pakai untuk simulasi saja.</div>`;
+if(H.pasar.kondisi==='lemah')h+='<div class="pita awas">Pasar sedang lemah: IHSG di bawah rata-rata 50 dan 200 hari. Sinyal beli lebih sering gagal pada kondisi ini.</div>';
+if(!H.harian.length)h+='<div class="kotak kosong">Tidak ada saham yang memenuhi syarat. Tidak bertransaksi juga sebuah keputusan.</div>';
+for(const r of H.harian)h+=`<div class="kotak">${kepala(r,`<span class="cap pola">${e(r.pola)}</span>`)}<div class="kanan"><b>${rp(r.tutup)}</b><div class="kecil">penutupan</div></div></div>${tangga(r.cut_loss,r.masuk[0],r.masuk[1],r.target,r.tutup)}<ul><li><span>Volume dibanding rata-rata 20 hari</span><span>${x1(r.vol_rasio)}</span></li><li><span>RSI</span><span>${rp(r.rsi)}</span></li></ul></div>`;
+const p=H.saham.filter(s=>s.peringatan.length);
+h+=`<h3>Tanda pelemahan (${p.length} saham)</h3><p class="ket">Jika Anda memegang salah satunya, periksa lagi rencana jualnya.</p>`;
+h+=p.length?'<div class="kotak daftar">'+p.map(s=>`<details><summary>${kepala(s)}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div></summary><div class="isi">${e(s.peringatan.join('; '))}.</div></details>`).join('')+'</div>':'<div class="kotak kosong">Tidak ada tanda pelemahan hari ini.</div>';return h}
+function lihatDaftar(k){const pj=k==='panjang',f=saring[k];
+const ada=H.saham.filter(s=>s[k]),n=v=>ada.filter(s=>s[k].status===v).length;
+const nilai=s=>pj?s[k].skor:s[k].skor*10+Math.max(-5,Math.min(5,s[k].yoy||0));
+const l=ada.filter(s=>(f==='semua'||s[k].status===f)&&(s.kode+' '+s.nama).toLowerCase().includes(cari.toLowerCase())).sort((a,b)=>nilai(b)-nilai(a));
+const pil=pj?['lolos','pantau','semua']:['lolos','semua'];
+let h=pj?`<h2>Jangka panjang, 1–3 tahun</h2><p class="ket">Perusahaan sehat dengan harga jauh di bawah taksiran nilai wajar.</p>`:`<h2>Jangka menengah, 3–6 bulan</h2><p class="ket">Laba kuartalan naik, valuasi di bawah kebiasaannya, dan tren harga naik.</p>`;
+h+=`<div class="saring">${pil.map(v=>`<button data-s="${v}" aria-pressed="${v===f}">${v==='semua'?'Semua':CAP[v]} ${v==='semua'?ada.length:n(v)}</button>`).join('')}<input id="cari" type="search" placeholder="Cari kode" aria-label="Cari kode atau nama saham" value="${e(cari)}"></div>`;
+if(!l.length)return h+`<div class="kotak kosong">${f==='semua'?'Tidak ada saham yang cocok.':'Tidak ada saham di kelompok ini hari ini. Pilih Semua untuk melihat syarat mana yang belum terpenuhi.'}</div>`;
+return h+'<div class="kotak daftar">'+l.map(s=>{const m=s[k];
+const ringkas=pj?`${m.nilai_wajar?`Nilai wajar ${rp(m.nilai_wajar)}, ${m.diskon>=0?'diskon '+pc(m.diskon,0,false):'lebih mahal '+pc(-m.diskon,0,false)+' dari nilai wajar'}`:'Nilai wajar belum bisa dihitung'}`:`Laba kuartal ${pc(m.yoy,0)}`;
+const isi=pj?`${syarat(m.syarat)}<h3>Cara nilai wajar dihitung</h3><p class="kecil">Nilai tengah dari taksiran berikut. Harga masuk maksimal ${rp(m.harga_masuk_maks)}.</p><ul>${Object.entries(m.rinci_nilai).map(([a,b])=>`<li><span>${e(a)}</span><span>${rp(b)}</span></li>`).join('')}<li><span>PER sekarang</span><span>${x1(s.per)}</span></li><li><span>PBV sekarang</span><span>${x1(s.pbv)}</span></li><li><span>Laporan terakhir</span><span>${e(s.laporan)}</span></li></ul>${m.bank?'<p class="kecil">Cek NPL dan CAR di Stockbit, karena tidak tersedia di sumber data ini.</p>':''}${m.siklikal?'<p class="kecil">Laba perusahaan ini mengikuti harga komoditas, jadi nilai wajarnya kurang pasti.</p>':''}`
+:`${m.status==='lolos'?tangga(m.cut_loss,m.masuk[0],m.masuk[1],m.target,s.harga):''}${syarat(m.syarat)}`;
+return `<details><summary>${kepala(s,cap(m.status))}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div><div class="kecil">${ringkas}</div></summary><div class="isi">${isi}</div></details>`}).join('')+'</div>'}
+function kotakUji(u){return u.transaksi?`<div class="kotak angka"><div><span>Transaksi</span><b>${rp(u.transaksi)}</b></div><div><span>Berakhir untung</span><b>${pc(u.persen_untung,0,false)}</b></div><div><span>Rata-rata bersih</span><b class="${warna(u.rata_bersih)}">${pc(u.rata_bersih,2)}</b></div><div><span>Terburuk</span><b class="turun-t">${pc(u.terburuk)}</b></div></div>`:'<div class="kotak kosong">Belum ada transaksi.</div>'}
+function lihatJejak(){const u=H.uji_harian;let h=`<h2>Apakah rencana harian bisa dipercaya?</h2><p class="ket">Tunggu hasil simulasi 2–3 bulan sebelum memakai uang asli.</p><h3>Simulasi sejak tool dipasang</h3>${kotakUji(H.jejak)}`;
+h+=`<h3>Uji historis${u.dari?`, ${e(u.dari)} sampai ${e(u.sampai)}`:''}</h3>${kotakUji(u)}<p class="ket">Sudah dipotong biaya beli ${pc(H.biaya[0],2,false)} dan jual ${pc(H.biaya[1],2,false)}. Hasilnya cenderung terlalu bagus, karena saham yang diuji adalah anggota LQ45 saat ini.</p>`;
+if(J.length)h+=`<h3>Catatan sinyal</h3><div class="kotak daftar gulir"><table><tr><th>Sinyal</th><th>Kode</th><th>Masuk maks</th><th>Target</th><th>Cut loss</th><th>Hasil</th></tr>${[...J].reverse().slice(0,60).map(j=>`<tr><td>${e(j.tgl)}</td><td>${e(j.kode)}</td><td>${rp(j.masuk[1])}</td><td>${rp(j.target)}</td><td>${rp(j.cut_loss)}</td><td class="${warna(j.bersih||0)}">${!j.hasil?'menunggu':j.hasil==='batal'?'batal':e(j.hasil)+' '+pc(j.bersih)}</td></tr>`).join('')}</table></div>`;
+const k=[...H.tidak_terbaca,...H.tanpa_laporan];if(k.length)h+=`<h3>Data yang kurang</h3><p class="ket">${H.tidak_terbaca.length?'Harga tidak terbaca: '+e(H.tidak_terbaca.join(', '))+'. ':''}${H.tanpa_laporan.length?'Laporan keuangan belum bisa dihitung: '+e(H.tanpa_laporan.join(', '))+'.':''}</p>`;return h}
+function gambar(){$('#nav').innerHTML=Object.entries(TAB).map(([k,v])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${v}</button>`).join('');
+$('#isi').innerHTML=(basi()||'')+(tab==='harian'?lihatHarian():tab==='jejak'?lihatJejak():lihatDaftar(tab))}
+function basi(){const h=(Date.now()-new Date(H.tanggal+'T16:00:00+07:00'))/864e5;return h>5&&!window.CONTOH?`<div class="pita turun">Data terakhir tanggal ${e(H.tanggal_teks)}. Pembaruan otomatis mungkin gagal, jangan dipakai untuk bertransaksi.</div>`:''}
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;cari='';gambar();scrollTo(0,0);$(`[data-t=${tab}]`).focus()}if(b.dataset.s){saring[tab]=b.dataset.s;gambar();$(`[data-s=${saring[tab]}]`).focus()}});
+document.addEventListener('input',v=>{if(v.target.id==='cari'){cari=v.target.value;gambar();const c=$('#cari');c.focus();c.setSelectionRange(cari.length,cari.length)}});
+async function mulai(){try{if(window.CONTOH){H=CONTOH.hasil;J=CONTOH.jejak}else{const a=n=>fetch(`data/${n}.json?${Date.now()}`,{cache:'no-store'});const r=await a('hasil');if(!r.ok)throw 0;H=await r.json();const j=await a('jejak');if(j.ok)J=await j.json()}
+$('#tgl').textContent=(window.CONTOH?'CONTOH, data fiktif. ':'')+'Data penutupan '+H.tanggal_teks;
+$('#ihsg').innerHTML=`<b>${rp(H.pasar.ihsg)}</b><p class="sub">IHSG ${pc(H.pasar.ubah)}, pasar ${e(H.pasar.kondisi)}</p>`;gambar()}
+catch(_){$('#tgl').textContent='Belum ada data';$('#isi').innerHTML='<div class="kotak kosong">Data belum tersedia. Jalankan "Analisa saham" di tab Actions pada GitHub, tunggu sampai selesai, lalu muat ulang halaman ini.</div>'}}
+mulai();
+</script>
+</body>
+</html>

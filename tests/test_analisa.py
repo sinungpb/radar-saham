@@ -1,0 +1,169 @@
+"""Jalankan: python -m pytest tests   (tanpa internet, semua data buatan)"""
+import json
+import sys
+from datetime import datetime
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+import ambil_data, analisa, kirim_telegram, main  # noqa: E401,E402
+
+CFG = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
+
+
+def test_fraksi_harga():
+    assert [analisa.fraksi(x) for x in (199, 200, 499, 500, 1995, 2000, 4990, 5000)] == [1, 2, 2, 5, 5, 10, 10, 25]
+    assert analisa.bulat(1513) == 1510 and analisa.bulat(9120) == 9100 and analisa.bulat(2000) == 2000
+
+
+R = {"masuk": [1500, 1515], "target": 1560, "cut_loss": 1480}
+
+
+@pytest.mark.parametrize("bar,hasil,isi,keluar", [
+    ((1510, 1570, 1500, 1550), "target", 1510, 1560),
+    ((1510, 1570, 1480, 1550), "cut loss", 1510, 1480),   # dua-duanya kena: ambil yang buruk
+    ((1530, 1570, 1510, 1540), "tutup hari", 1515, 1540),  # puncak bisa terjadi sebelum terisi
+    ((1530, 1570, 1510, 1565), "target", 1515, 1560),
+    ((1530, 1570, 1520, 1565), "batal", None, None),
+    ((1475, 1570, 1470, 1565), "batal", None, None),
+])
+def test_simulasi(bar, hasil, isi, keluar):
+    x = analisa.simulasi(R, pd.Series(dict(zip(("Open", "High", "Low", "Close"), bar))))
+    assert x["hasil"] == hasil and x.get("isi") == isi and x.get("keluar") == keluar
+    if isi:
+        assert x["bersih"] == pytest.approx(keluar * .9975 / (isi * 1.0015) - 1)
+
+
+def _datar(harga=1000.0, split=None):
+    idx = pd.bdate_range("2021-12-01", "2026-12-30")
+    df = pd.DataFrame({k: harga for k in ("Open", "High", "Low", "Close")}, index=idx)
+    df["Volume"], df["Split"] = 1e7, 0.0
+    if split:
+        df.loc[split, "Split"] = 2.0
+    return df
+
+
+def _fund(mu="IDR", **ubah):
+    k = 1 if mu == "IDR" else 1 / 16000
+    th = [{"tgl": f"{y}-12-31", "laba": n * 1e9 * k, "pendapatan": 1e12 * k, "ekuitas": 500e9 * k, "utang": 100e9 * k,
+           "aset": 800e9 * k, "saham": 1e9, "kas_operasi": 120e9 * k} for y, n in ((2022, 80), (2023, 90), (2024, 95), (2025, 100))]
+    q = [{"tgl": t, "laba": n * 1e9 * k} for t, n in (("2025-09-30", 20), ("2025-12-31", 25), ("2026-03-31", 25), ("2026-06-30", 25), ("2026-09-30", 30))]
+    return {"nama": "Uji", "sektor": "Industrials", "industri": "", "mata_uang": mu, "jumlah_saham": 1e9, "tahunan": th,
+            "kuartal": q, "neraca_akhir": {"tgl": "2026-09-30", "ekuitas": 550e9 * k, "utang": 110e9 * k, "aset": 850e9 * k}} | ubah
+
+
+FX = pd.Series(16000.0, index=pd.bdate_range("2021-12-01", "2026-12-30"))
+
+
+def test_nilai_wajar_hitungan_tangan():
+    w = analisa.nilai_wajar(_fund(), _datar(), FX, CFG["panjang"])
+    # Laba 4 kuartal = 25+25+25+30 = 105 M -> EPS 105; ekuitas 550 M -> BVPS 550
+    assert w["roe"] == pytest.approx(105 / 550) and w["per"] == pytest.approx(1000 / 105)
+    per = np.median([1000 / x for x in (80, 90, 95, 100)])
+    roe = np.mean([.16, .18, .19, .20])
+    assert w["rinci"]["PER historis"] == pytest.approx(per * 105)
+    assert w["rinci"]["PBV historis"] == pytest.approx(2 * 550)
+    assert w["rinci"]["ROE terhadap biaya modal"] == pytest.approx((roe - .05) / .08 * 550)
+
+
+def test_laporan_dolar_sama_dengan_rupiah():
+    a, b = (analisa.nilai_wajar(_fund(m), _datar(), FX, CFG["panjang"]) for m in ("IDR", "USD"))
+    assert a["nilai"] == pytest.approx(b["nilai"]) and a["per"] == pytest.approx(b["per"])
+
+
+def test_stock_split_tidak_mengubah_valuasi():
+    f = _fund(jumlah_saham=2e9)  # split 1:2 pada 2026, jumlah saham lama masih 1 miliar
+    w = analisa.nilai_wajar(f, _datar(500.0, pd.Timestamp("2026-06-01")), FX, CFG["panjang"])
+    a = analisa.nilai_wajar(_fund(), _datar(), FX, CFG["panjang"])
+    assert w["nilai"] == pytest.approx(a["nilai"] / 2) and w["per_median"] == pytest.approx(a["per_median"])
+
+
+def test_mata_uang_tak_dikenal_tidak_ditebak():
+    assert analisa.nilai_wajar(_fund(mata_uang=None), _datar(), FX, CFG["panjang"]) is None
+
+
+def test_status_panjang():
+    df = _datar()
+    w = analisa.nilai_wajar(_fund(), df, FX, CFG["panjang"])
+    nilai = lambda f, h: analisa.panjang(f, w, h, CFG["panjang"])["status"]
+    assert nilai(_fund(), 700) == "lolos" and nilai(_fund(), 1000) == "pantau"
+    f = _fund(); f["neraca_akhir"]["utang"] = 900e9
+    assert nilai(f, 700) == "gugur"
+    f = _fund(); f["neraca_akhir"]["utang"] = None
+    assert nilai(f, 700) == "data kurang"
+
+
+def pasar_acak(n, benih, awal=2000):
+    g = np.random.default_rng(benih)
+    idx = pd.bdate_range(end="2026-12-30", periods=n)
+    c = awal * np.exp(np.cumsum(g.normal(.0006, .02, n)))
+    o = np.r_[awal, c[:-1]] * np.exp(g.normal(0, .005, n))
+    h, l = np.maximum(o, c) * (1 + abs(g.normal(0, .008, n))), np.minimum(o, c) * (1 - abs(g.normal(0, .008, n)))
+    return pd.DataFrame({"Open": o, "High": h, "Low": l, "Close": c, "Volume": g.lognormal(17, .6, n), "Split": 0.0}, index=idx)
+
+
+def test_sinyal_tidak_mengintip_masa_depan():
+    df = pasar_acak(900, 3)
+    penuh = {r["tgl"]: r for r in analisa.sinyal_harian(analisa.indikator(df), CFG["harian"])}
+    assert len(penuh) > 5
+    for t in list(penuh)[-5:]:
+        potong = analisa.sinyal_harian(analisa.indikator(df.loc[:t]), CFG["harian"])[-1]
+        assert potong == penuh[t]
+        assert potong["cut_loss"] < potong["masuk"][0] <= potong["masuk"][1] < potong["target"]
+
+
+class TickerPalsu:
+    def __init__(self, s): self.b = sum(map(ord, s))
+    def get_info(self): return {"longName": f"PT Uji {self.b}", "sector": "Industrials", "financialCurrency": "IDR", "sharesOutstanding": 1e9}
+    def _t(self, freq, d):
+        kol = pd.to_datetime(["2026-09-30", "2026-06-30", "2026-03-31", "2025-12-31", "2025-09-30"] if freq == "quarterly" else ["2025-12-31", "2024-12-31", "2023-12-31", "2022-12-31"])
+        return pd.DataFrame({k: {a: b * .95 ** i for a, b in d.items()} for i, k in enumerate(kol)})
+    def get_income_stmt(self, freq="yearly"): return self._t(freq, {"NetIncome": (55e9 if freq == "quarterly" else 200e9) * (1 + self.b % 5 / 5), "TotalRevenue": 1e12})
+    def get_balance_sheet(self, freq="yearly"): return self._t(freq, {"StockholdersEquity": 1e12, "TotalDebt": 3e11, "TotalAssets": 2e12, "OrdinarySharesNumber": 1e9})
+    def get_cash_flow(self): return self._t("yearly", {"OperatingCashFlow": 2e11})
+
+
+@pytest.fixture
+def lingkungan(monkeypatch, tmp_path):
+    def unduh(simbol, **_):
+        b = {}
+        for s in simbol:
+            d = pasar_acak(1250, sum(map(ord, s)), 16000 if s == "IDR=X" else 2000).rename(columns={"Split": "Stock Splits"})
+            d.index = d.index.tz_localize("Asia/Jakarta"); b[s] = d
+        return pd.concat(b, axis=1)
+    monkeypatch.setattr(ambil_data.yf, "download", unduh)
+    monkeypatch.setattr(ambil_data.yf, "Ticker", TickerPalsu)
+    monkeypatch.setattr(main, "DATA", tmp_path / "web"); monkeypatch.setattr(main, "ARSIP", tmp_path / "f.json")
+    pesan = []
+    monkeypatch.setattr(kirim_telegram, "kirim", pesan.append)
+    monkeypatch.setenv("PEGANGAN", "bbca, ZZZZ.JK")
+    return tmp_path, pesan
+
+
+def test_alur_lengkap(lingkungan, capsys):
+    tmp, pesan = lingkungan
+    sore = datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB)
+    h = main.jalan(sore, jeda=0)
+    assert h["tanggal"] == "2026-12-30" and len(h["saham"]) == 45 and not h["tanpa_laporan"]
+    assert len(pesan) == 1 and "BBCA" in pesan[0] and len(pesan[0]) < 4000
+    main.jalan(sore, jeda=0)
+    assert len(pesan) == 1, "data yang sama tidak dikirim dua kali"
+    j = json.loads((tmp / "web/jejak.json").read_text())
+    assert len(j) == len({(x["tgl"], x["kode"]) for x in j})
+    assert "ZZZZ" not in capsys.readouterr().out and "ZZZZ" not in (tmp / "web/hasil.json").read_text()
+
+
+def test_bar_belum_tutup_dibuang(lingkungan):
+    assert main.jalan(datetime(2026, 12, 30, 11, 0, tzinfo=main.WIB), jeda=0)["tanggal"] == "2026-12-29"
+
+
+def test_token_tidak_bocor(monkeypatch):
+    monkeypatch.setenv("TELEGRAM_TOKEN", "RAHASIA123")
+    def gagal(url, **_): raise kirim_telegram.requests.ConnectionError(url)
+    monkeypatch.setattr(kirim_telegram.requests, "post", gagal)
+    with pytest.raises(RuntimeError) as x:
+        kirim_telegram._panggil("getMe")
+    assert "RAHASIA123" not in str(x.value)

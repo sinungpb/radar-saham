@@ -1,0 +1,85 @@
+"""Menyusun dan mengirim pesan Telegram. Token hanya dibaca dari GitHub Secrets."""
+import html
+import os
+
+import requests
+
+
+def _panggil(metode, **isi):
+    token = os.environ["TELEGRAM_TOKEN"].strip()
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{token}/{metode}", json=isi, timeout=30)
+        j = r.json()
+    except (requests.RequestException, ValueError) as e:
+        # Pesan galat asli memuat alamat berisi token, jadi tidak boleh ikut tercetak di log.
+        raise RuntimeError(f"Telegram tidak bisa dihubungi ({type(e).__name__})") from None
+    if not j.get("ok"):
+        raise RuntimeError(f"Telegram menolak: {j.get('description')}")
+    return j["result"]
+
+
+def kirim(teks):
+    """True bila terkirim. Bila Chat ID belum diisi, bot membalas dengan Chat ID pengirimnya."""
+    if not os.environ.get("TELEGRAM_TOKEN", "").strip():
+        print("TELEGRAM_TOKEN belum diisi, pesan tidak dikirim.")
+        return False
+    chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not chat:
+        ids = {u["message"]["chat"]["id"] for u in _panggil("getUpdates") if "message" in u}
+        for i in ids:
+            _panggil("sendMessage", chat_id=i, text=f"Chat ID Anda: {i}\nSimpan angka ini di GitHub Secrets dengan nama TELEGRAM_CHAT_ID.")
+        print("TELEGRAM_CHAT_ID belum diisi. " + ("Bot sudah membalas dengan Chat ID." if ids else
+              "Kirim pesan apa saja ke bot, lalu jalankan lagi."))
+        return False
+    _panggil("sendMessage", chat_id=chat, text=teks[:4000], parse_mode="HTML",
+             link_preview_options={"is_disabled": True})
+    return True
+
+
+def rp(x):
+    return f"{x:,.0f}".replace(",", ".")
+
+
+def pct(x, d=1):
+    return f"{x * 100:+.{d}f}%".replace(".", ",")
+
+
+def susun(h, pegangan, url):
+    e = html.escape
+    b = [f"<b>Radar Saham</b>, data penutupan {h['tanggal_teks']}",
+         f"IHSG {rp(h['pasar']['ihsg'])} ({pct(h['pasar']['ubah'])}), pasar {h['pasar']['kondisi']}", ""]
+    if pegangan:
+        b.append("<b>Saham yang Anda pegang</b>")
+        for p in pegangan:
+            if p["harga"] is None:
+                b.append(f"• {e(p['kode'])}: data tidak tersedia, cek di Stockbit")
+            else:
+                b.append(f"• {e(p['kode'])} {rp(p['harga'])}: " +
+                         ("⚠️ " + e("; ".join(p["peringatan"])) if p["peringatan"] else "tidak ada tanda pelemahan"))
+        b.append("")
+    b.append("<b>Rencana harian, hari bursa berikutnya</b>")
+    u = h["uji_harian"]
+    if not h["harian"]:
+        b.append("Tidak ada saham yang memenuhi syarat.")
+    for r in h["harian"]:
+        b.append(f"• <b>{r['kode']}</b> ({r['pola']})\n   Masuk {rp(r['masuk'][0])}–{rp(r['masuk'][1])} | Target {rp(r['target'])} | Cut loss {rp(r['cut_loss'])}")
+    if u.get("transaksi"):
+        b.append(f"<i>Uji historis: {u['transaksi']} transaksi, rata-rata {pct(u['rata_bersih'], 2)} per transaksi setelah biaya." +
+                 (" Aturan ini belum terbukti untung, pakai untuk simulasi saja." if u["rata_bersih"] <= 0 else "") + "</i>")
+    for judul, kunci in (("Jangka menengah (3–6 bulan)", "menengah"), ("Jangka panjang (1–3 tahun)", "panjang")):
+        lolos = [s for s in h["saham"] if s.get(kunci) and s[kunci]["status"] == "lolos"]
+        lolos.sort(key=lambda s: -(s["panjang"]["skor"] if kunci == "panjang" else (s["menengah"]["yoy"] or 0)))
+        b += ["", f"<b>{judul}</b>"]
+        if not lolos:
+            b.append("Tidak ada saham yang memenuhi semua syarat.")
+        for s in lolos[:5]:
+            m = s[kunci]
+            b.append(f"• <b>{s['kode']}</b> {rp(s['harga'])} | " + (
+                f"nilai wajar {rp(m['nilai_wajar'])}, diskon {m['diskon'] * 100:.0f}%" if kunci == "panjang" else
+                f"masuk {rp(m['masuk'][0])}–{rp(m['masuk'][1])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}"))
+        if len(lolos) > 5:
+            b.append(f"  dan {len(lolos) - 5} lainnya di web app")
+    if url:
+        b += ["", f'<a href="{e(url)}">Buka web app</a>']
+    b.append("\n<i>Hasil saringan aturan, bukan jaminan untung.</i>")
+    return "\n".join(b)
