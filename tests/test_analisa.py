@@ -40,7 +40,7 @@ def test_simulasi(bar, hasil, isi, keluar):
 def _datar(harga=1000.0, split=None):
     idx = pd.bdate_range("2021-12-01", "2026-12-30")
     df = pd.DataFrame({k: harga for k in ("Open", "High", "Low", "Close")}, index=idx)
-    df["Volume"], df["Split"] = 1e7, 0.0
+    df["Volume"], df["Split"], df["Dividen"] = 1e7, 0.0, 0.0
     if split:
         df.loc[split, "Split"] = 2.0
     return df
@@ -117,7 +117,7 @@ def pasar_acak(n, benih, awal=2000):
     c = awal * np.exp(np.cumsum(g.normal(.0006, .02, n)))
     o = np.r_[awal, c[:-1]] * np.exp(g.normal(0, .005, n))
     h, l = np.maximum(o, c) * (1 + abs(g.normal(0, .008, n))), np.minimum(o, c) * (1 - abs(g.normal(0, .008, n)))
-    return pd.DataFrame({"Open": o, "High": h, "Low": l, "Close": c, "Volume": g.lognormal(17, .6, n), "Split": 0.0}, index=idx)
+    return pd.DataFrame({"Open": o, "High": h, "Low": l, "Close": c, "Volume": g.lognormal(17, .6, n), "Split": 0.0, "Dividen": 0.0}, index=idx)
 
 
 def test_sinyal_tidak_mengintip_masa_depan():
@@ -131,6 +131,7 @@ def test_sinyal_tidak_mengintip_masa_depan():
 
 
 class TickerPalsu:
+    ticker = "UJI"
     def __init__(self, s): self.b = sum(map(ord, s))
     def get_info(self): return {"longName": f"PT Uji {self.b}", "sector": "Industrials", "financialCurrency": "IDR", "sharesOutstanding": 1e9}
     def _t(self, freq, d):
@@ -138,7 +139,7 @@ class TickerPalsu:
         return pd.DataFrame({k: {a: b * .95 ** i for a, b in d.items()} for i, k in enumerate(kol)})
     def get_income_stmt(self, freq="yearly"): return self._t(freq, {"NetIncome": (55e9 if freq == "quarterly" else 200e9) * (1 + self.b % 5 / 5), "TotalRevenue": 1e12})
     def get_balance_sheet(self, freq="yearly"): return self._t(freq, {"StockholdersEquity": 1e12, "TotalDebt": 3e11, "TotalAssets": 2e12, "OrdinarySharesNumber": 1e9})
-    def get_cash_flow(self): return self._t("yearly", {"OperatingCashFlow": 2e11})
+    def get_cash_flow(self, freq="yearly"): return self._t("yearly", {"OperatingCashFlow": 2e11})
 
 
 @pytest.fixture
@@ -146,7 +147,7 @@ def lingkungan(monkeypatch, tmp_path):
     def unduh(simbol, **_):
         b = {}
         for s in simbol:
-            d = pasar_acak(1250, sum(map(ord, s)), 16000 if s == "IDR=X" else 2000).rename(columns={"Split": "Stock Splits"})
+            d = pasar_acak(1250, sum(map(ord, s)), 16000 if s == "IDR=X" else 2000).rename(columns={"Split": "Stock Splits", "Dividen": "Dividends"})
             d.index = d.index.tz_localize("Asia/Jakarta"); b[s] = d
         return pd.concat(b, axis=1)
     monkeypatch.setattr(ambil_data.yf, "download", unduh)
@@ -205,3 +206,34 @@ def test_kirim_tidak_pernah_menggagalkan(monkeypatch, capsys, chat, tolak, pesan
     assert kirim_telegram.kirim("halo") is (isi_log == "Pesan terkirim")
     log = capsys.readouterr().out
     assert isi_log in log and "RAHASIA" not in log and ke == terkirim_ke
+
+
+def test_ex_dividen_bukan_pelemahan():
+    df = _datar(3060.0)
+    df.iloc[-1, :4] = 2870.0  # turun 190 (6,2%)
+    assert analisa.peringatan(analisa.indikator(df)), "tanpa dividen: memang harus diperingatkan"
+    df.loc[df.index[-1], "Dividen"] = 190.0
+    assert not analisa.peringatan(analisa.indikator(df))
+    df.loc[df.index[-1], "Close"] = 2600.0  # turun jauh melebihi dividen
+    assert analisa.peringatan(analisa.indikator(df))
+
+
+def test_kas_12_bulan_negatif_menggugurkan():
+    w = analisa.nilai_wajar(_fund(), _datar(), FX, CFG["panjang"])
+    nilai = lambda k: analisa.panjang(_fund(kas_12_bulan=k), w, 700, CFG["panjang"])
+    assert nilai([-1e9, "2026-09-30"])["status"] == "gugur" and nilai([1e9, "2026-09-30"])["status"] == "lolos"
+    assert nilai(None)["status"] == "lolos" and nilai(None)["kas_belum_dicek"]
+    assert nilai([-1e9, "2025-12-31"])["kas_belum_dicek"], "sama dengan data tahunan, bukan data baru"
+
+
+def test_ambil_kas_12_bulan():
+    kol = pd.to_datetime(["2025-12-31", "2026-03-31", "2026-06-30", "2026-09-30"])
+    q = pd.DataFrame({k: {"OperatingCashFlow": v} for k, v in zip(kol, (4.0, -3.0, -5.0, 1.0))})
+    class T:
+        ticker = "UJI"
+        def __init__(self, a, q): self.a, self.q = a, q
+        def get_cash_flow(self, freq): return self.a if freq == "trailing" else self.q
+    assert ambil_data._kas_12_bulan(T(pd.DataFrame(), q)) == [-3.0, "2026-09-30"]
+    assert ambil_data._kas_12_bulan(T(q[[kol[3]]], q)) == [1.0, "2026-09-30"]
+    assert ambil_data._kas_12_bulan(T(pd.DataFrame(), q.iloc[:, 1:])) is None
+    assert ambil_data._kas_12_bulan(T(None, q)) is None

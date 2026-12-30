@@ -67,6 +67,10 @@ def rp(x):
     return f"{x:,.0f}".replace(",", ".")
 
 
+def rentang(m):
+    return rp(m[0]) if m[0] == m[1] else f"{rp(m[0])}–{rp(m[1])}"
+
+
 def pct(x, d=1):
     return f"{x * 100:+.{d}f}%".replace(".", ",")
 
@@ -82,20 +86,21 @@ def susun(h, pegangan, url):
                 b.append(f"• {e(p['kode'])}: data tidak tersedia, cek di Stockbit")
             else:
                 b.append(f"• {e(p['kode'])} {rp(p['harga'])}: " +
-                         ("⚠️ " + e("; ".join(p["peringatan"])) if p["peringatan"] else "tidak ada tanda pelemahan"))
+                         ("⚠️ " + e("; ".join(p["peringatan"])) if p["peringatan"] else "tidak ada tanda pelemahan") +
+                         (f" (hari ini ex-dividen Rp{rp(p['dividen'])}, harga wajar turun sebesar itu)" if p.get("dividen") else ""))
         b.append("")
     b.append("<b>Rencana harian, hari bursa berikutnya</b>")
     u = h["uji_harian"]
     if not h["harian"]:
         b.append("Tidak ada saham yang memenuhi syarat.")
     for r in h["harian"]:
-        b.append(f"• <b>{r['kode']}</b> ({r['pola']})\n   Masuk {rp(r['masuk'][0])}–{rp(r['masuk'][1])} | Target {rp(r['target'])} | Cut loss {rp(r['cut_loss'])}")
+        b.append(f"• <b>{r['kode']}</b> ({r['pola']})\n   Masuk {rentang(r['masuk'])} | Target {rp(r['target'])} | Cut loss {rp(r['cut_loss'])}")
     if u.get("transaksi"):
         b.append(f"<i>Uji historis: {u['transaksi']} transaksi, rata-rata {pct(u['rata_bersih'], 2)} per transaksi setelah biaya." +
                  (" Aturan ini belum terbukti untung, pakai untuk simulasi saja." if u["rata_bersih"] <= 0 else "") + "</i>")
     for judul, kunci in (("Jangka menengah (3–6 bulan)", "menengah"), ("Jangka panjang (1–3 tahun)", "panjang")):
         lolos = [s for s in h["saham"] if s.get(kunci) and s[kunci]["status"] == "lolos"]
-        lolos.sort(key=lambda s: -(s["panjang"]["skor"] if kunci == "panjang" else (s["menengah"]["yoy"] or 0)))
+        lolos.sort(key=lambda s: (s["panjang"]["taksiran_berjauhan"], -s["panjang"]["skor"]) if kunci == "panjang" else (False, -(s["menengah"]["yoy"] or 0)))
         b += ["", f"<b>{judul}</b>"]
         if not lolos:
             b.append("Tidak ada saham yang memenuhi semua syarat.")
@@ -104,7 +109,7 @@ def susun(h, pegangan, url):
             b.append(f"• <b>{s['kode']}</b> {rp(s['harga'])} | " + (
                 f"nilai wajar {rp(m['nilai_wajar'])} (taksiran {rp(min(m['rinci_nilai'].values()))}–{rp(max(m['rinci_nilai'].values()))})" +
                 (" ⚠️ belum tentu murah" if m["taksiran_berjauhan"] else "") if kunci == "panjang" else
-                f"masuk {rp(m['masuk'][0])}–{rp(m['masuk'][1])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}"))
+                f"masuk {rentang(m['masuk'])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}"))
         if len(lolos) > 5:
             b.append(f"  dan {len(lolos) - 5} lainnya di web app")
     if url:

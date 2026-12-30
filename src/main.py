@@ -111,7 +111,7 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
         a, f = d.iloc[-1], fund.get(k)
         s = {"kode": k, "nama": f["nama"] if f else k, "sektor": f["sektor"] if f else "",
              "harga": float(a["Close"]), "ubah": float(a["Close"] / d["Close"].iloc[-2] - 1),
-             "peringatan": analisa.peringatan(d), "panjang": None, "menengah": None}
+             "peringatan": analisa.peringatan(d), "dividen": float(a["Dividen"]) or None, "panjang": None, "menengah": None}
         w = analisa.nilai_wajar(f, d, fx, cfg["panjang"]) if f else None
         if w:
             s.update(per=w["per"], pbv=w["pbv"], laporan=f["neraca_akhir"]["tgl"])
@@ -142,6 +142,7 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
 
     if baru or paksa:
         pg = [{"kode": k, "harga": float(data[k]["Close"].iloc[-1]) if k in data else None,
+               "dividen": float(data[k]["Dividen"].iloc[-1]) if k in data else 0,
                "peringatan": analisa.peringatan(data[k]) if k in data else []} for k in pegang]
         kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", "")))
     else:

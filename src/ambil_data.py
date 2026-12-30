@@ -20,7 +20,8 @@ def _rapikan(df):
     idx = pd.to_datetime(df.index)
     df.index = (idx.tz_localize(None) if idx.tz is not None else idx).normalize()
     df["Split"] = df["Stock Splits"].fillna(0) if "Stock Splits" in df else 0.0
-    df = df[KOLOM + ["Split"]].dropna(subset=["Open", "High", "Low", "Close"])
+    df["Dividen"] = df["Dividends"].fillna(0) if "Dividends" in df else 0.0
+    df = df[KOLOM + ["Split", "Dividen"]].dropna(subset=["Open", "High", "Low", "Close"])
     df = df[(df["Close"] > 0) & (df["Low"] > 0)]
     df["Volume"] = df["Volume"].fillna(0)
     df = df[~df.index.duplicated(keep="last")].sort_index()
@@ -63,7 +64,7 @@ EK = ["CommonStockEquity", "StockholdersEquity"]
 
 # Emiten Indonesia umumnya melaporkan arus kas metode langsung, yang di Yahoo punya nama kolom sendiri.
 KAS = ["OperatingCashFlow", "CashFlowFromContinuingOperatingActivities", "CashFlowsfromusedinOperatingActivitiesDirect"]
-VERSI = 2  # naikkan bila isi arsip berubah, supaya arsip lama diambil ulang
+VERSI = 3  # naikkan bila isi arsip berubah, supaya arsip lama diambil ulang
 
 
 def _kas_operasi(kas, kol):
@@ -72,6 +73,24 @@ def _kas_operasi(kas, kol):
         bebas, capex = _angka(kas, ["FreeCashFlow"], kol), _angka(kas, ["CapitalExpenditure"], kol)
         v = bebas - capex if bebas is not None and capex is not None else None
     return v
+
+
+def _kas_12_bulan(t):
+    """Kas operasi 12 bulan terakhir: (angka, tanggal), atau None bila Yahoo tidak menyediakannya."""
+    try:
+        akhir = t.get_cash_flow(freq="trailing")
+        for kol in sorted(akhir.columns, reverse=True):
+            v = _kas_operasi(akhir, kol)
+            if v is not None:
+                return [v, str(pd.Timestamp(kol).date())]
+        q = t.get_cash_flow(freq="quarterly")
+        ada = [(pd.Timestamp(k), _kas_operasi(q, k)) for k in sorted(q.columns)]
+        ada = [x for x in ada if x[1] is not None][-4:]
+        if len(ada) == 4 and 260 <= (ada[-1][0] - ada[0][0]).days <= 290:
+            return [sum(v for _, v in ada), str(ada[-1][0].date())]
+    except Exception as e:  # pelengkap saja, tidak boleh menggagalkan data utama
+        print(f"{t.ticker}: kas operasi 12 bulan tidak terbaca ({type(e).__name__})")
+    return None
 
 
 def fundamental(simbol):
@@ -121,5 +140,5 @@ def fundamental(simbol):
         "mata_uang": info.get("financialCurrency") or None,
         "jumlah_saham": info.get("impliedSharesOutstanding") or info.get("sharesOutstanding"),
         "tahunan": tahunan, "kuartal": kuartal, "neraca_akhir": akhir,
-        "versi": VERSI, "diambil": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "kas_12_bulan": _kas_12_bulan(t), "versi": VERSI, "diambil": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }

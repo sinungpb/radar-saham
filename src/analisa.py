@@ -160,6 +160,9 @@ def panjang(f, w, harga_kini, cfg):
         ko = [t["kas_operasi"] for t in th if t["kas_operasi"] is not None][-3:]
         s.append(_syarat("Kas operasi positif 3 tahun", f"{sum(x > 0 for x in ko)} dari {len(ko)} tahun",
                          None if len(ko) < 3 else all(x > 0 for x in ko)))
+        kini = f.get("kas_12_bulan")
+        if kini and kini[1] > th[-1]["tgl"]:  # tahunan bisa sehat padahal tahun berjalan sudah minus
+            s.append(_syarat("Kas operasi 12 bulan terakhir positif", "positif" if kini[0] > 0 else "negatif", kini[0] > 0))
     lb = [t["laba"] for t in th]
     cagr = (lb[-1] / lb[0]) ** (1 / (len(lb) - 1)) - 1 if len(lb) >= 3 and lb[0] > 0 and lb[-1] > 0 else None
     s.append(_syarat("Laba tumbuh, tanpa tahun rugi",
@@ -181,6 +184,7 @@ def panjang(f, w, harga_kini, cfg):
             "nilai_wajar": bulat(w["nilai"]) if w["nilai"] else None, "diskon": diskon,
             "harga_masuk_maks": bulat(w["nilai"] * (1 - cfg["diskon_min"])) if w["nilai"] else None,
             "rinci_nilai": {k: bulat(v) for k, v in w["rinci"].items()},
+            "kas_belum_dicek": not bank and not (f.get("kas_12_bulan") and f["kas_12_bulan"][1] > th[-1]["tgl"]),
             "taksiran_berjauhan": bool(w["nilai"]) and min(w["rinci"].values()) < harga_kini < w["nilai"],
             "siklikal": f["sektor"] in SIKLIKAL}
 
@@ -302,17 +306,28 @@ def uji_historis(data, cfg, beli, jual, hari=500):
 
 
 # ---------- peringatan ----------
+def tanpa_efek_dividen(d, n=60):
+    """Harga penutupan n hari terakhir, dengan harga sebelum ex-date dikurangi dividennya.
+    Pada ex-date harga wajar turun sebesar dividen, dan itu bukan tanda pelemahan."""
+    d = d.iloc[-n:]
+    if "Dividen" not in d:
+        return d["Close"]
+    sesudahnya = d["Dividen"].iloc[::-1].cumsum().iloc[::-1] - d["Dividen"]
+    return d["Close"] - sesudahnya
+
+
 def peringatan(d):
-    a, b = d.iloc[-1], d.iloc[-2]
+    c = tanpa_efek_dividen(d)
+    ma20 = c.rolling(20).mean()
+    kini, lalu = float(c.iloc[-1]), float(c.iloc[-2])
     p = []
-    ubah = a["Close"] / b["Close"] - 1
+    ubah = kini / lalu - 1
     if ubah <= -0.05:
         p.append(f"turun {_pct(-ubah, 1)} dalam sehari")
-    if a["Close"] < a["ma20"] and b["Close"] >= b["ma20"]:
-        p.append("tembus ke bawah MA20" + (" dengan volume besar" if a["vol_rasio"] >= 1.5 else ""))
-    puncak = d["Close"].iloc[-20:].max()
-    jatuh = 1 - a["Close"] / puncak
-    if jatuh >= 0.08 and a["Close"] < a["ma20"]:
+    if kini < ma20.iloc[-1] and lalu >= ma20.iloc[-2]:
+        p.append("tembus ke bawah MA20" + (" dengan volume besar" if d["vol_rasio"].iloc[-1] >= 1.5 else ""))
+    jatuh = 1 - kini / c.iloc[-20:].max()
+    if jatuh >= 0.08 and kini < ma20.iloc[-1]:
         p.append(f"sudah {_pct(jatuh)} di bawah puncak 20 hari")
     return p
 
