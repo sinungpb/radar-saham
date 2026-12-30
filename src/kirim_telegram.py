@@ -75,7 +75,8 @@ def susun(h, pegangan, url):
         for s in lolos[:5]:
             m = s[kunci]
             b.append(f"• <b>{s['kode']}</b> {rp(s['harga'])} | " + (
-                f"nilai wajar {rp(m['nilai_wajar'])}, diskon {m['diskon'] * 100:.0f}%" if kunci == "panjang" else
+                f"nilai wajar {rp(m['nilai_wajar'])} (taksiran {rp(min(m['rinci_nilai'].values()))}–{rp(max(m['rinci_nilai'].values()))})" +
+                (" ⚠️ belum tentu murah" if m["taksiran_berjauhan"] else "") if kunci == "panjang" else
                 f"masuk {rp(m['masuk'][0])}–{rp(m['masuk'][1])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}"))
         if len(lolos) > 5:
             b.append(f"  dan {len(lolos) - 5} lainnya di web app")

@@ -85,6 +85,21 @@ def test_mata_uang_tak_dikenal_tidak_ditebak():
     assert analisa.nilai_wajar(_fund(mata_uang=None), _datar(), FX, CFG["panjang"]) is None
 
 
+def test_kas_operasi_metode_langsung():
+    k = pd.Timestamp("2025-12-31")
+    assert ambil_data._kas_operasi(pd.DataFrame({k: {"CashFlowsfromusedinOperatingActivitiesDirect": 7.0}}), k) == 7
+    assert ambil_data._kas_operasi(pd.DataFrame({k: {"FreeCashFlow": 5.0, "CapitalExpenditure": -3.0}}), k) == 8
+    assert ambil_data._kas_operasi(pd.DataFrame({k: {"FreeCashFlow": 5.0}}), k) is None
+
+
+def test_kuartal_pembanding_hilang():
+    q = lambda *l: [{"tgl": t, "laba": n * 1e9} for t, n in zip(("2025-06-30", "2025-12-31", "2026-03-31", "2026-06-30", "2026-09-30"), l)]
+    y = analisa._yoy_kuartal(_fund(kuartal=q(20, 25, 25, 25, 30)))
+    assert y["yoy"] == pytest.approx(.25) and y["naik"] and y["teks"] == "Q2 2026 25%, 12 bulan 5%"
+    assert not analisa._yoy_kuartal(_fund(kuartal=q(20, 25, 25, 25, 10)))["naik"], "kuartal terbaru anjlok"
+    assert analisa._yoy_kuartal(_fund())["teks"] == "Q3 2026 50%"
+
+
 def test_status_panjang():
     df = _datar()
     w = analisa.nilai_wajar(_fund(), df, FX, CFG["panjang"])

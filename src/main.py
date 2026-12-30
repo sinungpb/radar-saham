@@ -44,7 +44,7 @@ def ambil_fundamental(saham, umur_hari, jeda):
     batas = datetime.now(timezone.utc) - timedelta(days=umur_hari)
     gagal = 0
     for k in saham:
-        if k in arsip and datetime.fromisoformat(arsip[k]["diambil"]) > batas:
+        if k in arsip and arsip[k].get("versi") == ambil_data.VERSI and datetime.fromisoformat(arsip[k]["diambil"]) > batas:
             continue
         try:
             arsip[k] = ambil_data.fundamental(k + ".JK")

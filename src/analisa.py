@@ -52,15 +52,29 @@ def _laba_ttm(f):
     return f["tahunan"][-1]["laba"]
 
 
+def _nama_kuartal(tgl):
+    t = pd.Timestamp(tgl)
+    return f"Q{(t.month + 2) // 3} {t.year}"
+
+
 def _yoy_kuartal(f):
-    """(pertumbuhan, laba terbaru, tanggal) kuartal terakhir dibanding kuartal sama tahun lalu."""
-    if not f["kuartal"]:
-        return None
-    kini = f["kuartal"][-1]
-    for q in f["kuartal"][:-1]:
-        if 350 <= (pd.Timestamp(kini["tgl"]) - pd.Timestamp(q["tgl"])).days <= 380:
-            g = (kini["laba"] - q["laba"]) / abs(q["laba"]) if q["laba"] else None
-            return None if g is None else (g, kini["laba"], kini["tgl"])
+    """Kuartal terbaru yang punya pembanding tahun lalu. Yahoo sering melewatkan satu kuartal, jadi boleh
+    mundur satu kuartal, asalkan laba 12 bulan terakhir juga dibandingkan dengan tahun buku terakhir."""
+    q = f["kuartal"]
+    for mundur, kini in enumerate(reversed(q[-2:])):
+        for lalu in q:
+            if 350 <= (pd.Timestamp(kini["tgl"]) - pd.Timestamp(lalu["tgl"])).days <= 380 and lalu["laba"]:
+                g = (kini["laba"] - lalu["laba"]) / abs(lalu["laba"])
+                h = {"yoy": g, "kuartal": _nama_kuartal(kini["tgl"]), "naik": g > 0 and kini["laba"] > 0,
+                     "teks": f"{_nama_kuartal(kini['tgl'])} {_pct(g)}"}
+                if mundur:
+                    tahun, ttm = f["tahunan"][-1]["laba"], _laba_ttm(f)
+                    if ttm == tahun or not tahun:
+                        return None
+                    t = (ttm - tahun) / abs(tahun)
+                    h["naik"] = h["naik"] and t > 0
+                    h["teks"] += f", 12 bulan {_pct(t)}"
+                return h
     return None
 
 
@@ -167,6 +181,7 @@ def panjang(f, w, harga_kini, cfg):
             "nilai_wajar": bulat(w["nilai"]) if w["nilai"] else None, "diskon": diskon,
             "harga_masuk_maks": bulat(w["nilai"] * (1 - cfg["diskon_min"])) if w["nilai"] else None,
             "rinci_nilai": {k: bulat(v) for k, v in w["rinci"].items()},
+            "taksiran_berjauhan": bool(w["nilai"]) and min(w["rinci"].values()) < harga_kini < w["nilai"],
             "siklikal": f["sektor"] in SIKLIKAL}
 
 
@@ -186,8 +201,8 @@ def menengah(f, w, d, cfg, nilai_min):
     ma50_lalu = d["ma50"].iloc[-21] if len(d) > 21 else float("nan")
     ada = not pd.isna(ma50_lalu)
     s = [
-        _syarat("Laba kuartal naik dari tahun lalu", _pct(y[0]) if y else "tidak ada data",
-                None if y is None else y[0] > 0 and y[1] > 0),
+        _syarat("Laba kuartal naik dari tahun lalu", y["teks"] if y else "tidak ada data",
+                None if y is None else y["naik"]),
         _syarat("PER di bawah median historis", teks, murah),
         _syarat("Tren naik (di atas MA50, MA50 menanjak)", f"MA50 {bulat(a['ma50']):,}".replace(",", ".") if ada else "tidak ada data",
                 None if not ada else c > a["ma50"] and a["ma50"] > ma50_lalu),
@@ -202,7 +217,7 @@ def menengah(f, w, d, cfg, nilai_min):
     gagal, kurang = any(x["lolos"] is False for x in s), any(x["lolos"] is None for x in s)
     return {"status": "gugur" if gagal else "data kurang" if kurang else "lolos",
             "skor": round(100 * sum(x["lolos"] is True for x in s) / len(s)), "syarat": s,
-            "yoy": y[0] if y else None, "kuartal": y[2] if y else None,
+            "yoy": y["yoy"] if y else None, "kuartal": y["kuartal"] if y else None,
             "masuk": [lo, hi], "cut_loss": sl, "target": tp}
 
 

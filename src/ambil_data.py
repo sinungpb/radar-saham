@@ -61,6 +61,19 @@ NI = ["NetIncomeCommonStockholders", "NetIncome"]
 EK = ["CommonStockEquity", "StockholdersEquity"]
 
 
+# Emiten Indonesia umumnya melaporkan arus kas metode langsung, yang di Yahoo punya nama kolom sendiri.
+KAS = ["OperatingCashFlow", "CashFlowFromContinuingOperatingActivities", "CashFlowsfromusedinOperatingActivitiesDirect"]
+VERSI = 2  # naikkan bila isi arsip berubah, supaya arsip lama diambil ulang
+
+
+def _kas_operasi(kas, kol):
+    v = _angka(kas, KAS, kol)
+    if v is None:  # arus kas bebas = kas operasi + belanja modal (bernilai negatif)
+        bebas, capex = _angka(kas, ["FreeCashFlow"], kol), _angka(kas, ["CapitalExpenditure"], kol)
+        v = bebas - capex if bebas is not None and capex is not None else None
+    return v
+
+
 def fundamental(simbol):
     """Ringkasan mentah laporan keuangan satu emiten, dalam mata uang laporannya."""
     t = yf.Ticker(simbol)
@@ -83,7 +96,7 @@ def fundamental(simbol):
             "utang": _angka(neraca, ["TotalDebt"], kol) if ada_n else None,
             "aset": _angka(neraca, ["TotalAssets"], kol) if ada_n else None,
             "saham": _angka(neraca, ["OrdinarySharesNumber", "ShareIssued"], kol) if ada_n else None,
-            "kas_operasi": _angka(kas, ["OperatingCashFlow"], kol) if ada_k else None,
+            "kas_operasi": _kas_operasi(kas, kol) if ada_k else None,
         })
     kuartal = []
     if laba_q is not None and not laba_q.empty:
@@ -108,5 +121,5 @@ def fundamental(simbol):
         "mata_uang": info.get("financialCurrency") or None,
         "jumlah_saham": info.get("impliedSharesOutstanding") or info.get("sharesOutstanding"),
         "tahunan": tahunan, "kuartal": kuartal, "neraca_akhir": akhir,
-        "diambil": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "versi": VERSI, "diambil": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
