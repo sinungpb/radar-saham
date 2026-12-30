@@ -9,7 +9,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-import ambil_data, analisa, emas, kirim_telegram, main  # noqa: E401,E402
+import ambil_data, analisa, emas, kirim_telegram, main, risiko  # noqa: E401,E402
 
 CFG = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
 
@@ -163,7 +163,7 @@ def test_alur_lengkap(lingkungan, capsys):
     tmp, pesan = lingkungan
     sore = datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB)
     h = main.jalan(sore, jeda=0)
-    assert h["tanggal"] == "2026-12-30" and len(h["saham"]) == 45 and not h["tanpa_laporan"]
+    assert h["tanggal"] == "2026-12-30" and len(h["saham"]) == 45 and not h["tanpa_laporan"] and all(s[k]["risiko"]["tingkat"] in ("low", "medium", "high") for s in h["saham"] for k in ("panjang", "menengah"))
     assert len(pesan) == 1 and "BBCA" in pesan[0] and "<b>Emas</b>" in pesan[0] and (tmp / "web/emas.json").exists() and len(pesan[0]) < 4000
     main.jalan(sore, jeda=0)
     assert len(pesan) == 1, "data yang sama tidak dikirim dua kali"
@@ -277,3 +277,37 @@ def test_gangguan_emas_tidak_menahan_saham(lingkungan, monkeypatch, capsys):
     monkeypatch.setattr(emas, "jalan", rusak)
     main.jalan(datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB), jeda=0)
     assert len(pesan) == 1 and "<b>Emas</b>" not in pesan[0] and "title=Emas" in capsys.readouterr().out
+
+
+U = {"gejolak": .20, "jatuh1": .10, "jatuh3": .20, "transaksi": 500e9, "atr": .015}
+UB = {"gejolak": .60, "jatuh1": .60, "jatuh3": .70, "transaksi": 12e9, "atr": .05}
+P = {"bank": False, "siklikal": False, "taksiran_berjauhan": False, "nilai_wajar": 1400}
+
+
+def test_risiko_panjang():
+    assert risiko.panjang(U, _fund(), 105e9, P)["tingkat"] == "low"
+    f = _fund(); f["neraca_akhir"]["utang"] = 900e9
+    assert risiko.panjang(UB, f, 20e9, {**P, "siklikal": True, "taksiran_berjauhan": True})["tingkat"] == "high"
+    # dua faktor tinggi tidak boleh tertutup faktor lain yang bagus
+    assert risiko.panjang(U, _fund(), 105e9, {**P, "siklikal": True, "taksiran_berjauhan": True})["tingkat"] == "medium"
+    f["neraca_akhir"]["ekuitas"] = -1.0
+    assert risiko.panjang(U, f, 105e9, P)["faktor"][0]["poin"] == 2
+
+
+def test_risiko_laba():
+    assert risiko._laba(_fund(), 105e9)["poin"] == 0
+    assert risiko._laba(_fund(), 60e9)["nilai"] == "pernah turun 40%" and risiko._laba(_fund(), -1)["poin"] == 2
+
+
+def test_risiko_harian_tidak_pernah_low():
+    r = {"masuk": [1500, 1515], "cut_loss": 1490}
+    assert risiko.harian(U, r, {"rata_bersih": -.01}, "mendukung")["tingkat"] == "high"
+    assert risiko.harian(U, r, {}, "mendukung")["tingkat"] == "high"
+    assert risiko.harian(U, r, {"rata_bersih": .01}, "mendukung")["tingkat"] == "medium"
+
+
+def test_risiko_menengah_dan_penurunan_terdalam():
+    m = {"masuk": [980, 1000], "cut_loss": 950}
+    assert risiko.menengah(U, _fund(), 105e9, m, "mendukung")["tingkat"] == "low"
+    assert risiko.menengah(UB, _fund(), 105e9, {**m, "cut_loss": 880}, "lemah")["tingkat"] == "high"
+    assert risiko._jatuh(pd.Series([100, 200, 120, 180.0])) == pytest.approx(.4)

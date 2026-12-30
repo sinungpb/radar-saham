@@ -11,6 +11,7 @@ import ambil_data
 import analisa
 import emas
 import kirim_telegram
+import risiko
 
 AKAR = Path(__file__).resolve().parent.parent
 DATA = AKAR / "web" / "data"
@@ -107,9 +108,11 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
     fund = ambil_fundamental(saham, cfg["umur_fundamental_hari"], jeda)
     fx = mentah["IDR=X"]["Close"]
 
-    daftar, harian = [], []
+    pasar = analisa.pasar(ihsg)
+    daftar, harian, ukuran = [], [], {}
     for k, d in pilihan.items():
         a, f = d.iloc[-1], fund.get(k)
+        ukuran[k] = risiko.ukur_harga(d)
         s = {"kode": k, "nama": f["nama"] if f else k, "sektor": f["sektor"] if f else "",
              "harga": float(a["Close"]), "ubah": float(a["Close"] / d["Close"].iloc[-2] - 1),
              "peringatan": analisa.peringatan(d), "dividen": float(a["Dividen"]) or None, "panjang": None, "menengah": None}
@@ -118,6 +121,8 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
             s.update(per=w["per"], pbv=w["pbv"], laporan=f["neraca_akhir"]["tgl"])
             s["panjang"] = analisa.panjang(f, w, s["harga"], cfg["panjang"])
             s["menengah"] = analisa.menengah(f, w, d, cfg["menengah"], cfg["harian"]["nilai_transaksi_min"])
+            s["panjang"]["risiko"] = risiko.panjang(ukuran[k], f, w["ttm"], s["panjang"])
+            s["menengah"]["risiko"] = risiko.menengah(ukuran[k], f, w["ttm"], s["menengah"], pasar["kondisi"])
         daftar.append(s)
         r = analisa.sinyal_harian(d, cfg["harian"])
         if r and r[-1]["tgl"] == tgl:
@@ -128,11 +133,14 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
     sudah = {(j["tgl"], j["kode"]) for j in jejak}
     jejak += [dict(r) for r in harian if (r["tgl"], r["kode"]) not in sudah]
     tulis(DATA / "jejak.json", jejak[-600:])
+    uji = analisa.uji_historis(pilihan, cfg["harian"], cfg["biaya_beli"], cfg["biaya_jual"])
+    for r in harian:
+        r["risiko"] = risiko.harian(ukuran[r["kode"]], r, uji, pasar["kondisi"])
 
     hasil = {
         "tanggal": str(tgl.date()), "tanggal_teks": f"{tgl.day} {BULAN[tgl.month - 1]} {tgl.year}",
-        "dibuat": sekarang.isoformat(timespec="minutes"), "pasar": analisa.pasar(ihsg),
-        "uji_harian": analisa.uji_historis(pilihan, cfg["harian"], cfg["biaya_beli"], cfg["biaya_jual"]),
+        "dibuat": sekarang.isoformat(timespec="minutes"), "pasar": pasar,
+        "uji_harian": uji,
         "jejak": analisa.ringkas([j for j in jejak if j.get("hasil")]),
         "harian": harian, "saham": daftar, "biaya": [cfg["biaya_beli"], cfg["biaya_jual"]],
         "tidak_terbaca": [k for k in saham if k not in pilihan],

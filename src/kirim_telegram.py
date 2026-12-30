@@ -78,6 +78,10 @@ def pct(x, d=1):
 EMAS = {"mendukung": "kondisi mendukung", "campuran": "kondisi campuran", "menekan": "kondisi belum mendukung"}
 
 
+def label_risiko(m):
+    return f" | {m['risiko']['tingkat'].capitalize()} risk" if m.get("risiko") else ""
+
+
 def baris_emas(m):
     tekan = [f["nama"] for f in m["faktor"] if f["arah"] == -1]
     dukung = [f["nama"] for f in m["faktor"] if f["arah"] == 1]
@@ -112,7 +116,7 @@ def susun(h, pegangan, url, emas=None):
     if not h["harian"]:
         b.append("Tidak ada saham yang memenuhi syarat.")
     for r in h["harian"]:
-        b.append(f"• <b>{r['kode']}</b> ({r['pola']})\n   Masuk {rentang(r['masuk'])} | Target {rp(r['target'])} | Cut loss {rp(r['cut_loss'])}")
+        b.append(f"• <b>{r['kode']}</b> ({r['pola']})\n   Masuk {rentang(r['masuk'])} | Target {rp(r['target'])} | Cut loss {rp(r['cut_loss'])}{label_risiko(r)}")
     if u.get("transaksi"):
         b.append(f"<i>Uji historis: {u['transaksi']} transaksi, rata-rata {pct(u['rata_bersih'], 2)} per transaksi setelah biaya." +
                  (" Aturan ini belum terbukti untung, pakai untuk simulasi saja." if u["rata_bersih"] <= 0 else "") + "</i>")
@@ -127,7 +131,7 @@ def susun(h, pegangan, url, emas=None):
             b.append(f"• <b>{s['kode']}</b> {rp(s['harga'])} | " + (
                 f"nilai wajar {rp(m['nilai_wajar'])} (taksiran {rp(min(m['rinci_nilai'].values()))}–{rp(max(m['rinci_nilai'].values()))})" +
                 (" ⚠️ belum tentu murah" if m["taksiran_berjauhan"] else "") if kunci == "panjang" else
-                f"masuk {rentang(m['masuk'])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}"))
+                f"masuk {rentang(m['masuk'])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}") + label_risiko(m))
         if len(lolos) > 5:
             b.append(f"  dan {len(lolos) - 5} lainnya di web app")
     if emas:

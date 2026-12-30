@@ -126,7 +126,7 @@ def nilai_wajar(f, df, fx, cfg):
         "nilai": median(est.values()) if len(est) >= 2 else None, "rinci": est,
         "per": harga_kini / eps_ttm if eps_ttm > 0 else None,
         "pbv": harga_kini / bvps if bvps > 0 else None,
-        "per_median": per_med, "pbv_median": pbv_med, "roe": roe,
+        "ttm": ttm, "per_median": per_med, "pbv_median": pbv_med, "roe": roe,
     }
 
 

@@ -80,7 +80,8 @@ def nilai(d, cfg):
     kini, semua = hist["1 tahun"][k], hist["1 tahun"]["semua"]
     # Sinyal hanya boleh dipercaya kalau di masa lalu memang membedakan hasil.
     beda = kini["balik_modal"] - semua["balik_modal"] if kini and semua else None
-    terbukti = beda is not None and (beda >= 0.05 if k == "mendukung" else beda <= -0.05 if k == "menekan" else True)
+    # Bulan yang berurutan saling tumpang tindih, jadi contoh di bawah 36 bulan belum cukup.
+    terbukti = beda is not None and kini["bulan"] >= 36 and (beda >= 0.05 if k == "mendukung" else beda <= -0.05 if k == "menekan" else True)
     lalu = lambda kol, n: float(a[kol] / d[kol].iloc[-1 - n] - 1) if len(d) > n else None
     ang = lambda v, n=2: "tidak ada data" if v != v else f"{v:,.{n}f}".replace(",", "_").replace(".", ",").replace("_", ".")
     persen = lambda v: "tidak ada data" if v is None or v != v else f"{v * 100:+.1f}%".replace(".", ",")

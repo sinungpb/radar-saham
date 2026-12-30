@@ -26,7 +26,7 @@ h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-.01em}
 nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
 nav button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;color:var(--kepala-redup);font:500 15px/1 inherit;font-family:inherit;padding:14px 12px;cursor:pointer}
 nav button[aria-selected=true]{color:#fff;border-color:#7FD6B4}
-button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--biru);outline-offset:2px}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--biru);outline-offset:2px}
 nav button:focus-visible{outline-color:#fff;outline-offset:-4px}
 main.w{padding-top:24px;padding-bottom:40px}
 h2{font-size:19px;font-weight:600;margin:0 0 4px}
@@ -55,7 +55,7 @@ summary:hover{background:color-mix(in srgb,var(--garis) 30%,transparent)}
 .isi{padding:0 16px 16px}
 ul{list-style:none;margin:12px 0 0;padding:0}
 li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--garis);font-size:15px}
-li span:last-child{text-align:right;color:var(--redup)}
+li span:last-child:not(.cap){text-align:right;color:var(--redup)}
 li.y::before,li.n::before,li.q::before{flex:0 0 18px;font-weight:600}li.y::before{content:"✓";color:var(--naik)}li.n::before{content:"✕";color:var(--turun)}li.q::before{content:"?";color:var(--awas)}
 li span:first-of-type{flex:1}
 .saring{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
@@ -68,6 +68,9 @@ li span:first-of-type{flex:1}
 .kosong{color:var(--redup);padding:24px 16px;text-align:center}
 footer.w{color:var(--redup);font-size:14px;padding-bottom:32px}
 .gulir{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}th,td{text-align:right;padding:9px 12px;border-top:1px solid var(--garis);white-space:nowrap}th{font-weight:500;color:var(--redup);border-top:0}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+.rsk{display:inline-flex;align-items:flex-end;gap:2px;font-size:14px;font-weight:500;margin-top:4px;color:var(--redup)}.rsk i{width:4px;height:6px;background:var(--garis);border-radius:1px;margin-bottom:4px}.rsk i:nth-child(2){height:9px}.rsk i:nth-child(3){height:12px;margin-right:5px}
+.rsk.low{color:var(--naik)}.rsk.medium{color:var(--awas)}.rsk.high{color:var(--turun)}.rsk.low i:first-child,.rsk.medium i:nth-child(-n+2),.rsk.high i{background:currentColor}
+.ktr{margin:0 0 12px}.saring select{border:1px solid var(--garis);background:var(--kartu);color:var(--tinta);border-radius:8px;padding:8px 10px;font:inherit;font-size:16px;flex:1 1 130px}.dlm{margin:0 -16px -16px}.dlm summary{padding:12px 16px}.dlm ul,.dlm h3{margin-left:16px;margin-right:16px}.dlm ul{padding-bottom:12px}li .cap{align-self:center;margin:0;flex:none}
 .fk{padding:12px 16px;border-top:1px solid var(--garis)}.fk:first-child{border-top:0}.fk .cap{margin:0;flex:none}table.emas{min-width:0}table.emas td,table.emas th{white-space:normal}tr.kini td{background:var(--biru-l);font-weight:600}
 h3{font-size:16px;font-weight:600;margin:24px 0 8px}
 @media(max-width:560px){nav{gap:0}nav button{padding:14px 7px;font-size:14px}.ihsg{text-align:left;display:flex;gap:8px;align-items:baseline}.ihsg .sub{margin:0}}
@@ -85,12 +88,15 @@ const pc=(x,d=1,t=true)=>x==null?'–':(t&&x>0?'+':'')+(x*100).toLocaleString('i
 const x1=x=>x==null?'–':x.toLocaleString('id-ID',{minimumFractionDigits:1,maximumFractionDigits:1})+'x';
 const warna=x=>x>0?'naik':x<0?'turun-t':'';
 const TAB={harian:'Harian',menengah:'Menengah',panjang:'Panjang',emas:'Emas',jejak:'Hasil uji'};
-let H,J=[],M=null,tab='harian',saring={menengah:'lolos',panjang:'lolos'},cari='';
+let H,J=[],M=null,tab='harian',saring={menengah:'lolos',panjang:'lolos'},cari='',fr='semua';
 function tangga(sl,lo,hi,tp,kini){const a=sl-(tp-sl)*.04,b=tp+(tp-sl)*.04,p=v=>Math.max(0,Math.min(100,(v-a)/(b-a)*100));
 return `<div class="tangga" aria-hidden="true"><i class="r" style="left:${p(sl)}%;width:${p(lo)-p(sl)}%"></i><i class="u" style="left:${p(hi)}%;width:${p(tp)-p(hi)}%"></i><i class="m" style="left:${p(lo)}%;width:${Math.max(1.5,p(hi)-p(lo))}%"></i>${kini==null?'':`<i class="t" style="left:${p(kini)}%"></i>`}</div>
 <div class="tiga"><div><span>Cut loss</span><b class="turun-t">${rp(sl)}</b> <small class="kecil">${pc(sl/hi-1)}</small></div><div><span>Area masuk</span><b>${lo===hi?rp(lo):rp(lo)+'–'+rp(hi)}</b></div><div><span>Target</span><b class="naik">${rp(tp)}</b> <small class="kecil">${pc(tp/hi-1)}</small></div></div>`}
 const kepala=(s,cap='')=>`<div class="baris"><div class="kiri"><span class="kode">${e(s.kode)}</span>${cap}<div class="nama">${e(s.nama)}</div></div>`;
 const syarat=l=>'<ul>'+l.map(s=>`<li class="${s.lolos===true?'y':s.lolos===false?'n':'q'}"><span>${e(s.nama)}</span><span>${e(s.nilai)}</span></li>`).join('')+'</ul>';
+const RSK={low:['Low risk',1],medium:['Medium risk',2],high:['High risk',3]};
+const risk=r=>r?`<span class="rsk ${r.tingkat}"><i></i><i></i><i></i>${RSK[r.tingkat][0]}</span>`:'<span class="rsk">Risiko belum bisa dinilai</span>';
+const rinciRisk=r=>r?`<h3>Mengapa ${RSK[r.tingkat][0]}?</h3><ul>${r.faktor.map(f=>`<li><span>${e(f.nama)}<br><small class="kecil">${e(f.nilai)}</small></span><span class="cap ${['lolos','data','gugur'][f.poin]}">${['Rendah','Sedang','Tinggi'][f.poin]}</span></li>`).join('')}</ul>`:'';
 const CAP={lolos:'Lolos',pantau:'Sehat, belum murah',gugur:'Gugur','data kurang':'Data kurang'};
 const cap=s=>`<span class="cap ${s.split(' ')[0]}">${CAP[s]}</span>`;
 function lihatHarian(){const u=H.uji_harian,buruk=!u.transaksi||u.rata_bersih<=0;
@@ -98,26 +104,27 @@ let h=`<h2>Rencana untuk hari bursa berikutnya</h2><p class="ket">Beli hanya jik
 h+=u.transaksi?`<div class="pita ${buruk?'turun':'biru'}">${buruk?'<b>Pakai untuk simulasi saja.</b> ':''}Pada uji historis ${rp(u.transaksi)} transaksi, aturan ini menghasilkan rata-rata ${pc(u.rata_bersih,2)} per transaksi setelah biaya. ${buruk?'Artinya aturan ini belum terbukti untung.':'Hasil masa lalu tidak menjamin hasil berikutnya.'}</div>`:`<div class="pita awas">Belum ada transaksi pada uji historis, jadi aturan ini belum terbukti. Pakai untuk simulasi saja.</div>`;
 if(H.pasar.kondisi==='lemah')h+='<div class="pita awas">Pasar sedang lemah: IHSG di bawah rata-rata 50 dan 200 hari. Sinyal beli lebih sering gagal pada kondisi ini.</div>';
 if(!H.harian.length)h+='<div class="kotak kosong">Tidak ada saham yang memenuhi syarat. Tidak bertransaksi juga sebuah keputusan.</div>';
-for(const r of H.harian)h+=`<div class="kotak">${kepala(r,`<span class="cap pola">${e(r.pola)}</span>`)}<div class="kanan"><b>${rp(r.tutup)}</b><div class="kecil">penutupan</div></div></div>${tangga(r.cut_loss,r.masuk[0],r.masuk[1],r.target,r.tutup)}<ul><li><span>Volume dibanding rata-rata 20 hari</span><span>${x1(r.vol_rasio)}</span></li><li><span>RSI</span><span>${rp(r.rsi)}</span></li></ul></div>`;
+for(const r of H.harian)h+=`<div class="kotak">${kepala(r,`<span class="cap pola">${e(r.pola)}</span>`)}<div class="kanan"><b>${rp(r.tutup)}</b><div class="kecil">penutupan</div></div></div>${tangga(r.cut_loss,r.masuk[0],r.masuk[1],r.target,r.tutup)}<ul><li><span>Volume dibanding rata-rata 20 hari</span><span>${x1(r.vol_rasio)}</span></li><li><span>RSI</span><span>${rp(r.rsi)}</span></li></ul><details class="dlm"><summary>${risk(r.risiko)} <span class="kecil">lihat alasannya</span></summary>${rinciRisk(r.risiko)}</details></div>`;
 const p=H.saham.filter(s=>s.peringatan.length);
 h+=`<h3>Tanda pelemahan (${p.length} saham)</h3><p class="ket">Jika Anda memegang salah satunya, periksa lagi rencana jualnya.</p>`;
 h+=p.length?'<div class="kotak daftar">'+p.map(s=>`<details><summary>${kepala(s)}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div></summary><div class="isi">${e(s.peringatan.join('; '))}.</div></details>`).join('')+'</div>':'<div class="kotak kosong">Tidak ada tanda pelemahan hari ini.</div>';return h}
 function lihatDaftar(k){const pj=k==='panjang',f=saring[k];
 const ada=H.saham.filter(s=>s[k]),n=v=>ada.filter(s=>s[k].status===v).length;
 const nilai=s=>pj?(s[k].status==='lolos'?(s[k].taksiran_berjauhan?1000:2000):s[k].status==='pantau'?500:0)+s[k].skor:s[k].skor*10+Math.max(-5,Math.min(5,s[k].yoy||0));
-const l=ada.filter(s=>(f==='semua'||s[k].status===f)&&(s.kode+' '+s.nama).toLowerCase().includes(cari.toLowerCase())).sort((a,b)=>nilai(b)-nilai(a));
+const l=ada.filter(s=>(f==='semua'||s[k].status===f)&&(fr==='semua'||(s[k].risiko&&s[k].risiko.tingkat===fr))&&(s.kode+' '+s.nama).toLowerCase().includes(cari.toLowerCase())).sort((a,b)=>nilai(b)-nilai(a));
 const pil=pj?['lolos','pantau','semua']:['lolos','semua'];
 let h=pj?`<h2>Jangka panjang, 1–3 tahun</h2><p class="ket">Perusahaan sehat dengan harga jauh di bawah taksiran nilai wajar.</p>`:`<h2>Jangka menengah, 3–6 bulan</h2><p class="ket">Laba kuartalan naik, valuasi di bawah kebiasaannya, dan tren harga naik.</p>`;
-h+=`<div class="saring">${pil.map(v=>`<button data-s="${v}" aria-pressed="${v===f}">${v==='semua'?'Semua':CAP[v]} ${v==='semua'?ada.length:n(v)}</button>`).join('')}<input id="cari" type="search" placeholder="Cari kode" aria-label="Cari kode atau nama saham" value="${e(cari)}"></div>`;
-if(!l.length)return h+`<div class="kotak kosong">${f==='semua'?'Tidak ada saham yang cocok.':'Tidak ada saham di kelompok ini hari ini. Pilih Semua untuk melihat syarat mana yang belum terpenuhi.'}</div>`;
+h+=`<div class="saring">${pil.map(v=>`<button data-s="${v}" aria-pressed="${v===f}">${v==='semua'?'Semua':CAP[v]} ${v==='semua'?ada.length:n(v)}</button>`).join('')}<select id="fr" aria-label="Saring menurut risiko">${['semua','low','medium','high'].map(v=>`<option value="${v}"${v===fr?' selected':''}>${v==='semua'?'Semua risiko':RSK[v][0]}</option>`).join('')}</select><input id="cari" type="search" placeholder="Cari kode" aria-label="Cari kode atau nama saham" value="${e(cari)}"></div>`;
+h+='<p class="kecil ktr">Buka tiap saham untuk melihat alasan tingkat risikonya. Saham Low risk tetap bisa rugi.</p>';
+if(!l.length)return h+`<div class="kotak kosong">${f==='semua'||fr!=='semua'||cari?'Tidak ada saham yang cocok.':'Tidak ada saham di kelompok ini hari ini. Pilih Semua untuk melihat syarat mana yang belum terpenuhi.'}</div>`;
 return h+'<div class="kotak daftar">'+l.map(s=>{const m=s[k];
 const ringkas=pj?`${m.nilai_wajar?`Nilai wajar ${rp(m.nilai_wajar)}, ${m.diskon>=0?'diskon '+pc(m.diskon,0,false):'lebih mahal '+pc(-m.diskon,0,false)+' dari nilai wajar'}`:'Nilai wajar belum bisa dihitung'}`:m.yoy==null?'Laba kuartal: data kurang':`Laba ${e(m.kuartal)} ${pc(m.yoy,0)} dari tahun lalu`;
 const isi=pj?`${syarat(m.syarat)}<h3>Cara nilai wajar dihitung</h3><p class="kecil">Nilai tengah dari taksiran berikut. Harga masuk maksimal ${rp(m.harga_masuk_maks)}.</p>${m.taksiran_berjauhan?'<div class="pita awas"><b>Belum tentu murah.</b> Taksiran terendah masih di bawah harga sekarang. Pelajari dulu alasannya sebelum membeli.</div>':''}<ul>${Object.entries(m.rinci_nilai).map(([a,b])=>`<li><span>${e(a)}</span><span>${rp(b)}</span></li>`).join('')}<li><span>PER sekarang</span><span>${x1(s.per)}</span></li><li><span>PBV sekarang</span><span>${x1(s.pbv)}</span></li><li><span>Laporan terakhir</span><span>${e(s.laporan)}</span></li></ul>${m.bank?'<p class="kecil">Cek NPL dan CAR di Stockbit, karena tidak tersedia di sumber data ini.</p>':''}${m.kas_belum_dicek?'<p class="kecil">Kas operasi 12 bulan terakhir tidak tersedia di sumber data. Di Stockbit, cek Cash From Operations (TTM): sebaiknya positif.</p>':''}${m.siklikal?'<p class="kecil">Laba perusahaan ini mengikuti harga komoditas, jadi nilai wajarnya kurang pasti.</p>':''}`
 :`${m.status==='lolos'?tangga(m.cut_loss,m.masuk[0],m.masuk[1],m.target,s.harga):''}${syarat(m.syarat)}`;
-return `<details><summary>${kepala(s,cap(m.status)+(m.taksiran_berjauhan&&m.status==='lolos'?'<span class="cap data">Belum tentu murah</span>':'')+(s.dividen?'<span class="cap pantau">Ex-dividen</span>':''))}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div><div class="kecil">${ringkas}</div></summary><div class="isi">${isi}</div></details>`}).join('')+'</div>'}
+return `<details><summary>${kepala(s,cap(m.status)+(m.taksiran_berjauhan&&m.status==='lolos'?'<span class="cap data">Belum tentu murah</span>':'')+(s.dividen?'<span class="cap pantau">Ex-dividen</span>':''))}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div><div class="kecil">${ringkas}</div>${risk(m.risiko)}</summary><div class="isi">${isi}${rinciRisk(m.risiko)}</div></details>`}).join('')+'</div>'}
 function lihatEmas(){if(!M)return '<div class="kotak kosong">Data emas belum tersedia. Jalankan lagi "Analisa saham" di GitHub.</div>';
 const N={mendukung:['Kondisi mendukung','biru','Beberapa faktor sedang mendorong harga emas rupiah.'],campuran:['Kondisi campuran','awas','Faktor yang mendorong dan menekan hampir seimbang.'],menekan:['Belum mendukung','turun','Lebih banyak faktor yang menekan harga emas daripada yang mendorong.']}[M.kondisi],p=M.produk;
-let h=`<h2>Emas</h2><p class="ket">Harga dunia per ${e(M.tanggal)}, dihitung ke rupiah. Harga toko lebih tinggi.</p><div class="pita ${N[1]}"><b>${N[0]}.</b> ${N[2]}${M.terbukti?'':' Namun pada riwayat harga, kondisi seperti ini hampir tidak membedakan hasil setahun kemudian, jadi jangan dijadikan satu-satunya alasan.'}</div>`;
+let h=`<h2>Emas</h2><p class="ket">Harga dunia per ${e(M.tanggal)}, dihitung ke rupiah. Harga toko lebih tinggi.</p><div class="pita ${N[1]}"><b>${N[0]}.</b> ${N[2]}${M.terbukti?'':' Namun riwayatnya belum cukup kuat untuk membuktikan sinyal ini, jadi jangan dijadikan satu-satunya alasan.'}</div>`;
 h+=`<div class="kotak angka"><div><span>Per gram</span><b>${rp(M.gram)}</b></div><div><span>US$ per ons</span><b>${rp(M.usd)}</b></div><div><span>1 bulan</span><b class="${warna(M.ubah_1b)}">${pc(M.ubah_1b)}</b></div><div><span>1 tahun</span><b class="${warna(M.ubah_1t)}">${pc(M.ubah_1t)}</b></div><div><span>Dari puncak (US$)</span><b class="${warna(M.dari_puncak)}">${pc(M.dari_puncak,0)}</b></div></div>`;
 const T={'1':['Mendukung','lolos'],'-1':['Menekan','gugur'],'0':['Netral','pantau'],'null':['Info','pantau']};
 for(const g of [...new Set(M.faktor.map(f=>f.kelompok))])h+=`<h3>${e(g)}</h3><div class="kotak daftar">${M.faktor.filter(f=>f.kelompok===g).map(f=>`<div class="fk"><div class="baris"><b>${e(f.nama)}</b><span class="cap ${T[f.arah][1]}">${T[f.arah][0]}</span></div><div class="kecil">${e(f.nilai)}</div></div>`).join('')}</div>`;
@@ -135,13 +142,18 @@ const k=[...H.tidak_terbaca,...H.tanpa_laporan];if(k.length)h+=`<h3>Data yang ku
 function gambar(){$('#nav').innerHTML=Object.entries(TAB).map(([k,v])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${v}</button>`).join('');
 $('#isi').innerHTML=(basi()||'')+(tab==='harian'?lihatHarian():tab==='emas'?lihatEmas():tab==='jejak'?lihatJejak():lihatDaftar(tab))}
 function basi(){const h=(Date.now()-new Date(H.tanggal+'T16:00:00+07:00'))/864e5;return h>5&&!window.CONTOH?`<div class="pita turun">Data terakhir tanggal ${e(H.tanggal_teks)}. Pembaruan otomatis mungkin gagal, jangan dipakai untuk bertransaksi.</div>`:''}
-document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;cari='';gambar();scrollTo(0,0);$(`[data-t=${tab}]`).focus()}if(b.dataset.s){saring[tab]=b.dataset.s;gambar();$(`[data-s=${saring[tab]}]`).focus()}});
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;cari='';fr='semua';gambar();scrollTo(0,0);$(`[data-t=${tab}]`).focus()}if(b.dataset.s){saring[tab]=b.dataset.s;gambar();$(`[data-s=${saring[tab]}]`).focus()}});
+document.addEventListener('change',v=>{if(v.target.id==='fr'){fr=v.target.value;gambar();$('#fr').focus()}});
 document.addEventListener('input',v=>{if(v.target.id==='cari'){cari=v.target.value;gambar();const c=$('#cari');c.focus();c.setSelectionRange(cari.length,cari.length)}});
 async function mulai(){try{if(window.CONTOH){H=CONTOH.hasil;J=CONTOH.jejak;M=CONTOH.emas}else{const a=n=>fetch(`data/${n}.json?${Date.now()}`,{cache:'no-store'});const r=await a('hasil');if(!r.ok)throw 0;H=await r.json();const j=await a('jejak');if(j.ok)J=await j.json();const m=await a('emas');if(m.ok)M=await m.json()}
 $('#tgl').textContent=(window.CONTOH?'CONTOH, data fiktif. ':'')+'Data penutupan '+H.tanggal_teks;
 $('#ihsg').innerHTML=`<b>${rp(H.pasar.ihsg)}</b><p class="sub">IHSG ${pc(H.pasar.ubah)}, pasar ${e(H.pasar.kondisi)}</p>`;gambar()}
 catch(_){$('#tgl').textContent='Belum ada data';$('#isi').innerHTML='<div class="kotak kosong">Data belum tersedia. Jalankan "Analisa saham" di tab Actions pada GitHub, tunggu sampai selesai, lalu muat ulang halaman ini.</div>'}}
-mulai();
+const VERSI='2026-12-30-3';let dimuat=Date.now();
+async function cekVersi(){if(window.CONTOH)return;try{const t=await(await fetch('index.html?'+Date.now(),{cache:'no-store'})).text(),v=(t.match(/VERSI='([^']+)'/)||[])[1];
+if(v&&v!==VERSI&&!location.search.includes(v))location.replace('./?v='+encodeURIComponent(v))}catch(_){}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-dimuat>6e4){dimuat=Date.now();mulai();cekVersi()}});
+mulai();cekVersi();
 </script>
 </body>
 </html>
