@@ -1,38 +1,38 @@
 {
  "tanggal": "2026-12-30",
- "usd": 3564.199951,
+ "usd": 3559.399902,
  "kurs": 18480.0,
- "gram": 2117654.419189,
- "ubah_1b": -0.020822,
- "ubah_1t": -0.129221,
- "dari_puncak": -0.329836,
+ "gram": 2114802.490354,
+ "ubah_1b": -0.022141,
+ "ubah_1t": -0.130393,
+ "dari_puncak": -0.330739,
  "puncak": 5318.399902,
  "skor": -2,
  "kondisi": "menekan",
- "terbukti": true,
+ "terbukti": false,
  "faktor": [
   {
    "kelompok": "Harga emas",
    "nama": "Tren emas dunia",
-   "nilai": "-16,1% dari rata-rata 200 hari",
+   "nilai": "-16,2% dari rata-rata 200 hari",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Dolar AS (DXY)",
-   "nilai": "106,9, +5,8% dari rata-rata 200 hari",
+   "nilai": "106,8, +5,8% dari rata-rata 200 hari",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Bunga obligasi AS 10 tahun",
-   "nilai": "5,08%, 6 bulan lalu 4,48%",
+   "nilai": "5,06%, 6 bulan lalu 4,48%",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Ketakutan pasar (VIX)",
-   "nilai": "15,6",
+   "nilai": "15,5",
    "arah": 0
   },
   {
@@ -131,7 +131,7 @@
   "harga_jual_kembali": 2120000,
   "tanggal_harga": "2026-12-30",
   "impas": 0.144373,
-  "premi": 0.14564
+  "premi": 0.147185
  },
  "usia_data_manual": 14
 }

@@ -1,7 +1,7 @@
 {
  "tanggal": "2026-12-30",
  "tanggal_teks": "30 Des 2026",
- "dibuat": "2026-12-30T21:39+07:00",
+ "dibuat": "2026-12-30T21:59+07:00",
  "pasar": {
   "ihsg": 5151.48877,
   "ubah": 0.006032,
@@ -81,7 +81,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,3x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 51%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "48%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp127 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -120,7 +160,42 @@
      8600
     ],
     "cut_loss": 8100,
-    "target": 9600
+    "target": 9600,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "48%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,8%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 51%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp127 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 4.232417,
    "pbv": 0.954411,
@@ -183,7 +258,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,0x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 38%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "59%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp31 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -222,7 +337,42 @@
      955
     ],
     "cut_loss": 885,
-    "target": 1095
+    "target": 1095,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "59%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "7,3%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 38%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp31 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.493813,
    "pbv": 1.200405,
@@ -283,7 +433,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,4x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 68%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "59%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "40%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp91 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -322,7 +512,42 @@
      2260
     ],
     "cut_loss": 2160,
-    "target": 2460
+    "target": 2460,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "40%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "22%",
+       "poin": 0
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,4%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 68%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp91 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.31516,
    "pbv": 0.700031,
@@ -383,7 +608,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,4x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 20%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "51%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "41%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp27 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -422,7 +687,42 @@
      1260
     ],
     "cut_loss": 1160,
-    "target": 1460
+    "target": 1460,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "41%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "26%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "7,9%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 20%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp27 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 8.337261,
    "pbv": 1.985455,
@@ -485,7 +785,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,9x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 77%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "78%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "75%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp122 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -524,7 +864,42 @@
      3190
     ],
     "cut_loss": 2960,
-    "target": 3650
+    "target": 3650,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "75%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "64%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "7,2%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 77%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp122 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 9.622752,
    "pbv": 2.020545,
@@ -585,7 +960,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,1x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 8%",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "76%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp26 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -624,7 +1039,42 @@
      1055
     ],
     "cut_loss": 985,
-    "target": 1195
+    "target": 1195,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "57%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,6%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 8%",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp26 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 12.390635,
    "pbv": 2.38534,
@@ -687,7 +1137,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,2x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 19%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "50%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "57%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp105 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -726,7 +1216,42 @@
      2500
     ],
     "cut_loss": 2370,
-    "target": 2760
+    "target": 2760,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "57%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "50%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,2%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 19%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp105 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 8.33379,
    "pbv": 1.611937,
@@ -787,7 +1312,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,5x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 9%",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "45%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp183 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -826,7 +1391,42 @@
      5525
     ],
     "cut_loss": 5275,
-    "target": 6025
+    "target": 6025,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "45%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,5%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 9%",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp183 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 7.334068,
    "pbv": 0.920921,
@@ -877,7 +1477,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Modal bank (ekuitas/aset)",
+       "nilai": "17,3%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "56%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "40%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp688 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -916,7 +1556,42 @@
      6050
     ],
     "cut_loss": 5675,
-    "target": 6800
+    "target": 6800,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "40%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "42%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,2%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp688 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 12.520998,
    "pbv": 2.622237,
@@ -969,7 +1644,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Modal bank (ekuitas/aset)",
+       "nilai": "11,5%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 7%",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "52%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp120 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1008,7 +1723,42 @@
      3300
     ],
     "cut_loss": 3170,
-    "target": 3560
+    "target": 3560,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "3,9%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 7%",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp120 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.847175,
    "pbv": 0.724272,
@@ -1059,7 +1809,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Modal bank (ekuitas/aset)",
+       "nilai": "14,5%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 5%",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "60%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp581 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1098,7 +1888,42 @@
      3060
     ],
     "cut_loss": 2880,
-    "target": 3420
+    "target": 3420,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,9%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 5%",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp581 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 7.253685,
    "pbv": 1.360631,
@@ -1151,7 +1976,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Modal bank (ekuitas/aset)",
+       "nilai": "6,9%",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 14%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "52%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp8 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1190,7 +2055,42 @@
      900
     ],
     "cut_loss": 860,
-    "target": 980
+    "target": 980,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "43%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,4%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 14%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp8 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 3.607668,
    "pbv": 0.336309,
@@ -1241,7 +2141,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Modal bank (ekuitas/aset)",
+       "nilai": "11,4%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "55%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp414 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1280,7 +2220,42 @@
      4040
     ],
     "cut_loss": 3820,
-    "target": 4480
+    "target": 4480,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,4%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp414 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.882676,
    "pbv": 1.282359,
@@ -1343,7 +2318,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "3,5x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 72%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "86%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "96%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp252 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1382,7 +2397,42 @@
      655
     ],
     "cut_loss": 570,
-    "target": 825
+    "target": 825,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "96%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "84%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "13,0%",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 72%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp252 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 24.386587,
    "pbv": 1.332992,
@@ -1445,7 +2495,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,4x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 98%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "75%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "81%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp222 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1484,7 +2574,42 @@
      120
     ],
     "cut_loss": 108,
-    "target": 144
+    "target": 144,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "81%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "75%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "10,0%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 98%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp222 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 29.764412,
    "pbv": 1.448296,
@@ -1547,7 +2672,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,3x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 21%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "63%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "43%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp29 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1586,7 +2751,42 @@
      2130
     ],
     "cut_loss": 2020,
-    "target": 2350
+    "target": 2350,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "43%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,2%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 21%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp29 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 4.681382,
    "pbv": 0.960263,
@@ -1649,7 +2849,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "4,6x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 57%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "89%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "98%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp53 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1688,7 +2928,42 @@
      334
     ],
     "cut_loss": 294,
-    "target": 414
+    "target": 414,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "98%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "88%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "12,0%",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 57%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp53 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 21.154624,
    "pbv": 6.467241,
@@ -1751,7 +3026,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,6x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "74%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "93%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp141 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1790,7 +3105,42 @@
      214
     ],
     "cut_loss": 190,
-    "target": 262
+    "target": 262,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "93%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "74%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "11,2%",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp141 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 1.824275,
    "pbv": 1.012314,
@@ -1853,7 +3203,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,1x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "85%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "61%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp12 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1892,7 +3282,42 @@
      228
     ],
     "cut_loss": 206,
-    "target": 272
+    "target": 272,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "61%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "84%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "9,6%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp12 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 144.275974,
    "pbv": 0.368754,
@@ -1955,7 +3380,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,9x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 18%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp13 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -1994,7 +3459,42 @@
      474
     ],
     "cut_loss": 446,
-    "target": 530
+    "target": 530,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "44%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "27%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,9%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 18%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp13 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 4.811998,
    "pbv": 0.74988,
@@ -2057,7 +3557,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,0x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 75%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "54%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "59%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp14 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2096,7 +3636,42 @@
      464
     ],
     "cut_loss": 438,
-    "target": 515
+    "target": 515,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "59%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,6%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 75%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp14 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 6.170808,
    "pbv": 0.967105,
@@ -2155,7 +3730,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "2,2x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "67%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "61%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp24 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "tidak bisa dihitung",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2194,7 +3809,42 @@
      1885
     ],
     "cut_loss": 1725,
-    "target": 2200
+    "target": 2200,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "61%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "67%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "8,5%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp24 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": null,
    "pbv": 1.213908,
@@ -2254,7 +3904,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,0x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 82%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "63%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "46%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp14 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2293,7 +3983,42 @@
      16900
     ],
     "cut_loss": 16100,
-    "target": 18500
+    "target": 18500,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "46%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "31%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,7%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 82%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp14 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 6.54053,
    "pbv": 0.496063,
@@ -2352,7 +4077,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,3x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "79%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "45%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp93 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "tidak bisa dihitung",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2391,7 +4156,42 @@
      25
     ],
     "cut_loss": 22,
-    "target": 31
+    "target": 31,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "45%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "67%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "12,0%",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp93 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 35.343585,
    "pbv": 0.807663,
@@ -2454,7 +4254,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,1x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "62%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "77%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp8 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2493,7 +4333,42 @@
      1305
     ],
     "cut_loss": 1215,
-    "target": 1485
+    "target": 1485,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "77%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "62%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,9%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp8 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 4.617283,
    "pbv": 1.527579,
@@ -2554,7 +4429,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,9x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 10%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "57%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "33%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp24 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2593,7 +4508,42 @@
      6975
     ],
     "cut_loss": 6675,
-    "target": 7575
+    "target": 7575,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "33%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,3%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 10%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp24 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 9.820882,
    "pbv": 1.470102,
@@ -2656,7 +4606,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,1x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 79%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "65%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "70%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp32 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2695,7 +4685,42 @@
      3540
     ],
     "cut_loss": 3310,
-    "target": 4000
+    "target": 4000,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "70%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "61%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,5%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 79%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp32 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 11.824907,
    "pbv": 0.702407,
@@ -2756,7 +4781,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,0x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "31%",
+       "poin": 0
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "27%",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp33 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2795,7 +4860,42 @@
      7275
     ],
     "cut_loss": 7000,
-    "target": 7825
+    "target": 7825,
+    "risiko": {
+     "tingkat": "low",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "27%",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "18%",
+       "poin": 0
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "3,8%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp33 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.987174,
    "pbv": 0.799865,
@@ -2858,7 +4958,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,0x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 92%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "70%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "79%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp25 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2897,7 +5037,42 @@
      1260
     ],
     "cut_loss": 1135,
-    "target": 1510
+    "target": 1510,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "79%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "70%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "9,9%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 92%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp25 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 13.783495,
    "pbv": 0.292103,
@@ -2960,7 +5135,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,7x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 52%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "56%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp16 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -2999,7 +5214,42 @@
      5700
     ],
     "cut_loss": 5375,
-    "target": 6350
+    "target": 6350,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "54%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,7%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 52%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp16 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 2.873796,
    "pbv": 0.231816,
@@ -3062,7 +5312,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,9x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 5%",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp41 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3101,7 +5391,42 @@
      1390
     ],
     "cut_loss": 1305,
-    "target": 1560
+    "target": 1560,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "52%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,1%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 5%",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp41 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 6.549947,
    "pbv": 1.190235,
@@ -3162,7 +5487,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,1x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 58%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "28%",
+       "poin": 0
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "31%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp22 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3201,7 +5566,42 @@
      24675
     ],
     "cut_loss": 24025,
-    "target": 25975
+    "target": 25975,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "31%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "28%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "2,6%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 58%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp22 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 6.392935,
    "pbv": 0.75212,
@@ -3264,7 +5664,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,9x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 35%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "48%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp23 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3303,7 +5743,42 @@
      1240
     ],
     "cut_loss": 1175,
-    "target": 1370
+    "target": 1370,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "48%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,2%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 35%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp23 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 3.008735,
    "pbv": 0.675179,
@@ -3366,7 +5841,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,0x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 18%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "63%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "40%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp19 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3405,7 +5920,42 @@
      775
     ],
     "cut_loss": 735,
-    "target": 855
+    "target": 855,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "40%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "47%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,2%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 18%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp19 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 9.289054,
    "pbv": 1.39491,
@@ -3467,7 +6017,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,8x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 68%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "68%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "74%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp47 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3506,7 +6096,42 @@
      348
     ],
     "cut_loss": 318,
-    "target": 408
+    "target": 408,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "74%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "68%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "8,6%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 68%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp47 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 25.868194,
    "pbv": 1.238544,
@@ -3567,7 +6192,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "3,4x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "64%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "71%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp45 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "tidak bisa dihitung",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3606,7 +6271,42 @@
      1650
     ],
     "cut_loss": 1515,
-    "target": 1920
+    "target": 1920,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "71%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "8,2%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah rugi",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp45 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 16.796356,
    "pbv": 2.576122,
@@ -3669,7 +6369,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,7x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 73%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "49%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp44 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3708,7 +6448,42 @@
      1090
     ],
     "cut_loss": 1020,
-    "target": 1230
+    "target": 1230,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "49%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,4%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 73%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp44 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 14.451128,
    "pbv": 0.664035,
@@ -3769,7 +6544,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,3x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 37%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "51%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "42%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp33 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "lolos",
@@ -3808,7 +6623,42 @@
      1570
     ],
     "cut_loss": 1505,
-    "target": 1700
+    "target": 1700,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "42%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "51%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,1%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 37%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp33 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 7.615766,
    "pbv": 0.723333,
@@ -3871,7 +6721,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,2x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 51%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "31%",
+       "poin": 0
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp39 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -3910,7 +6800,42 @@
      2780
     ],
     "cut_loss": 2630,
-    "target": 3080
+    "target": 3080,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "37%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "29%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,4%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 51%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp39 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.383,
    "pbv": 1.18058,
@@ -3971,7 +6896,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,3x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 14%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp8 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -4010,7 +6975,42 @@
      316
     ],
     "cut_loss": 296,
-    "target": 356
+    "target": 356,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "39%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,3%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 14%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp8 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 7.559872,
    "pbv": 0.656447,
@@ -4072,7 +7072,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,2x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 73%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "81%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp10 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -4111,7 +7151,42 @@
      1350
     ],
     "cut_loss": 1280,
-    "target": 1490
+    "target": 1490,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "53%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "60%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,2%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 73%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp10 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 14.959208,
    "pbv": 0.206763,
@@ -4172,7 +7247,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,6x",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 22%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "58%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "48%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp239 M",
+       "poin": 0
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -4211,7 +7326,42 @@
      2170
     ],
     "cut_loss": 2020,
-    "target": 2470
+    "target": 2470,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "48%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "55%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "6,9%",
+       "poin": 1
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 22%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp239 M",
+       "poin": 0
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 13.232302,
    "pbv": 1.747197,
@@ -4272,7 +7422,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": true
+    "siklikal": true,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,3x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 47%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "42%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp58 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "ya",
+       "poin": 2
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -4311,7 +7501,42 @@
      23750
     ],
     "cut_loss": 22725,
-    "target": 25800
+    "target": 25800,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "42%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "36%",
+       "poin": 1
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "4,3%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 47%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp58 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 10.453663,
    "pbv": 0.826331,
@@ -4374,7 +7599,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "0,1x",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 30%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "72%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "41%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp21 M",
+       "poin": 2
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran berjauhan",
+       "poin": 2
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -4413,7 +7678,42 @@
      1410
     ],
     "cut_loss": 1340,
-    "target": 1550
+    "target": 1550,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "41%",
+       "poin": 1
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "52%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "5,0%",
+       "poin": 0
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "pernah turun 30%",
+       "poin": 1
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp21 M",
+       "poin": 2
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 6.295231,
    "pbv": 12.734927,
@@ -4476,7 +7776,47 @@
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
-    "siklikal": false
+    "siklikal": false,
+    "risiko": {
+     "tingkat": "medium",
+     "faktor": [
+      {
+       "nama": "Utang/ekuitas",
+       "nilai": "1,5x",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Penurunan terdalam 3 tahun",
+       "nilai": "84%",
+       "poin": 2
+      },
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "76%",
+       "poin": 2
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp33 M",
+       "poin": 1
+      },
+      {
+       "nama": "Bergantung harga komoditas",
+       "nilai": "tidak",
+       "poin": 0
+      },
+      {
+       "nama": "Kepastian nilai wajar",
+       "nilai": "taksiran searah",
+       "poin": 0
+      }
+     ]
+    }
    },
    "menengah": {
     "status": "gugur",
@@ -4515,7 +7855,42 @@
      690
     ],
     "cut_loss": 610,
-    "target": 850
+    "target": 850,
+    "risiko": {
+     "tingkat": "high",
+     "faktor": [
+      {
+       "nama": "Gejolak harga setahun",
+       "nilai": "76%",
+       "poin": 2
+      },
+      {
+       "nama": "Penurunan terdalam setahun",
+       "nilai": "81%",
+       "poin": 2
+      },
+      {
+       "nama": "Rugi bila kena batas rugi",
+       "nilai": "11,6%",
+       "poin": 2
+      },
+      {
+       "nama": "Kestabilan laba",
+       "nilai": "selalu naik",
+       "poin": 0
+      },
+      {
+       "nama": "Transaksi per hari",
+       "nilai": "Rp33 M",
+       "poin": 1
+      },
+      {
+       "nama": "Kondisi IHSG",
+       "nilai": "lemah",
+       "poin": 2
+      }
+     ]
+    }
    },
    "per": 5.844913,
    "pbv": 0.47186,
