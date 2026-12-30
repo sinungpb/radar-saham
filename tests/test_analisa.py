@@ -9,7 +9,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-import ambil_data, analisa, emas, kirim_telegram, main, risiko  # noqa: E401,E402
+import ambil_data, analisa, emas, kirim_telegram, main, reksadana, risiko, grafik  # noqa: E401,E402
 
 CFG = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
 
@@ -152,7 +152,8 @@ def lingkungan(monkeypatch, tmp_path):
         return pd.concat(b, axis=1)
     monkeypatch.setattr(ambil_data.yf, "download", unduh)
     monkeypatch.setattr(ambil_data.yf, "Ticker", TickerPalsu)
-    monkeypatch.setattr(main, "DATA", tmp_path / "web"); monkeypatch.setattr(main, "ARSIP", tmp_path / "f.json")
+    monkeypatch.setattr(main, "DATA", tmp_path / "web"); monkeypatch.setattr(main, "ARSIP", tmp_path / "f.json"); monkeypatch.setattr(main, "GRAFIK", tmp_path / "web/grafik")
+    monkeypatch.setattr(reksadana, "unduh", lambda t: _dataset(tmp_path / "rd"))
     pesan = []
     monkeypatch.setattr(kirim_telegram, "kirim", pesan.append)
     monkeypatch.setenv("PEGANGAN", "bbca, ZZZZ.JK")
@@ -168,6 +169,8 @@ def test_alur_lengkap(lingkungan, capsys):
     main.jalan(sore, jeda=0)
     assert len(pesan) == 1, "data yang sama tidak dikirim dua kali"
     j = json.loads((tmp / "web/jejak.json").read_text())
+    assert "<b>Reksa dana</b>" in pesan[0] and {p.stem for p in (tmp / "web/grafik").iterdir()} == {"saham", "reksadana", "emas"}
+    assert json.loads((tmp / "web/emas.json").read_text())["faktor"][-1]["nilai"].startswith("7,00%"), "BI Rate otomatis"
     assert len(j) == len({(x["tgl"], x["kode"]) for x in j})
     assert "ZZZZ" not in capsys.readouterr().out and "ZZZZ" not in (tmp / "web/hasil.json").read_text()
 
@@ -273,10 +276,13 @@ def test_emas_tidak_mengintip_dan_kurs_salah_dibuang():
 
 def test_gangguan_emas_tidak_menahan_saham(lingkungan, monkeypatch, capsys):
     tmp, pesan = lingkungan
-    def rusak(cfg): raise ValueError("uji")
+    def rusak(*_): raise ValueError("uji")
     monkeypatch.setattr(emas, "jalan", rusak)
+    monkeypatch.setattr(reksadana, "unduh", rusak)
     main.jalan(datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB), jeda=0)
-    assert len(pesan) == 1 and "<b>Emas</b>" not in pesan[0] and "title=Emas" in capsys.readouterr().out
+    assert len(pesan) == 1 and "<b>Emas</b>" not in pesan[0] and "Reksa dana" not in pesan[0]
+    log = capsys.readouterr().out
+    assert "title=Emas" in log and "title=Reksa dana" in log
 
 
 U = {"gejolak": .20, "jatuh1": .10, "jatuh3": .20, "transaksi": 500e9, "atr": .015}
@@ -311,3 +317,52 @@ def test_risiko_menengah_dan_penurunan_terdalam():
     assert risiko.menengah(U, _fund(), 105e9, m, "mendukung")["tingkat"] == "low"
     assert risiko.menengah(UB, _fund(), 105e9, {**m, "cut_loss": 880}, "lemah")["tingkat"] == "high"
     assert risiko._jatuh(pd.Series([100, 200, 120, 180.0])) == pytest.approx(.4)
+
+
+def _dataset(akar):
+    for d in ("bibit/funds", "bibit/nav", "macro", "benchmarks"):
+        (akar / d).mkdir(parents=True, exist_ok=True)
+    idx = pd.bdate_range("2019-01-01", "2026-12-29")
+    bln = pd.period_range("2020-01", "2026-10", freq="M").astype(str)
+    pd.DataFrame({"date": ["2026-11-18", "2026-12-20"], "rate": [6, 7]}).to_csv(akar / "macro/bi-rate.csv", index=False)
+    pd.DataFrame({"month": bln, "yoy_percent": 3.0}).to_csv(akar / "macro/inflation.csv", index=False)
+    pd.DataFrame({"month": bln, "1m": 5.0}).to_csv(akar / "macro/deposit-rates.csv", index=False)
+    for n in reksadana.INDEKS.values():
+        pd.DataFrame({"date": idx, "value": np.linspace(1000, 1500, len(idx))}).to_csv(akar / f"benchmarks/{n}.csv", index=False)
+    def dana(kode, jenis, tahunan, **ubah):
+        f = {"symbol": kode, "name": f"Dana {kode}", "type": jenis, "tradeable": 1, "notbuyable": 0, "currency_exchange": {"currency": "IDR"},
+             "expenseratio": {"percentage": .01}, "aum": {"value": 1e12}, "investment_manager": {"name": "PT Uji"}, "asset": [], "holding": []} | ubah
+        (akar / f"bibit/funds/{kode}.json").write_text(json.dumps(f))
+        v = 1000 * (1 + tahunan) ** ((idx - idx[0]).days / 365.25)
+        pd.DataFrame({"date": idx, "nav": v, "nav_adjusted": np.nan}).to_csv(akar / f"bibit/nav/{kode}.csv", index=False)
+    for i, r in enumerate((.02, .05, .06)):
+        dana(f"U{i}", "Pasar Uang", r); dana(f"O{i}", "Obligasi", r); dana(f"S{i}", "Saham", -r, expenseratio={"percentage": .01 * (i + 1)})
+    dana("TUTUP", "Saham", .1, tradeable=0); dana("DOLAR", "Saham", .1, currency_exchange={"currency": "USD"})
+    (akar / "bibit/funds/RUSAK.json").write_text("{")
+    return akar
+
+
+def test_reksadana(tmp_path):
+    h, n, b = reksadana.nilai(_dataset(tmp_path))
+    d = {f["id"]: f for f in h["daftar"]}
+    assert set(d) == {"U0", "U1", "U2", "O0", "O1", "O2", "S0", "S1", "S2"} and h["makro"]["bi_rate"] == 7
+    assert h["makro"]["deposito_1t"] == pytest.approx(.04)  # 5% dipotong pajak 20%
+    assert d["U1"]["r1t"] == pytest.approx(.05, abs=2e-4) and d["U1"]["r3t"] == pytest.approx(.05, abs=2e-4)
+    assert [d[f"U{i}"]["status"] for i in range(3)] == ["gugur", "lolos", "lolos"]
+    assert d["U2"]["risiko"]["tingkat"] == "low" and d["O2"]["risiko"]["tingkat"] == "medium" and d["S0"]["risiko"]["tingkat"] != "low"
+    assert d["S2"]["syarat"][0]["lolos"] is False, "biaya 3% di atas batas"
+    s = pd.Series([100, 110, 99.0], index=pd.to_datetime(["2023-01-01", "2024-01-01", "2026-12-01"]))
+    assert reksadana.ukur(s)["r5t"] is None
+
+
+def test_grafik_harian_lalu_mingguan():
+    idx = pd.bdate_range("2020-01-01", "2026-12-30")
+    g = grafik.susun({"A": pd.Series(range(len(idx)), index=idx, dtype=float), "B": pd.Series(1.0, index=idx[-50:])})
+    t = pd.to_datetime(g["t"])
+    assert t.is_monotonic_increasing and t.is_unique and g["t"][-1] == "2026-12-30" and g["s"]["A"][-1] == len(idx) - 1
+    assert (t > "2026-01-05").sum() > 250 and 180 < (t < "2025-12-01").sum() < 230 and g["s"]["B"][0] is None
+
+
+def test_pesan_dipotong_per_baris():
+    x = kirim_telegram.potong("\n".join(["<b>baris</b>"] * 500))
+    assert len(x) <= 4000 and x.endswith("</b>")

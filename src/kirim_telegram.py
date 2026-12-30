@@ -31,6 +31,13 @@ def _balas_chat_id(bot):
             f"Token ini milik bot @{bot}, dan belum ada pesan masuk ke bot itu. Kirim halo ke @{bot}, lalu jalankan lagi.")
 
 
+def potong(teks, batas=4000):
+    """Batas Telegram 4096 huruf. Dipotong per baris supaya tanda HTML tidak terputus."""
+    while len(teks) > batas and "\n" in teks:
+        teks = teks.rsplit("\n", 1)[0]
+    return teks[:batas]
+
+
 def kirim(teks):
     """True bila terkirim. Gangguan Telegram tidak pernah menggagalkan analisa."""
     token = os.environ.get("TELEGRAM_TOKEN", "").strip()
@@ -49,7 +56,7 @@ def kirim(teks):
             sebab = "yang diisi adalah nomor bot, bukan Chat ID Anda"
         else:
             try:
-                _panggil("sendMessage", chat_id=chat, text=teks[:4000], parse_mode="HTML",
+                _panggil("sendMessage", chat_id=chat, text=potong(teks), parse_mode="HTML",
                          link_preview_options={"is_disabled": True})
                 print(f"Pesan terkirim lewat @{bot}.")
                 return True
@@ -97,7 +104,15 @@ def baris_emas(m):
     return b
 
 
-def susun(h, pegangan, url, emas=None):
+def baris_dana(r):
+    b = ["", "<b>Reksa dana</b>, 3 teratas yang lolos"]
+    for j, nama in (("pasar-uang", "Pasar uang"), ("pendapatan-tetap", "Pendapatan tetap"), ("saham", "Saham")):
+        l = sorted((f for f in r["daftar"] if f["jenis"] == j and f["status"] == "lolos"), key=lambda f: -f["skor"])
+        b.append(f"• {nama}: " + (html.escape(", ".join(f["nama"] for f in l[:3])) if l else "belum ada yang lolos"))
+    return b
+
+
+def susun(h, pegangan, url, emas=None, dana=None):
     e = html.escape
     b = [f"<b>Radar Saham</b>, data penutupan {h['tanggal_teks']}",
          f"IHSG {rp(h['pasar']['ihsg'])} ({pct(h['pasar']['ubah'])}), pasar {h['pasar']['kondisi']}", ""]
@@ -136,6 +151,8 @@ def susun(h, pegangan, url, emas=None):
             b.append(f"  dan {len(lolos) - 5} lainnya di web app")
     if emas:
         b += baris_emas(emas)
+    if dana:
+        b += baris_dana(dana)
     if url:
         b += ["", f'<a href="{e(url)}">Buka web app</a>']
     b.append("\n<i>Hasil saringan aturan, bukan jaminan untung.</i>")

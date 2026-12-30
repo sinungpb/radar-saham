@@ -56,9 +56,9 @@ def _simpul(faktor, paling_rendah=0):
         return None
     rasio = sum(x["poin"] for x in faktor) / (2 * len(faktor))
     t = 0 if rasio < 0.34 else 1 if rasio < 0.60 else 2
-    # Dua faktor atau lebih di titik tinggi tidak boleh tertutup oleh faktor lain yang bagus.
-    if sum(x["poin"] == 2 for x in faktor) >= 2:
-        t = max(t, 1)
+    # Faktor yang tinggi tidak boleh tertutup oleh faktor lain yang bagus: satu saja sudah bukan Low, tiga pasti High.
+    tinggi = sum(x["poin"] == 2 for x in faktor)
+    t = max(t, 2 if tinggi >= 3 else 1 if tinggi else 0)
     return {"tingkat": ("low", "medium", "high")[max(t, paling_rendah)], "faktor": faktor}
 
 

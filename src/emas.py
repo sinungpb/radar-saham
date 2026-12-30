@@ -102,9 +102,14 @@ def nilai(d, cfg):
         "skor": int(x["skor"]), "kondisi": k, "terbukti": bool(terbukti), "faktor": daftar, "riwayat": hist, "sejak": sejak,
         "produk": {**{q: cfg[q] for q in ("produk", "harga_beli", "harga_jual_kembali", "tanggal_harga")}, "impas": impas,
                    "premi": cfg["harga_beli"] / float(a["gram"]) - 1},
-        "usia_data_manual": max((d.index[-1] - pd.Timestamp(cfg[t])).days for t in ("tanggal_harga", "tanggal_bi_rate")),
+        "usia_data_manual": (d.index[-1] - pd.Timestamp(cfg["tanggal_harga"])).days,
     }
 
 
-def jalan(cfg):
-    return nilai(gabung(ambil_data.harga(list(SIMBOL.values()), period="max")), {**BAWAAN, **cfg.get("emas", {})})
+def jalan(cfg, makro=None):
+    d = gabung(ambil_data.harga(list(SIMBOL.values()), period="max"))
+    atur = {**BAWAAN, **cfg.get("emas", {})}
+    if makro and makro["tanggal_bi_rate"] >= atur["tanggal_bi_rate"]:  # BI Rate otomatis dari Bank Indonesia
+        atur.update(bi_rate=makro["bi_rate"], tanggal_bi_rate=makro["tanggal_bi_rate"])
+    deret = {"gram": d["gram"], "usd": d["emas"], "gram200": d["gram"].rolling(200).mean(), "usd200": d["emas"].rolling(200).mean()}
+    return nilai(d, atur), deret

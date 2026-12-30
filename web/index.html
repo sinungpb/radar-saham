@@ -8,150 +8,237 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="ikon-192.png">
 <link rel="apple-touch-icon" href="ikon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Radar Saham">
 <meta name="theme-color" content="#10312F">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{--latar:#EEF2F0;--kartu:#fff;--tinta:#13211F;--redup:#566662;--garis:#D5DEDA;--kepala:#10312F;--kepala-teks:#EAF3F0;--kepala-redup:#A5C1BA;
---naik:#0B6E46;--naik-l:#DCF1E6;--turun:#B3261E;--turun-l:#FBE4E1;--awas:#7A4B00;--awas-l:#FBEBCB;--biru:#1D4F91;--biru-l:#DEE9F7}
-@media(prefers-color-scheme:dark){:root{--latar:#0D1514;--kartu:#152120;--tinta:#E5EDEA;--redup:#9AADA7;--garis:#2A3A37;--kepala:#0A2220;
---naik:#6FD3A3;--naik-l:#15382A;--turun:#FF9A8F;--turun-l:#43201D;--awas:#F2C26B;--awas-l:#3D2D10;--biru:#93BDF3;--biru-l:#1B304B}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--latar);color:var(--tinta);font:400 16px/1.5 "IBM Plex Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
-.w{max-width:860px;margin:0 auto;padding:0 16px}
-header{background:var(--kepala);color:var(--kepala-teks);padding:18px 0 0}
-.atas{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
-h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-.01em}
-.sub{color:var(--kepala-redup);font-size:14px;margin:2px 0 0}
-.ihsg{text-align:right}.ihsg b{font:600 22px/1.2 "IBM Plex Sans Condensed",sans-serif}
-nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
-nav button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;color:var(--kepala-redup);font:500 15px/1 inherit;font-family:inherit;padding:14px 12px;cursor:pointer}
-nav button[aria-selected=true]{color:#fff;border-color:#7FD6B4}
-button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--biru);outline-offset:2px}
-nav button:focus-visible{outline-color:#fff;outline-offset:-4px}
-main.w{padding-top:24px;padding-bottom:40px}
-h2{font-size:19px;font-weight:600;margin:0 0 4px}
-.ket{color:var(--redup);font-size:15px;margin:0 0 16px;max-width:62ch}
-.kotak{background:var(--kartu);border:1px solid var(--garis);border-radius:10px;padding:16px;margin-bottom:12px}
-.pita{border-radius:10px;padding:12px 16px;margin-bottom:16px;font-size:15px}
-.pita.awas{background:var(--awas-l);color:var(--awas)}.pita.turun{background:var(--turun-l);color:var(--turun)}.pita.biru{background:var(--biru-l);color:var(--biru)}
-.baris{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.kode{font:600 20px/1.2 "IBM Plex Sans Condensed",sans-serif}
-.nama{color:var(--redup);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.kiri{min-width:0}.kanan{text-align:right;white-space:nowrap}
-.kanan b{font:600 18px/1.2 "IBM Plex Sans Condensed",sans-serif}
-.naik{color:var(--naik)}.turun-t{color:var(--turun)}.kecil{font-size:14px;color:var(--redup)}
-.cap{display:inline-block;font-size:13px;font-weight:500;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:2px}
-.cap.lolos{background:var(--naik-l);color:var(--naik)}.cap.pantau,.cap.pola{background:var(--biru-l);color:var(--biru)}.cap.gugur{background:var(--turun-l);color:var(--turun)}.cap.data{background:var(--awas-l);color:var(--awas)}
-.tangga{position:relative;height:10px;border-radius:5px;background:var(--garis);margin:20px 0 10px}
-.tangga i{position:absolute;top:0;bottom:0}
-.tangga .r{background:var(--turun);opacity:.45;border-radius:5px 0 0 5px}.tangga .m{background:var(--biru);top:-4px;bottom:-4px;border-radius:3px}.tangga .u{background:var(--naik);opacity:.45;border-radius:0 5px 5px 0}
-.tangga .t{width:3px;margin-left:-1px;background:var(--tinta);top:-6px;bottom:-6px;border-radius:2px}
-.tiga{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:8px;font-size:14px}
-.tiga>:nth-child(2){text-align:center}.tiga>:nth-child(3){text-align:right}
-.tiga span{color:var(--redup);display:block}.tiga b{font:600 18px/1.3 "IBM Plex Sans Condensed",sans-serif}
-details{border-top:1px solid var(--garis)}details:first-child{border-top:0}
-summary{list-style:none;cursor:pointer;padding:14px 16px}summary::-webkit-details-marker{display:none}
-summary:hover{background:color-mix(in srgb,var(--garis) 30%,transparent)}
-.isi{padding:0 16px 16px}
-ul{list-style:none;margin:12px 0 0;padding:0}
-li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--garis);font-size:15px}
-li span:last-child:not(.cap){text-align:right;color:var(--redup)}
-li.y::before,li.n::before,li.q::before{flex:0 0 18px;font-weight:600}li.y::before{content:"✓";color:var(--naik)}li.n::before{content:"✕";color:var(--turun)}li.q::before{content:"?";color:var(--awas)}
-li span:first-of-type{flex:1}
-.saring{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
-.saring button{border:1px solid var(--garis);background:var(--kartu);color:var(--tinta);border-radius:8px;padding:9px 12px;font:500 14px/1.2 inherit;font-family:inherit;cursor:pointer}
-.saring button[aria-pressed=true]{background:var(--tinta);color:var(--latar);border-color:var(--tinta)}
-.saring input{flex:1 1 130px;min-width:0;border:1px solid var(--garis);background:var(--kartu);color:var(--tinta);border-radius:8px;padding:8px 12px;font:inherit;font-size:16px}
-.daftar{padding:0;overflow:hidden}
-.angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}
-.angka span{color:var(--redup);font-size:14px;display:block}.angka b{font:600 22px/1.3 "IBM Plex Sans Condensed",sans-serif}
-.kosong{color:var(--redup);padding:24px 16px;text-align:center}
-footer.w{color:var(--redup);font-size:14px;padding-bottom:32px}
-.gulir{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}th,td{text-align:right;padding:9px 12px;border-top:1px solid var(--garis);white-space:nowrap}th{font-weight:500;color:var(--redup);border-top:0}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
-.rsk{display:inline-flex;align-items:flex-end;gap:2px;font-size:14px;font-weight:500;margin-top:4px;color:var(--redup)}.rsk i{width:4px;height:6px;background:var(--garis);border-radius:1px;margin-bottom:4px}.rsk i:nth-child(2){height:9px}.rsk i:nth-child(3){height:12px;margin-right:5px}
+:root{--latar:#F3F5F3;--kartu:#fff;--tinta:#14201E;--redup:#54635F;--garis:#D8DFDB;--lembut:#E9EEEB;--pita:#10312F;--aksen:#0E5E55;--kuning:#F2C14B;
+--naik:#0B6E46;--naik-l:#DCF1E6;--turun:#B3261E;--turun-l:#FBE4E1;--awas:#7A4B00;--awas-l:#FBEBCB;--biru:#1D4F91;--biru-l:#DEE9F7;--bayang:0 -8px 40px #0004}
+@media(prefers-color-scheme:dark){:root{--latar:#0E1514;--kartu:#17211F;--tinta:#E7EEEB;--redup:#9DAFA9;--garis:#2B3936;--lembut:#1F2B29;--pita:#0B2523;--aksen:#79D0BC;
+--naik:#6FD3A3;--naik-l:#15382A;--turun:#FF9A8F;--turun-l:#43201D;--awas:#F2C26B;--awas-l:#3D2D10;--biru:#93BDF3;--biru-l:#1B304B;--bayang:0 -8px 40px #000a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--latar);color:var(--tinta);font:400 16px/1.5 Archivo,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+h1,h2,h3{font-stretch:110%;font-weight:700;letter-spacing:-.01em;margin:0;text-wrap:balance}h1{font-size:28px;line-height:1.12}h2{font-size:19px;line-height:1.25;margin:30px 0 10px}h3{font-size:16px;margin:26px 0 8px}
+p{margin:0}.ket{color:var(--redup);max-width:64ch;margin-top:6px}.kecil{font-size:14px;color:var(--redup)}
+a{color:var(--aksen)}
+:focus-visible{outline:3px solid var(--biru);outline-offset:2px}
+.app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100dvh}
+.side{background:var(--pita);color:#fff;padding:20px 12px;position:sticky;top:0;height:100dvh;overflow-y:auto;display:flex;flex-direction:column;gap:20px}
+.merek{display:flex;gap:10px;align-items:center;padding:0 8px;color:#fff;text-decoration:none}.merek img{width:38px;height:38px;border-radius:9px;outline:1px solid #ffffff2e}.merek b{font-size:19px;font-stretch:115%;font-weight:800;line-height:1.1}
+nav{display:grid;gap:2px}nav a{display:flex;align-items:center;gap:11px;min-height:44px;padding:9px 12px;border-radius:8px;color:#fff;text-decoration:none;font-weight:600}
+nav a:hover{background:#ffffff1c}nav a[aria-current=page]{background:#fff;color:#14201E}
+nav svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+nav a.sub{min-height:38px;padding:6px 12px 6px 45px;font-weight:500;font-size:15px;color:#ffffffd9}nav a.sub[aria-current=page]{color:#14201E;font-weight:600}
+nav a em{margin-left:auto;font-style:normal;font-size:13px;font-weight:700;min-width:24px;text-align:center;border-radius:12px;padding:0 7px;background:#ffffff2b}nav a[aria-current=page] em{background:var(--kuning)}
+nav a:focus-visible{outline-color:var(--kuning);outline-offset:-3px}
+#waktu{margin-top:auto;font-size:13px;line-height:1.4;padding:0 8px;color:#ffffffc4}
+main{padding:26px clamp(16px,2.6vw,36px) 72px;max-width:1040px;width:100%}
+.atas{display:none}
+.sg{display:none}
+.pita{border-radius:10px;padding:12px 16px;margin-top:16px;font-size:15px}.pita.awas{background:var(--awas-l);color:var(--awas)}.pita.turun{background:var(--turun-l);color:var(--turun)}.pita.biru{background:var(--biru-l);color:var(--biru)}
+.angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:14px 20px;background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:16px 18px;margin-top:16px}
+.angka span{display:block;font-size:14px;color:var(--redup)}.angka b{font-size:21px;font-weight:650;line-height:1.25}.angka small{font-size:14px}
+.naik{color:var(--naik)}.trn{color:var(--turun)}
+.lap{list-style:none;margin:14px 0 0;padding:0;background:var(--kartu);border:1px solid var(--garis);border-radius:12px;overflow:hidden}.lap li+li{border-top:1px solid var(--garis)}
+.brs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;width:100%;padding:13px 16px;border:0;background:none;text-align:left;text-decoration:none;color:inherit;min-height:60px;align-items:center}
+.brs:hover{background:var(--lembut)}.brs:focus-visible{outline-offset:-3px}
+.brs .jd{font-weight:700;font-size:17px;line-height:1.3}.brs .jd.kd{font-size:19px;font-stretch:108%}.brs .kn{text-align:right;white-space:nowrap}.brs .kn b{font-size:17px;font-weight:650}.brs .kn div{font-size:14px}
+.brs .bw{display:flex;flex-wrap:wrap;gap:3px 12px;align-items:center;font-size:14px;color:var(--redup)}
+.cap{display:inline-block;font-size:13px;font-weight:600;border-radius:6px;padding:1px 8px;line-height:1.5}.cap.lolos{background:var(--naik-l);color:var(--naik)}.cap.pantau{background:var(--biru-l);color:var(--biru)}.cap.gugur{background:var(--turun-l);color:var(--turun)}.cap.data{background:var(--awas-l);color:var(--awas)}.cap.info{background:var(--lembut);color:var(--redup)}
+.rsk{display:inline-flex;align-items:flex-end;gap:2px;font-weight:600;font-size:14px;color:var(--redup)}.rsk i{width:4px;height:6px;background:var(--garis);border-radius:1px;margin-bottom:5px}.rsk i:nth-child(2){height:9px}.rsk i:nth-child(3){height:12px;margin-right:5px}
 .rsk.low{color:var(--naik)}.rsk.medium{color:var(--awas)}.rsk.high{color:var(--turun)}.rsk.low i:first-child,.rsk.medium i:nth-child(-n+2),.rsk.high i{background:currentColor}
-.ktr{margin:0 0 12px}.saring select{border:1px solid var(--garis);background:var(--kartu);color:var(--tinta);border-radius:8px;padding:8px 10px;font:inherit;font-size:16px;flex:1 1 130px}.dlm{margin:0 -16px -16px}.dlm summary{padding:12px 16px}.dlm ul,.dlm h3{margin-left:16px;margin-right:16px}.dlm ul{padding-bottom:12px}li .cap{align-self:center;margin:0;flex:none}
-.fk{padding:12px 16px;border-top:1px solid var(--garis)}.fk:first-child{border-top:0}.fk .cap{margin:0;flex:none}table.emas{min-width:0}table.emas td,table.emas th{white-space:normal}tr.kini td{background:var(--biru-l);font-weight:600}
-h3{font-size:16px;font-weight:600;margin:24px 0 8px}
-@media(max-width:560px){nav{gap:0}nav button{padding:14px 7px;font-size:14px}.ihsg{text-align:left;display:flex;gap:8px;align-items:baseline}.ihsg .sub{margin:0}}
+.sr{display:flex;gap:8px;margin-top:16px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(clamp(16px,2.6vw,36px)*-1);padding:2px clamp(16px,2.6vw,36px)}.sr::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--garis);background:var(--kartu);border-radius:9px;padding:8px 13px;font-weight:600;font-size:15px;min-height:44px}.chip:hover{border-color:var(--redup)}.chip[aria-pressed=true]{background:var(--tinta);color:var(--latar);border-color:var(--tinta)}
+.cr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.4fr);gap:8px;margin-top:10px}.cr select,.cr input{width:100%;min-height:44px;border:1.5px solid var(--garis);background:var(--kartu);border-radius:9px;padding:8px 10px;font-size:16px}
+.cr.dua{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.ksg{color:var(--redup);padding:26px 18px;text-align:center;background:var(--kartu);border:1px solid var(--garis);border-radius:12px;margin-top:14px}
+ul.sy{list-style:none;margin:0;padding:0}.sy li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--garis);font-size:15px;align-items:center}.sy li:first-child{border-top:0}.sy li>span:last-child:not(.cap){text-align:right;color:var(--redup)}.sy .ik{flex:0 0 16px;font-weight:700}.sy .ik+span{flex:1}.sy small{display:block;font-size:14px;color:var(--redup)}.sy .cap{flex:none}
+.tg{position:relative;height:10px;border-radius:5px;background:var(--garis);margin:20px 0 10px}.tg i{position:absolute;top:0;bottom:0}.tg .r{background:var(--turun);opacity:.45;border-radius:5px 0 0 5px}.tg .m{background:var(--biru);top:-4px;bottom:-4px;border-radius:3px}.tg .u{background:var(--naik);opacity:.45;border-radius:0 5px 5px 0}.tg .t{width:3px;margin-left:-1px;background:var(--tinta);top:-6px;bottom:-6px;border-radius:2px}
+.tiga{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:8px;font-size:14px}.tiga>:nth-child(2){text-align:center}.tiga>:nth-child(3){text-align:right}.tiga span{color:var(--redup);display:block}.tiga b{font-size:17px;font-weight:650}.tiga small{display:block}
+.gf{background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:14px 0 10px;margin-top:16px}dialog .gf{border:0;padding:4px 0 0;margin-top:8px;background:none}
+.gf .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:0 16px;min-height:52px}.gf .hd b{font-size:22px;font-weight:650;line-height:1.2;display:block}dialog .gf .hd,dialog .gf .wt,dialog .gf .lg{padding-inline:0}
+.gf svg{display:block;width:100%;height:auto;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:crosshair}
+.gf .wt{display:flex;gap:2px;padding:6px 10px 0}.gf .wt button{flex:1;border:0;background:none;border-radius:8px;min-height:40px;font-weight:600;font-size:15px;color:var(--redup);padding:0}.gf .wt button[aria-pressed=true]{background:var(--lembut);color:var(--tinta)}
+.gf .lg{display:flex;flex-wrap:wrap;gap:2px 16px;padding:0 16px;font-size:14px;color:var(--redup)}.lg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:4px}
+.sat{display:inline-flex;border:1.5px solid var(--garis);border-radius:9px;overflow:hidden;flex:none}.sat button{border:0;background:none;padding:6px 11px;min-height:40px;font-weight:600;font-size:14px;color:var(--redup)}.sat button[aria-pressed=true]{background:var(--lembut);color:var(--tinta)}
+.tb{overflow-x:auto;background:var(--kartu);border:1px solid var(--garis);border-radius:12px;margin-top:12px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 14px;text-align:right;border-top:1px solid var(--garis)}th{border-top:0;font-size:14px;font-weight:600;color:var(--redup)}th:first-child,td:first-child{text-align:left}tr.kini td{background:var(--biru-l);font-weight:650}.lebar{min-width:560px;white-space:nowrap}
+.kt{background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:14px 16px;margin-top:12px}
+.pl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.pl button{border:1.5px solid var(--garis);background:var(--kartu);border-radius:10px;padding:10px 6px;font-weight:600;font-size:15px;line-height:1.25;min-height:56px}.pl button[aria-pressed=true]{background:var(--tinta);color:var(--latar);border-color:var(--tinta)}
+dialog{border:0;padding:0;background:var(--kartu);color:var(--tinta);width:min(520px,100vw);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;overflow:hidden}dialog::backdrop{background:#0008}
+dialog[open]{display:flex;flex-direction:column;animation:kanan .22s ease-out}@keyframes kanan{from{transform:translateX(40px);opacity:0}}
+.dk{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:18px 20px 12px;border-bottom:1px solid var(--garis)}.dk h2{margin:0;font-size:22px}.ttp{flex:none;width:44px;height:44px;border-radius:22px;border:0;background:var(--lembut);display:grid;place-items:center;margin:-4px -6px 0 0}.ttp svg{width:20px;height:20px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round}
+.di{overflow-y:auto;overscroll-behavior:contain;padding:12px 20px calc(28px + env(safe-area-inset-bottom));flex:1;-webkit-overflow-scrolling:touch}.di h3:first-child{margin-top:8px}
+.di .angka{padding:0;border:0;background:none;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px;gap:12px}.di .angka b{font-size:18px}
+.brt{display:grid;gap:7px;margin-top:4px}.brt div{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:10px;font-size:15px}.brt span:last-child{text-align:right;color:var(--redup)}.brt i{grid-column:1/-1;height:7px;border-radius:4px;background:linear-gradient(90deg,var(--aksen) var(--v),var(--garis) 0)}
+footer{color:var(--redup);font-size:14px;margin-top:40px;max-width:70ch}
+.lwt{position:absolute;left:-999px}.lwt:focus{left:8px;top:8px;background:#fff;color:#000;padding:10px;z-index:9}
+@media(max-width:900px){.app{display:block}
+.side{position:static;height:0;padding:0;overflow:visible}.side .merek,#waktu,nav a.sub{display:none}
+nav{position:fixed;inset:auto 0 0;z-index:15;background:var(--pita);grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:5px 6px calc(5px + env(safe-area-inset-bottom))}nav a{flex-direction:column;gap:2px;font-size:12.5px;line-height:1.2;padding:6px 1px 5px;justify-content:center;text-align:center;min-height:52px}nav a em{display:none}
+.atas{display:flex;align-items:center;gap:10px;background:var(--pita);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;position:sticky;top:0;z-index:14}.atas img{width:28px;height:28px;border-radius:7px}.atas b{font-stretch:112%;font-weight:800;font-size:17px}.atas span{margin-left:auto;font-size:13px;opacity:.85}
+.sg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;background:var(--lembut);border-radius:11px;padding:3px;margin-bottom:18px}.sg a{display:grid;place-items:center;min-height:42px;border-radius:9px;text-decoration:none;color:var(--redup);font-weight:600;font-size:15px;line-height:1.15;text-align:center;padding:4px}.sg a[aria-current=page]{background:var(--kartu);color:var(--tinta);box-shadow:0 1px 3px #0002}
+main{padding-top:16px;padding-bottom:calc(96px + env(safe-area-inset-bottom))}h1{font-size:25px}
+.cr:not(.dua){grid-template-columns:1fr 1fr}.cr:not(.dua) input{grid-column:1/-1;grid-row:1}
+dialog{width:100vw;height:auto;max-height:92dvh;margin:auto 0 0;border-radius:18px 18px 0 0}dialog[open]{animation:bawah .24s ease-out}@keyframes bawah{from{transform:translateY(80px);opacity:0}}.dk::before{content:"";position:absolute;top:7px;left:50%;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:var(--garis)}.dk{padding-top:20px}
+th,td{padding:10px 10px}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
 </style>
 </head>
 <body>
-<header><div class="w"><div class="atas"><div><h1>Radar Saham</h1><p class="sub" id="tgl">Memuat data…</p></div><div class="ihsg" id="ihsg"></div></div>
-<nav role="tablist" aria-label="Jangka waktu" id="nav"></nav></div></header>
-<main class="w" id="isi" role="tabpanel" aria-live="off"></main>
-<footer class="w">Hasil saringan aturan dari data penutupan Yahoo Finance, bukan jaminan untung dan bukan nasihat investasi. Cek lagi harga dan laporan keuangannya di Stockbit sebelum membeli.</footer>
+<a class="lwt" href="#isi">Lewati menu</a>
+<div class="app">
+<header class="side"><a class="merek" href="#beranda"><img src="ikon-192.png" alt=""><b>Radar Saham</b></a><nav id="nav" aria-label="Menu"></nav><p id="waktu"></p></header>
+<div><div class="atas"><img src="ikon-192.png" alt=""><b>Radar Saham</b><span id="waktu2"></span></div><main id="isi" tabindex="-1"><p class="ket">Memuat data…</p></main></div>
+</div>
+<dialog id="lbr" aria-labelledby="lbrJ"></dialog>
 <script>
 const $=q=>document.querySelector(q),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const rp=x=>x==null?'–':Math.round(x).toLocaleString('id-ID');
-const pc=(x,d=1,t=true)=>x==null?'–':(t&&x>0?'+':'')+(x*100).toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d})+'%';
-const x1=x=>x==null?'–':x.toLocaleString('id-ID',{minimumFractionDigits:1,maximumFractionDigits:1})+'x';
-const warna=x=>x>0?'naik':x<0?'turun-t':'';
-const TAB={harian:'Harian',menengah:'Menengah',panjang:'Panjang',emas:'Emas',jejak:'Hasil uji'};
-let H,J=[],M=null,tab='harian',saring={menengah:'lolos',panjang:'lolos'},cari='',fr='semua';
-function tangga(sl,lo,hi,tp,kini){const a=sl-(tp-sl)*.04,b=tp+(tp-sl)*.04,p=v=>Math.max(0,Math.min(100,(v-a)/(b-a)*100));
-return `<div class="tangga" aria-hidden="true"><i class="r" style="left:${p(sl)}%;width:${p(lo)-p(sl)}%"></i><i class="u" style="left:${p(hi)}%;width:${p(tp)-p(hi)}%"></i><i class="m" style="left:${p(lo)}%;width:${Math.max(1.5,p(hi)-p(lo))}%"></i>${kini==null?'':`<i class="t" style="left:${p(kini)}%"></i>`}</div>
-<div class="tiga"><div><span>Cut loss</span><b class="turun-t">${rp(sl)}</b> <small class="kecil">${pc(sl/hi-1)}</small></div><div><span>Area masuk</span><b>${lo===hi?rp(lo):rp(lo)+'–'+rp(hi)}</b></div><div><span>Target</span><b class="naik">${rp(tp)}</b> <small class="kecil">${pc(tp/hi-1)}</small></div></div>`}
-const kepala=(s,cap='')=>`<div class="baris"><div class="kiri"><span class="kode">${e(s.kode)}</span>${cap}<div class="nama">${e(s.nama)}</div></div>`;
-const syarat=l=>'<ul>'+l.map(s=>`<li class="${s.lolos===true?'y':s.lolos===false?'n':'q'}"><span>${e(s.nama)}</span><span>${e(s.nilai)}</span></li>`).join('')+'</ul>';
-const RSK={low:['Low risk',1],medium:['Medium risk',2],high:['High risk',3]};
-const risk=r=>r?`<span class="rsk ${r.tingkat}"><i></i><i></i><i></i>${RSK[r.tingkat][0]}</span>`:'<span class="rsk">Risiko belum bisa dinilai</span>';
-const rinciRisk=r=>r?`<h3>Mengapa ${RSK[r.tingkat][0]}?</h3><ul>${r.faktor.map(f=>`<li><span>${e(f.nama)}<br><small class="kecil">${e(f.nilai)}</small></span><span class="cap ${['lolos','data','gugur'][f.poin]}">${['Rendah','Sedang','Tinggi'][f.poin]}</span></li>`).join('')}</ul>`:'';
-const CAP={lolos:'Lolos',pantau:'Sehat, belum murah',gugur:'Gugur','data kurang':'Data kurang'};
+const pc=(x,d=1,t=true)=>{if(x==null)return '–';const v=+(x*100).toFixed(d)||0;return (t&&v>0?'+':'')+v.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d})+'%'};
+const kali=x=>x==null?'–':x.toLocaleString('id-ID',{minimumFractionDigits:1,maximumFractionDigits:1})+'x';
+const uang=x=>x==null?'–':x>=1e12?'Rp'+(x/1e12).toLocaleString('id-ID',{maximumFractionDigits:1})+' T':x>=1e9?'Rp'+rp(x/1e9)+' M':'Rp'+rp(x);
+const BL='Jan Feb Mar Apr Mei Jun Jul Agu Sep Okt Nov Des'.split(' '),tg=t=>t?`${+t.slice(8,10)||''} ${BL[t.slice(5,7)-1]} ${t.slice(0,4)}`.trim():'–';
+const wr=x=>x>0?'naik':x<0?'trn':'',ada=x=>x!=null;
+const IK={beranda:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',saham:'<path d="M7 4v3M7 15v5M17 4v4M17 14v6"/><rect x="4.5" y="7" width="5" height="8" rx="1"/><rect x="14.5" y="8" width="5" height="6" rx="1"/>',rd:'<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15.5 3.7A9 9 0 0 1 20.3 8.5h-4.8z"/>',emas:'<path d="M3 19l2-6h6l2 6zM11 19l2-6h6l2 6zM7 12l2-6h6l2 6z"/>',uji:'<path d="M4 4v16h16"/><path d="M8 14l3-4 3 2 5-6"/>'};
+const MENU=[['beranda','Beranda'],['saham','Saham',[['harian','Harian'],['menengah','Menengah'],['panjang','Panjang']]],['rd','Reksa dana',[['pasar-uang','Pasar uang'],['pendapatan-tetap','Pendapatan tetap'],['saham','Saham']]],['emas','Emas'],['uji','Hasil uji']];
+const CAP={lolos:'Lolos',pantau:'Dipantau',gugur:'Gugur','data kurang':'Data kurang'},RSK={low:['Low risk',1],medium:['Medium risk',2],high:['High risk',3]};
+let H,J=[],M=null,R=null,GR={},pos={saham:'panjang',rd:'pasar-uang'},SR={},tujuan='',dariApp=false,hal='';
+const st=k=>SR[k]||(SR[k]={s:'lolos',r:'semua',q:'',u:'skor'});
 const cap=s=>`<span class="cap ${s.split(' ')[0]}">${CAP[s]}</span>`;
-function lihatHarian(){const u=H.uji_harian,buruk=!u.transaksi||u.rata_bersih<=0;
-let h=`<h2>Rencana untuk hari bursa berikutnya</h2><p class="ket">Beli hanya jika harga masuk ke area masuk. Jual di target atau cut loss, atau sebelum bursa tutup.</p>`;
-h+=u.transaksi?`<div class="pita ${buruk?'turun':'biru'}">${buruk?'<b>Pakai untuk simulasi saja.</b> ':''}Pada uji historis ${rp(u.transaksi)} transaksi, aturan ini menghasilkan rata-rata ${pc(u.rata_bersih,2)} per transaksi setelah biaya. ${buruk?'Artinya aturan ini belum terbukti untung.':'Hasil masa lalu tidak menjamin hasil berikutnya.'}</div>`:`<div class="pita awas">Belum ada transaksi pada uji historis, jadi aturan ini belum terbukti. Pakai untuk simulasi saja.</div>`;
-if(H.pasar.kondisi==='lemah')h+='<div class="pita awas">Pasar sedang lemah: IHSG di bawah rata-rata 50 dan 200 hari. Sinyal beli lebih sering gagal pada kondisi ini.</div>';
-if(!H.harian.length)h+='<div class="kotak kosong">Tidak ada saham yang memenuhi syarat. Tidak bertransaksi juga sebuah keputusan.</div>';
-for(const r of H.harian)h+=`<div class="kotak">${kepala(r,`<span class="cap pola">${e(r.pola)}</span>`)}<div class="kanan"><b>${rp(r.tutup)}</b><div class="kecil">penutupan</div></div></div>${tangga(r.cut_loss,r.masuk[0],r.masuk[1],r.target,r.tutup)}<ul><li><span>Volume dibanding rata-rata 20 hari</span><span>${x1(r.vol_rasio)}</span></li><li><span>RSI</span><span>${rp(r.rsi)}</span></li></ul><details class="dlm"><summary>${risk(r.risiko)} <span class="kecil">lihat alasannya</span></summary>${rinciRisk(r.risiko)}</details></div>`;
-const p=H.saham.filter(s=>s.peringatan.length);
-h+=`<h3>Tanda pelemahan (${p.length} saham)</h3><p class="ket">Jika Anda memegang salah satunya, periksa lagi rencana jualnya.</p>`;
-h+=p.length?'<div class="kotak daftar">'+p.map(s=>`<details><summary>${kepala(s)}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div></summary><div class="isi">${e(s.peringatan.join('; '))}.</div></details>`).join('')+'</div>':'<div class="kotak kosong">Tidak ada tanda pelemahan hari ini.</div>';return h}
-function lihatDaftar(k){const pj=k==='panjang',f=saring[k];
-const ada=H.saham.filter(s=>s[k]),n=v=>ada.filter(s=>s[k].status===v).length;
-const nilai=s=>pj?(s[k].status==='lolos'?(s[k].taksiran_berjauhan?1000:2000):s[k].status==='pantau'?500:0)+s[k].skor:s[k].skor*10+Math.max(-5,Math.min(5,s[k].yoy||0));
-const l=ada.filter(s=>(f==='semua'||s[k].status===f)&&(fr==='semua'||(s[k].risiko&&s[k].risiko.tingkat===fr))&&(s.kode+' '+s.nama).toLowerCase().includes(cari.toLowerCase())).sort((a,b)=>nilai(b)-nilai(a));
-const pil=pj?['lolos','pantau','semua']:['lolos','semua'];
-let h=pj?`<h2>Jangka panjang, 1–3 tahun</h2><p class="ket">Perusahaan sehat dengan harga jauh di bawah taksiran nilai wajar.</p>`:`<h2>Jangka menengah, 3–6 bulan</h2><p class="ket">Laba kuartalan naik, valuasi di bawah kebiasaannya, dan tren harga naik.</p>`;
-h+=`<div class="saring">${pil.map(v=>`<button data-s="${v}" aria-pressed="${v===f}">${v==='semua'?'Semua':CAP[v]} ${v==='semua'?ada.length:n(v)}</button>`).join('')}<select id="fr" aria-label="Saring menurut risiko">${['semua','low','medium','high'].map(v=>`<option value="${v}"${v===fr?' selected':''}>${v==='semua'?'Semua risiko':RSK[v][0]}</option>`).join('')}</select><input id="cari" type="search" placeholder="Cari kode" aria-label="Cari kode atau nama saham" value="${e(cari)}"></div>`;
-h+='<p class="kecil ktr">Buka tiap saham untuk melihat alasan tingkat risikonya. Saham Low risk tetap bisa rugi.</p>';
-if(!l.length)return h+`<div class="kotak kosong">${f==='semua'||fr!=='semua'||cari?'Tidak ada saham yang cocok.':'Tidak ada saham di kelompok ini hari ini. Pilih Semua untuk melihat syarat mana yang belum terpenuhi.'}</div>`;
-return h+'<div class="kotak daftar">'+l.map(s=>{const m=s[k];
-const ringkas=pj?`${m.nilai_wajar?`Nilai wajar ${rp(m.nilai_wajar)}, ${m.diskon>=0?'diskon '+pc(m.diskon,0,false):'lebih mahal '+pc(-m.diskon,0,false)+' dari nilai wajar'}`:'Nilai wajar belum bisa dihitung'}`:m.yoy==null?'Laba kuartal: data kurang':`Laba ${e(m.kuartal)} ${pc(m.yoy,0)} dari tahun lalu`;
-const isi=pj?`${syarat(m.syarat)}<h3>Cara nilai wajar dihitung</h3><p class="kecil">Nilai tengah dari taksiran berikut. Harga masuk maksimal ${rp(m.harga_masuk_maks)}.</p>${m.taksiran_berjauhan?'<div class="pita awas"><b>Belum tentu murah.</b> Taksiran terendah masih di bawah harga sekarang. Pelajari dulu alasannya sebelum membeli.</div>':''}<ul>${Object.entries(m.rinci_nilai).map(([a,b])=>`<li><span>${e(a)}</span><span>${rp(b)}</span></li>`).join('')}<li><span>PER sekarang</span><span>${x1(s.per)}</span></li><li><span>PBV sekarang</span><span>${x1(s.pbv)}</span></li><li><span>Laporan terakhir</span><span>${e(s.laporan)}</span></li></ul>${m.bank?'<p class="kecil">Cek NPL dan CAR di Stockbit, karena tidak tersedia di sumber data ini.</p>':''}${m.kas_belum_dicek?'<p class="kecil">Kas operasi 12 bulan terakhir tidak tersedia di sumber data. Di Stockbit, cek Cash From Operations (TTM): sebaiknya positif.</p>':''}${m.siklikal?'<p class="kecil">Laba perusahaan ini mengikuti harga komoditas, jadi nilai wajarnya kurang pasti.</p>':''}`
-:`${m.status==='lolos'?tangga(m.cut_loss,m.masuk[0],m.masuk[1],m.target,s.harga):''}${syarat(m.syarat)}`;
-return `<details><summary>${kepala(s,cap(m.status)+(m.taksiran_berjauhan&&m.status==='lolos'?'<span class="cap data">Belum tentu murah</span>':'')+(s.dividen?'<span class="cap pantau">Ex-dividen</span>':''))}<div class="kanan"><b>${rp(s.harga)}</b><div class="${warna(s.ubah)}">${pc(s.ubah)}</div></div></div><div class="kecil">${ringkas}</div>${risk(m.risiko)}</summary><div class="isi">${isi}${rinciRisk(m.risiko)}</div></details>`}).join('')+'</div>'}
-function lihatEmas(){if(!M)return '<div class="kotak kosong">Data emas belum tersedia. Jalankan lagi "Analisa saham" di GitHub.</div>';
-const N={mendukung:['Kondisi mendukung','biru','Beberapa faktor sedang mendorong harga emas rupiah.'],campuran:['Kondisi campuran','awas','Faktor yang mendorong dan menekan hampir seimbang.'],menekan:['Belum mendukung','turun','Lebih banyak faktor yang menekan harga emas daripada yang mendorong.']}[M.kondisi],p=M.produk;
-let h=`<h2>Emas</h2><p class="ket">Harga dunia per ${e(M.tanggal)}, dihitung ke rupiah. Harga toko lebih tinggi.</p><div class="pita ${N[1]}"><b>${N[0]}.</b> ${N[2]}${M.terbukti?'':' Namun riwayatnya belum cukup kuat untuk membuktikan sinyal ini, jadi jangan dijadikan satu-satunya alasan.'}</div>`;
-h+=`<div class="kotak angka"><div><span>Per gram</span><b>${rp(M.gram)}</b></div><div><span>US$ per ons</span><b>${rp(M.usd)}</b></div><div><span>1 bulan</span><b class="${warna(M.ubah_1b)}">${pc(M.ubah_1b)}</b></div><div><span>1 tahun</span><b class="${warna(M.ubah_1t)}">${pc(M.ubah_1t)}</b></div><div><span>Dari puncak (US$)</span><b class="${warna(M.dari_puncak)}">${pc(M.dari_puncak,0)}</b></div></div>`;
-const T={'1':['Mendukung','lolos'],'-1':['Menekan','gugur'],'0':['Netral','pantau'],'null':['Info','pantau']};
-for(const g of [...new Set(M.faktor.map(f=>f.kelompok))])h+=`<h3>${e(g)}</h3><div class="kotak daftar">${M.faktor.filter(f=>f.kelompok===g).map(f=>`<div class="fk"><div class="baris"><b>${e(f.nama)}</b><span class="cap ${T[f.arah][1]}">${T[f.arah][0]}</span></div><div class="kecil">${e(f.nilai)}</div></div>`).join('')}</div>`;
-h+=`<h3>Setelah dibeli, kapan balik modal?</h3><div class="kotak">${e(p.produk)} dibeli Rp${rp(p.harga_beli)} dan dijual kembali Rp${rp(p.harga_jual_kembali)} (${e(p.tanggal_harga)}). Harga emas harus naik <b>${pc(p.impas,1,false)}</b> dulu sebelum Anda untung.</div>`;
-const n2={semua:'Semua kondisi',mendukung:'Mendukung',campuran:'Campuran',menekan:'Menekan'};
-h+=`<h3>Riwayat sejak ${e(M.sejak)}</h3><p class="ket">Hasil dalam rupiah bila membeli pada akhir tiap bulan. "Balik modal" sudah memperhitungkan selisih harga jual dan beli di atas.</p>`;
-for(const [w,r] of Object.entries(M.riwayat))h+=`<div class="kotak daftar gulir"><table class="emas"><tr><th>Setelah ${e(w)}</th><th>Contoh</th><th>Hasil tengah</th><th>Balik modal</th></tr>${Object.keys(n2).map(k=>`<tr${k===M.kondisi?' class="kini"':''}><td>${n2[k]}${k===M.kondisi?' (sekarang)':''}</td>${r[k]?`<td>${r[k].bulan} bulan</td><td>${pc(r[k].tengah,0)}</td><td>${pc(r[k].balik_modal,0,false)}</td>`:'<td colspan="3">contoh terlalu sedikit</td>'}</tr>`).join('')}</table></div>`;
-const s=M.riwayat['1 tahun'].semua;if(s)h+=`<h3>Kisaran setahun ke depan</h3><div class="kotak">Kalau setahun ke depan mirip dengan 8 dari 10 tahun di masa lalu, harga per gram berada di antara <b>${rp(M.gram*(1+s.bawah))}</b> dan <b>${rp(M.gram*(1+s.atas))}</b>. Ini gambaran dari riwayat, bukan ramalan.</div>`;
-h+=`<p class="ket">Perang, pembelian bank sentral, dan kebijakan mendadak tidak terbaca oleh rumus ini.${M.usia_data_manual>45?' <b>Harga Antam atau BI Rate di config.json sudah lebih dari 45 hari, perbarui dulu.</b>':''}</p>`;return h}
-function kotakUji(u){return u.transaksi?`<div class="kotak angka"><div><span>Transaksi</span><b>${rp(u.transaksi)}</b></div><div><span>Berakhir untung</span><b>${pc(u.persen_untung,0,false)}</b></div><div><span>Rata-rata bersih</span><b class="${warna(u.rata_bersih)}">${pc(u.rata_bersih,2)}</b></div><div><span>Terburuk</span><b class="turun-t">${pc(u.terburuk)}</b></div></div>`:'<div class="kotak kosong">Belum ada transaksi.</div>'}
-function lihatJejak(){const u=H.uji_harian;let h=`<h2>Apakah rencana harian bisa dipercaya?</h2><p class="ket">Tunggu hasil simulasi 2–3 bulan sebelum memakai uang asli.</p><h3>Simulasi sejak tool dipasang</h3>${kotakUji(H.jejak)}`;
-h+=`<h3>Uji historis${u.dari?`, ${e(u.dari)} sampai ${e(u.sampai)}`:''}</h3>${kotakUji(u)}<p class="ket">Sudah dipotong biaya beli ${pc(H.biaya[0],2,false)} dan jual ${pc(H.biaya[1],2,false)}. Hasilnya cenderung terlalu bagus, karena saham yang diuji adalah anggota LQ45 saat ini.</p>`;
-if(J.length)h+=`<h3>Catatan sinyal</h3><div class="kotak daftar gulir"><table><tr><th>Sinyal</th><th>Kode</th><th>Masuk maks</th><th>Target</th><th>Cut loss</th><th>Hasil</th></tr>${[...J].reverse().slice(0,60).map(j=>`<tr><td>${e(j.tgl)}</td><td>${e(j.kode)}</td><td>${rp(j.masuk[1])}</td><td>${rp(j.target)}</td><td>${rp(j.cut_loss)}</td><td class="${warna(j.bersih||0)}">${!j.hasil?'menunggu':j.hasil==='batal'?'batal':e(j.hasil)+' '+pc(j.bersih)}</td></tr>`).join('')}</table></div>`;
-const k=[...H.tidak_terbaca,...H.tanpa_laporan];if(k.length)h+=`<h3>Data yang kurang</h3><p class="ket">${H.tidak_terbaca.length?'Harga tidak terbaca: '+e(H.tidak_terbaca.join(', '))+'. ':''}${H.tanpa_laporan.length?'Laporan keuangan belum bisa dihitung: '+e(H.tanpa_laporan.join(', '))+'.':''}</p>`;return h}
-function gambar(){$('#nav').innerHTML=Object.entries(TAB).map(([k,v])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${v}</button>`).join('');
-$('#isi').innerHTML=(basi()||'')+(tab==='harian'?lihatHarian():tab==='emas'?lihatEmas():tab==='jejak'?lihatJejak():lihatDaftar(tab))}
-function basi(){const h=(Date.now()-new Date(H.tanggal+'T16:00:00+07:00'))/864e5;return h>5&&!window.CONTOH?`<div class="pita turun">Data terakhir tanggal ${e(H.tanggal_teks)}. Pembaruan otomatis mungkin gagal, jangan dipakai untuk bertransaksi.</div>`:''}
-document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;cari='';fr='semua';gambar();scrollTo(0,0);$(`[data-t=${tab}]`).focus()}if(b.dataset.s){saring[tab]=b.dataset.s;gambar();$(`[data-s=${saring[tab]}]`).focus()}});
-document.addEventListener('change',v=>{if(v.target.id==='fr'){fr=v.target.value;gambar();$('#fr').focus()}});
-document.addEventListener('input',v=>{if(v.target.id==='cari'){cari=v.target.value;gambar();const c=$('#cari');c.focus();c.setSelectionRange(cari.length,cari.length)}});
-async function mulai(){try{if(window.CONTOH){H=CONTOH.hasil;J=CONTOH.jejak;M=CONTOH.emas}else{const a=n=>fetch(`data/${n}.json?${Date.now()}`,{cache:'no-store'});const r=await a('hasil');if(!r.ok)throw 0;H=await r.json();const j=await a('jejak');if(j.ok)J=await j.json();const m=await a('emas');if(m.ok)M=await m.json()}
-$('#tgl').textContent=(window.CONTOH?'CONTOH, data fiktif. ':'')+'Data penutupan '+H.tanggal_teks;
-$('#ihsg').innerHTML=`<b>${rp(H.pasar.ihsg)}</b><p class="sub">IHSG ${pc(H.pasar.ubah)}, pasar ${e(H.pasar.kondisi)}</p>`;gambar()}
-catch(_){$('#tgl').textContent='Belum ada data';$('#isi').innerHTML='<div class="kotak kosong">Data belum tersedia. Jalankan "Analisa saham" di tab Actions pada GitHub, tunggu sampai selesai, lalu muat ulang halaman ini.</div>'}}
-const VERSI='2026-12-30-3';let dimuat=Date.now();
-async function cekVersi(){if(window.CONTOH)return;try{const t=await(await fetch('index.html?'+Date.now(),{cache:'no-store'})).text(),v=(t.match(/VERSI='([^']+)'/)||[])[1];
-if(v&&v!==VERSI&&!location.search.includes(v))location.replace('./?v='+encodeURIComponent(v))}catch(_){}}
+const risk=r=>r?`<span class="rsk ${r.tingkat}"><i></i><i></i><i></i>${RSK[r.tingkat][0]}</span>`:'';
+const rinci=r=>r?`<h3>Mengapa ${RSK[r.tingkat][0]}?</h3><ul class="sy">${r.faktor.map(f=>`<li><span>${e(f.nama)}<small>${e(f.nilai)}</small></span><span class="cap ${['lolos','data','gugur'][f.poin]}">${['Rendah','Sedang','Tinggi'][f.poin]}</span></li>`).join('')}</ul>`:'';
+const syarat=l=>`<ul class="sy">${l.map(s=>`<li><span class="ik ${s.lolos===true?'naik':s.lolos===false?'trn':''}">${s.lolos===true?'✓':s.lolos===false?'✕':'?'}</span><span>${e(s.nama)}</span><span>${e(s.nilai)}</span></li>`).join('')}</ul>`;
+const daf=l=>`<ul class="sy">${l.map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('')}</ul>`;
+const kot=l=>`<div class="angka">${l.map(([a,b,c=''])=>`<div><span>${a}</span><b class="${c}">${b}</b></div>`).join('')}</div>`;
+function tangga(sl,lo,hi,tp,kini){const a=sl-(tp-sl)*.04,b=tp+(tp-sl)*.04,p=v=>Math.max(0,Math.min(100,(v-a)/(b-a)*100));
+return `<div class="tg" aria-hidden="true"><i class="r" style="left:${p(sl)}%;width:${p(lo)-p(sl)}%"></i><i class="u" style="left:${p(hi)}%;width:${p(tp)-p(hi)}%"></i><i class="m" style="left:${p(lo)}%;width:${Math.max(1.5,p(hi)-p(lo))}%"></i><i class="t" style="left:${p(kini)}%"></i></div>
+<div class="tiga"><div><span>Batas rugi</span><b class="trn">${rp(sl)}</b><small class="kecil">${pc(sl/hi-1)}</small></div><div><span>Area masuk</span><b>${lo===hi?rp(lo):rp(lo)+'–'+rp(hi)}</b></div><div><span>Target</span><b class="naik">${rp(tp)}</b><small class="kecil">${pc(tp/hi-1)}</small></div></div>`}
+
+/* ---------- grafik ---------- */
+async function muatGrafik(n){if(!GR[n])GR[n]=fetch(`grafik/${n}.json?${H.dibuat}`).then(r=>{if(!r.ok)throw 0;return r.json()});try{return await GR[n]}catch(x){delete GR[n];return null}}
+const WKT=[['1B',30],['6B',182],['1T',365],['3T',1096],['5T',1827],['Maks',1e6]];
+/* o: {t, seri:[{n,v,w,utama}], garis:[{n,v,w}], fmt, persen, awal, kanan} */
+function grafik(el,o){let w=o.awal||'1T';const T=o.t.map(x=>Date.parse(x)),akhir=T[T.length-1],W=el.clientWidth||340,HT=Math.min(280,Math.max(190,W*.56)),k=52,at=12,bw=22;
+const pil=WKT.filter(([,d],i)=>i<3||T[0]<=akhir-d*864e5*.9||(d>=1e6&&T[0]<akhir-1900*864e5));
+function gbr(){const dr=akhir-WKT.find(x=>x[0]===w)[1]*864e5;let a=T.findIndex(x=>x>=dr);if(a<0)a=0;const ix=[];for(let i=a;i<T.length;i++)ix.push(i);
+const S=o.seri.map(s=>{const p=ix.find(i=>ada(s.v[i])),d0=p==null?null:s.v[p];return{...s,d:ix.map(i=>ada(s.v[i])?(o.persen?s.v[i]/d0-1:s.v[i]):null)}}).filter(s=>s.d.some(ada));
+const U=S[0],GS=(o.garis||[]);if(!U){el.querySelector('.kv').innerHTML='<p class="ket">Belum ada riwayat harga.</p>';return}
+let lo=1/0,hi=-1/0;for(const s of S)for(const v of s.d)if(ada(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}const rn=hi-lo||Math.abs(hi)*.02||1;const G=GS.filter(g=>g.v>lo-rn*.6&&g.v<hi+rn*.6);for(const g of G){lo=Math.min(lo,g.v);hi=Math.max(hi,g.v)}const pd=(hi-lo||Math.abs(hi)*.02||1)*.07;lo-=pd;hi+=pd;
+const t0=T[a],X=i=>4+(T[ix[i]]-t0)/(akhir-t0||1)*(W-k-8),Y=v=>at+(hi-v)/(hi-lo)*(HT-at-bw),jl=s=>{let p='',m=1;s.d.forEach((v,i)=>{if(!ada(v)){m=1;return}p+=(m?'M':'L')+X(i).toFixed(1)+' '+Y(v).toFixed(1);m=0});return p};
+const gr=[];const lk=(hi-lo)/3,pk=10**Math.floor(Math.log10(lk)),lg=[1,2,2.5,5,10].map(m=>m*pk).find(m=>m>=lk);for(let v=Math.ceil(lo/lg)*lg;v<=hi;v+=lg)gr.push(v);
+const lb=[];const n=W<420?3:4;for(let q=0;q<=n;q++){const tt=t0+(akhir-t0)*q/n,D=new Date(tt),x=4+(W-k-8)*q/n;lb.push(`<text x="${x.toFixed(0)}" y="${HT-5}" text-anchor="${q?q===n?'end':'middle':'start'}">${akhir-t0>800*864e5?D.getFullYear():akhir-t0>100*864e5?BL[D.getMonth()]+' '+String(D.getFullYear()).slice(2):D.getDate()+' '+BL[D.getMonth()]}</text>`)}
+const nk=U.d.filter(ada),pl=U.d.findIndex(ada),ns=U.d.length-1;let dsr=jl(U);const w1=U.w||'var(--aksen)';
+el.querySelector('.kv').innerHTML=`<svg viewBox="0 0 ${W} ${HT}" role="img" aria-label="Grafik ${e(o.nama)}, ${w}: dari ${o.fmt(nk[0])} menjadi ${o.fmt(nk[nk.length-1])}"><g font-size="12.5" fill="var(--redup)" font-family="inherit">${gr.map(v=>`<line x1="4" x2="${W-k}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="var(--garis)"/><text x="${W-k+6}" y="${(Y(v)+4).toFixed(1)}">${o.sumbu(v)}</text>`).join('')}${lb.join('')}</g>
+${S.length===1||!o.persen?`<path d="${dsr}L${X(ns).toFixed(1)} ${HT-bw}L${X(pl).toFixed(1)} ${HT-bw}Z" fill="${w1}" opacity=".10"/>`:''}
+${G.map(g=>`<line x1="4" x2="${W-k}" y1="${Y(g.v).toFixed(1)}" y2="${Y(g.v).toFixed(1)}" stroke="${g.w}" stroke-width="1.5" stroke-dasharray="5 4"/>`).join('')}
+${S.slice(1).reverse().map(s=>`<path d="${jl(s)}" fill="none" stroke="${s.w}" stroke-width="1.7"/>`).join('')}<path d="${dsr}" fill="none" stroke="${w1}" stroke-width="2.3" stroke-linejoin="round"/>
+<g class="kr" visibility="hidden"><line y1="${at}" y2="${HT-bw}" stroke="var(--tinta)" stroke-width="1"/><circle r="5" fill="${w1}" stroke="var(--kartu)" stroke-width="2"/></g></svg>`;
+el.querySelector('.lg').innerHTML=(S.length>1||G.length)?[...S.map(s=>`<span><i style="background:${s.w||w1}"></i>${e(s.n)}</span>`),...G.map(g=>`<span><i style="background:${g.w}"></i>${e(g.n)} ${o.fmt(g.v)}</span>`)].join(''):'';
+const nl=el.querySelector('.nl');const tulis=i=>{const v=U.d[i],b=o.persen?v:v/nk[0]-1;nl.innerHTML=`<b class="${o.persen?wr(v):''}">${o.fmt(v)}</b><span class="kecil">${o.persen?'':`<span class="${wr(b)}">${pc(b)}</span> · `}${i===ns?(w==='Maks'?'sejak '+tg(o.t[a]):w.replace(/(\d)(.)/,(_,x,y)=>x+(y==='B'?' bulan':' tahun'))+' terakhir'):tg(o.t[ix[i]])}${i!==ns&&S.length>1&&o.persen&&ada(S[1].d[i])?`, ${e(S[1].n.toLowerCase())} ${o.fmt(S[1].d[i])}`:''}</span>`};tulis(ns);
+const sv=el.querySelector('svg'),kr=sv.querySelector('.kr');const ger=ev=>{const r=sv.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width*W;let b=pl,j=1/0;for(let i=pl;i<=ns;i++)if(ada(U.d[i])){const q=Math.abs(X(i)-x);if(q<j){j=q;b=i}}kr.setAttribute('visibility','visible');kr.firstElementChild.setAttribute('x1',X(b));kr.firstElementChild.setAttribute('x2',X(b));kr.lastElementChild.setAttribute('cx',X(b));kr.lastElementChild.setAttribute('cy',Y(U.d[b]));tulis(b)},hab=()=>{kr.setAttribute('visibility','hidden');tulis(ns)};
+sv.addEventListener('pointerdown',ger);sv.addEventListener('pointermove',ger);for(const q of['pointerup','pointerleave','pointercancel'])sv.addEventListener(q,hab)}
+if(!pil.some(x=>x[0]===w))w=pil[pil.length-1][0];
+el.innerHTML=`<div class="hd"><div class="nl"></div>${o.kanan||''}</div><div class="kv"></div><div class="lg"></div><div class="wt" role="group" aria-label="Rentang waktu">${pil.map(([n])=>`<button data-w="${n}" aria-pressed="${n===w}">${n}</button>`).join('')}</div>`;
+el.querySelector('.wt').onclick=v=>{const b=v.target.closest('button');if(!b)return;w=b.dataset.w;el.querySelectorAll('.wt button').forEach(x=>x.setAttribute('aria-pressed',x===b));gbr()};gbr()}
+const smb=v=>Math.abs(v)>=1e6?(v/1e6).toLocaleString('id-ID',{maximumFractionDigits:2})+' jt':v.toLocaleString('id-ID',{maximumFractionDigits:Math.abs(v)<10?1:0});
+const smp=v=>(+(v*100).toFixed(2)||0).toLocaleString('id-ID',{maximumFractionDigits:Math.abs(v)<.1?1:0})+'%';
+async function pasangGrafik(el,nama,buat){const g=await muatGrafik(nama);if(!el.isConnected)return;if(!g){el.innerHTML='<p class="ket" style="padding:0 16px 8px">Grafik belum tersedia. Muat ulang setelah pembaruan berikutnya.</p>';return}const o=buat(g);if(!o){el.innerHTML='<p class="ket" style="padding:0 16px 8px">Riwayat harga belum tersedia.</p>';return}grafik(el,o)}
+
+/* ---------- halaman ---------- */
+const lolos=k=>H.saham.filter(s=>s[k]&&s[k].status==='lolos').sort((a,b)=>nilaiS(k)(b)-nilaiS(k)(a));
+const nilaiS=k=>s=>k==='panjang'?({lolos:s[k].taksiran_berjauhan?1000:2000,pantau:500}[s[k].status]||0)+s[k].skor:(s[k].status==='lolos'?1000:0)+s[k].skor+Math.max(-5,Math.min(5,s[k].yoy||0));
+const danaL=j=>R?R.daftar.filter(f=>f.jenis===j&&f.status==='lolos').sort((a,b)=>b.skor-a.skor):[];
+const jml=(a,b)=>a==='saham'?b==='harian'?H.harian.length:lolos(b).length:a==='rd'?danaL(b).length:null;
+function basi(){const h=(Date.now()-new Date(H.tanggal+'T16:00:00+07:00'))/864e5;return h>5?`<div class="pita turun">Data terakhir ${e(H.tanggal_teks)}. Pembaruan otomatis mungkin gagal, jangan dipakai untuk bertransaksi.</div>`:''}
+const lm=H=>H.pasar.kondisi==='lemah'?'<div class="pita awas">Pasar sedang lemah: IHSG di bawah rata-rata 50 dan 200 hari. Sinyal beli lebih sering gagal pada kondisi ini.</div>':'';
+function beranda(){const N={mendukung:'Mendukung',campuran:'Campuran',menekan:'Menekan'},mk=R&&R.makro;
+const br=(h,j,l,n)=>`<li><a class="brs" href="#${h}"><span class="jd">${j}</span><span class="kn"><b>${n}</b></span><span class="bw">${l}</span></a></li>`,nm=(l,f,n=3)=>l.length?e(l.slice(0,n).map(f).join(', '))+(l.length>n?` dan ${l.length-n} lainnya`:''):'Belum ada yang memenuhi syarat';
+const T={a:['Uang yang dipakai kurang dari 1 tahun sebaiknya tidak ditaruh di instrumen yang harganya bisa turun.',[['rd/pasar-uang','Reksa dana pasar uang','Naik perlahan, bisa dicairkan dalam beberapa hari kerja']]],b:['Untuk 1–3 tahun, sebagian kecil boleh di instrumen yang bergerak naik turun.',[['rd/pasar-uang','Reksa dana pasar uang','Bagian yang harus tetap aman'],['rd/pendapatan-tetap','Reksa dana pendapatan tetap','Bisa turun saat bunga naik, seperti sekarang'],['saham/menengah','Saham jangka menengah','Hanya bagian yang siap turun']]],c:['Di atas 3 tahun, ada waktu untuk pulih dari penurunan besar.',[['saham/panjang','Saham jangka panjang','Perlu membaca laporan keuangan sendiri'],['rd/saham','Reksa dana saham','Dikelola manajer investasi, tetap High risk'],['emas','Emas','Pelindung nilai, perhatikan selisih harga jual dan beli']]]}[tujuan];
+return `<h1>Ringkasan</h1><p class="ket">Data penutupan ${e(H.tanggal_teks)}.</p>${basi()}
+${kot([['IHSG',`${rp(H.pasar.ihsg)} <small class="${wr(H.pasar.ubah)}">${pc(H.pasar.ubah)}</small>`],['Pasar saham',H.pasar.kondisi==='lemah'?'Lemah':H.pasar.kondisi==='mendukung'?'Mendukung':'Campuran'],...(M?[['Emas per gram',rp(M.gram)],['Kondisi emas',N[M.kondisi]],['Dolar AS','Rp'+rp(M.kurs)]]:[]),...(mk?[['BI Rate',pc(mk.bi_rate/100,2,false)],['Deposito, setelah pajak',pc(mk.deposito,1,false)],['Inflasi setahun',pc(mk.inflasi,1,false)]]:[])])}
+<h2>Uang ini akan dipakai kapan?</h2><div class="pl">${[['a','Kurang dari 1 tahun'],['b','1–3 tahun'],['c','Lebih dari 3 tahun']].map(([k,v])=>`<button data-tj="${k}" aria-pressed="${k===tujuan}">${v}</button>`).join('')}</div>${T?`<p class="ket" style="margin-top:14px">${T[0]}</p><ul class="lap">${T[1].map(([h,a,b])=>br(h,a,b,'›')).join('')}</ul>`:''}
+<h2>Saham</h2><ul class="lap">${br('saham/harian','Harian',nm(H.harian,r=>r.kode),H.harian.length)}${br('saham/menengah','Menengah, 3–6 bulan',nm(lolos('menengah'),s=>s.kode,5),lolos('menengah').length)}${br('saham/panjang','Panjang, 1–3 tahun',nm(lolos('panjang'),s=>s.kode,5),lolos('panjang').length)}</ul>
+${R?`<h2>Reksa dana</h2><ul class="lap">${MENU[2][2].map(([k,v])=>br('rd/'+k,v,nm(danaL(k),f=>f.nama,2),danaL(k).length)).join('')}</ul>`:''}
+<p class="kecil" style="margin-top:10px">Angka di kanan adalah jumlah yang memenuhi semua syarat.</p>`}
+function harian(){const u=H.uji_harian,bk=!u.transaksi||u.rata_bersih<=0,p=H.saham.filter(s=>s.peringatan.length);
+let h=`<h1>Saham harian</h1><p class="ket">Rencana untuk hari bursa berikutnya. Beli hanya jika harga masuk ke area masuk, lalu jual di target, di batas rugi, atau sebelum bursa tutup.</p>${basi()}`;
+h+=u.transaksi?`<div class="pita ${bk?'turun':'biru'}">${bk?'<b>Pakai untuk simulasi saja.</b> ':''}Uji historis ${rp(u.transaksi)} transaksi: rata-rata ${pc(u.rata_bersih,2)} per transaksi setelah biaya. ${bk?'Aturan ini belum terbukti untung.':'Hasil masa lalu tidak menjamin hasil berikutnya.'}</div>`:'<div class="pita awas">Aturan ini belum punya uji historis. Pakai untuk simulasi saja.</div>';h+=lm(H);
+h+=H.harian.length?`<ul class="lap">${H.harian.map(r=>`<li><a class="brs" href="#saham/harian/${e(r.kode)}"><span class="jd kd">${e(r.kode)}</span><span class="kn"><b>${rp(r.masuk[0])}–${rp(r.masuk[1])}</b><div>area masuk</div></span><span class="bw">${e(r.pola)} ${risk(r.risiko)}</span></a></li>`).join('')}</ul>`:'<div class="ksg">Tidak ada saham yang memenuhi syarat. Tidak bertransaksi juga sebuah keputusan.</div>';
+h+=`<h2>Tanda pelemahan (${p.length} saham)</h2><p class="ket">Jika Anda memegang salah satunya, periksa lagi rencana jualnya.</p>`;
+return h+(p.length?`<ul class="lap">${p.map(s=>`<li><a class="brs" href="#saham/panjang/${e(s.kode)}"><span class="jd kd">${e(s.kode)}</span><span class="kn"><b>${rp(s.harga)}</b><div class="${wr(s.ubah)}">${pc(s.ubah)}</div></span><span class="bw" style="grid-column:1/-1">${e(s.peringatan.join('; '))}</span></a></li>`).join('')}</ul>`:'<div class="ksg">Tidak ada tanda pelemahan hari ini.</div>')}
+const alat=(id,o,ps,ur)=>`<div class="sr" role="group" aria-label="Status">${ps.map(([v,t,n])=>`<button class="chip" data-s="${v}" aria-pressed="${v===o.s}">${t} ${n}</button>`).join('')}</div><div class="cr${ur?'':' dua'}"><select data-f="r" aria-label="Tingkat risiko">${['semua','low','medium','high'].map(v=>`<option value="${v}"${v===o.r?' selected':''}>${v==='semua'?'Semua risiko':RSK[v][0]}</option>`).join('')}</select>${ur?`<select data-f="u" aria-label="Urutkan">${ur.map(([v,t])=>`<option value="${v}"${v===o.u?' selected':''}>${t}</option>`).join('')}</select>`:''}<input data-f="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Cari nama" aria-label="Cari" value="${e(o.q)}"></div>`;
+function saham(k){const pj=k==='panjang',o=st(k),A=H.saham.filter(s=>s[k]),n=v=>A.filter(s=>s[k].status===v).length;
+return `<h1>${pj?'Saham jangka panjang':'Saham jangka menengah'}</h1><p class="ket">${pj?'Untuk 1–3 tahun. Perusahaan sehat dengan harga jauh di bawah taksiran nilai wajar.':'Untuk 3–6 bulan. Laba kuartalan naik, valuasi di bawah kebiasaannya, dan tren harga naik. Aturan ini belum punya uji historis.'}</p>${basi()}${pj?'':lm(H)}${alat(k,o,[['lolos','Lolos',n('lolos')],...(pj?[['pantau','Sehat, belum murah',n('pantau')]]:[]),['semua','Semua',A.length]])}<div id="hs">${isiS(k)}</div>`}
+function isiS(k){const o=st(k),q=o.q.toLowerCase(),l=H.saham.filter(s=>s[k]&&(o.s==='semua'||s[k].status===o.s)&&(o.r==='semua'||(s[k].risiko||{}).tingkat===o.r)&&(s.kode+' '+s.nama).toLowerCase().includes(q)).sort((a,b)=>nilaiS(k)(b)-nilaiS(k)(a));
+if(!l.length)return kosong(o);
+return `<ul class="lap">${l.map(s=>{const m=s[k];return `<li><a class="brs" href="#saham/${k}/${e(s.kode)}"><span class="jd kd">${e(s.kode)}</span><span class="kn"><b>${rp(s.harga)}</b> <span class="${wr(s.ubah)}">${pc(s.ubah)}</span></span><span class="bw" style="grid-column:1/-1">${o.s==='semua'?cap(m.status):''}${risk(m.risiko)}<span>${k==='panjang'?(m.nilai_wajar?`nilai wajar ${rp(m.nilai_wajar)}`:'nilai wajar belum bisa dihitung'):m.yoy==null?'laba kuartal: data kurang':`laba ${e(m.kuartal)} ${pc(m.yoy,0)}`}</span>${m.taksiran_berjauhan&&m.status==='lolos'?'<span class="cap data">Belum tentu murah</span>':''}${s.dividen?'<span class="cap pantau">Ex-dividen</span>':''}</span></a></li>`}).join('')}</ul>`}
+const kosong=o=>`<div class="ksg">${o.q||o.r!=='semua'||o.s==='semua'?'Tidak ada yang cocok dengan saringan ini.':'Belum ada yang memenuhi semua syarat hari ini. Pilih Semua untuk melihat syarat yang belum terpenuhi.'}</div>`;
+const JD={'pasar-uang':['Reksa dana pasar uang','Untuk dana yang dipakai kurang dari 1 tahun. Isinya deposito dan surat utang pendek, jadi nilainya naik perlahan.'],'pendapatan-tetap':['Reksa dana pendapatan tetap','Untuk 1–3 tahun. Isinya obligasi, yang harganya bisa turun saat suku bunga naik.'],saham:['Reksa dana saham','Untuk lebih dari 5 tahun. Isinya saham, jadi nilainya bisa turun tajam.']};
+const UR={skor:['Urutan terbaik',f=>-f.skor],r1t:['Hasil 1 tahun',f=>-(f.r1t??-9)],r3t:['Hasil 3 tahun',f=>-(f.r3t??-9)],biaya:['Biaya terendah',f=>f.biaya??9],dana:['Dana terbesar',f=>-(f.dana||0)]};
+function rd(j){if(!R||!R.jenis[j])return `<h1>${JD[j][0]}</h1><div class="ksg">Data reksa dana belum tersedia. Tunggu pembaruan berikutnya.</div>`;const o=st('rd-'+j),A=R.daftar.filter(f=>f.jenis===j),n=v=>A.filter(f=>f.status===v).length,g=R.jenis[j],mk=R.makro,b=g.bukti,bk=`<div class="pita ${j==='saham'?'awas':'biru'}">${j==='saham'?`<b>Kinerja lampau tidak bisa diandalkan di sini.</b> Pada uji ${b.tahun} tahun, reksa dana saham yang dulu unggul hanya menang lagi ${pc(b.menang,0,false)} kasus, sama dengan tebak koin. Karena itu urutannya memakai biaya, ketahanan, dan besar dana.`:`Pada uji ${b.tahun} tahun, reksa dana jenis ini yang dulu unggul tetap di atas rata-rata pada ${pc(b.menang,0,false)} kasus di tahun berikutnya.${j==='pendapatan-tetap'?' BI Rate sedang naik, jadi harga obligasi masih bisa turun.':''}`}</div>`;
+return `<h1>${JD[j][0]}</h1><p class="ket">${JD[j][1]}</p>
+${kot([['Tengah kelompok, 1 tahun',pc(g.tengah.r1t),wr(g.tengah.r1t)],['3 tahun, per tahun',pc(g.tengah.r3t),wr(g.tengah.r3t)],j==='saham'&&R.ihsg?['IHSG 3 tahun, per tahun',pc(R.ihsg.r3t),wr(R.ihsg.r3t)]:['Deposito, setelah pajak',pc(mk.deposito,1,false)]])}
+${j==='saham'?bk:''}${alat('rd-'+j,o,[['lolos','Lolos',n('lolos')],['pantau','Kurang 1 syarat',n('pantau')],['semua','Semua',A.length]],Object.entries(UR).map(([k,v])=>[k,v[0]]))}<div id="hs">${isiR(j)}</div>${j==='saham'?'':bk}`}
+function isiR(j){const o=st('rd-'+j),q=o.q.toLowerCase(),l=R.daftar.filter(f=>f.jenis===j&&(o.s==='semua'||f.status===o.s)&&(o.r==='semua'||f.risiko.tingkat===o.r)&&(f.nama+' '+f.manajer+(f.syariah?' syariah':'')).toLowerCase().includes(q)).sort((a,b)=>UR[o.u][1](a)-UR[o.u][1](b)||b.skor-a.skor);if(!l.length)return kosong(o);
+return `<ul class="lap">${l.map(f=>`<li><a class="brs" href="#rd/${j}/${e(f.id)}"><span class="jd">${e(f.nama)}</span><span class="kn"><b class="${wr(f.r1t)}">${pc(f.r1t)}</b><div class="kecil">1 tahun</div></span><span class="bw" style="grid-column:1/-1">${o.s==='semua'?cap(f.status):''}${risk(f.risiko)}<span>3 tahun ${pc(f.r3t)}/thn</span><span>biaya ${pc(f.biaya,1,false)}</span>${f.syariah?'<span class="cap info">Syariah</span>':''}${f.indeks?'<span class="cap info">Indeks</span>':''}</span></a></li>`).join('')}</ul>`}
+let satEmas='gram';
+function emas(){if(!M)return '<h1>Emas</h1><div class="ksg">Data emas belum tersedia. Tunggu pembaruan berikutnya.</div>';
+const N={mendukung:['Kondisi mendukung','biru','Beberapa faktor sedang mendorong harga emas rupiah.'],campuran:['Kondisi campuran','awas','Faktor yang mendorong dan menekan hampir seimbang.'],menekan:['Belum mendukung','turun','Lebih banyak faktor yang menekan harga emas daripada yang mendorong.']}[M.kondisi],p=M.produk,T={'1':['Mendukung','lolos'],'-1':['Menekan','gugur'],'0':['Netral','info'],'null':['Info','info']};
+let h=`<h1>Emas</h1><p class="ket">Harga dunia per ${tg(M.tanggal)}, dihitung ke rupiah. Harga toko lebih tinggi.</p><section class="gf" id="gEmas"></section><div class="pita ${N[1]}"><b>${N[0]}.</b> ${N[2]}${M.terbukti?'':' Riwayatnya belum cukup kuat untuk membuktikan sinyal ini, jadi jangan dijadikan satu-satunya alasan.'}</div>`;
+for(const g of [...new Set(M.faktor.map(f=>f.kelompok))])h+=`<h2>${e(g)}</h2><div class="kt" style="padding-block:4px"><ul class="sy">${M.faktor.filter(f=>f.kelompok===g).map(f=>`<li><span>${e(f.nama)}<small>${e(f.nilai)}</small></span><span class="cap ${T[f.arah][1]}">${T[f.arah][0]}</span></li>`).join('')}</ul></div>`;
+h+=`<h2>Kapan balik modal?</h2><div class="kt">${e(p.produk)} dibeli Rp${rp(p.harga_beli)} dan dijual kembali Rp${rp(p.harga_jual_kembali)} (${tg(p.tanggal_harga)}). Harga emas harus naik <b>${pc(p.impas,1,false)}</b> dulu sebelum Anda untung.${M.usia_data_manual>45?' <b>Harga ini sudah lebih dari 45 hari, perbarui di config.json.</b>':''}</div>`;
+const n2={semua:'Semua kondisi',mendukung:'Mendukung',campuran:'Campuran',menekan:'Menekan'};h+=`<h2>Riwayat sejak ${e(M.sejak)}</h2><p class="ket">Hasil dalam rupiah bila membeli pada akhir tiap bulan. "Balik modal" sudah memperhitungkan selisih harga di atas.</p>`;
+for(const [w,r] of Object.entries(M.riwayat))h+=`<div class="tb"><table><tr><th>Setelah ${e(w)}</th><th>Contoh</th><th>Hasil tengah</th><th>Balik modal</th></tr>${Object.keys(n2).map(k=>`<tr${k===M.kondisi?' class="kini"':''}><td>${n2[k]}${k===M.kondisi?' (kini)':''}</td>${r[k]?`<td>${r[k].bulan} bln</td><td>${pc(r[k].tengah,0)}</td><td>${pc(r[k].balik_modal,0,false)}</td>`:'<td colspan="3">contoh terlalu sedikit</td>'}</tr>`).join('')}</table></div>`;
+const s=M.riwayat['1 tahun'].semua;if(s)h+=`<h2>Kisaran setahun ke depan</h2><div class="kt">Kalau setahun ke depan mirip dengan 8 dari 10 tahun di masa lalu, harga per gram berada di antara <b>${rp(M.gram*(1+s.bawah))}</b> dan <b>${rp(M.gram*(1+s.atas))}</b>. Ini gambaran dari riwayat, bukan ramalan. Perang, pembelian bank sentral, dan kebijakan mendadak tidak terbaca oleh rumus ini.</div>`;return h}
+function gEmas(){const el=$('#gEmas');if(el)pasangGrafik(el,'emas',g=>{const u=satEmas==='usd';return{nama:'harga emas',t:g.t,awal:'1T',fmt:u?v=>'US$'+rp(v):v=>'Rp'+rp(v),sumbu:smb,seri:[{n:u?'US$ per ons':'Rupiah per gram',v:g.s[satEmas],w:'#C58A00'},{n:'Rata-rata 200 hari',v:g.s[satEmas+'200'],w:'var(--biru)'}],kanan:`<div class="sat" role="group" aria-label="Satuan"><button data-st="gram" aria-pressed="${!u}">Rp/gram</button><button data-st="usd" aria-pressed="${u}">US$/ons</button></div>`}})}
+const kUji=u=>u.transaksi?kot([['Transaksi',rp(u.transaksi)],['Berakhir untung',pc(u.persen_untung,0,false)],['Rata-rata bersih',pc(u.rata_bersih,2),wr(u.rata_bersih)],['Terburuk',pc(u.terburuk),'trn']]):'<div class="ksg">Belum ada transaksi.</div>';
+function uji(){const u=H.uji_harian;let h=`<h1>Hasil uji</h1><p class="ket">Apakah rencana harian bisa dipercaya? Tunggu hasil simulasi 2–3 bulan sebelum memakai uang asli.</p><h2>Simulasi sejak tool dipasang</h2>${kUji(H.jejak)}<h2>Uji historis${u.dari?`, ${tg(u.dari)} sampai ${tg(u.sampai)}`:''}</h2>${kUji(u)}<p class="ket" style="margin-top:12px">Sudah dipotong biaya beli ${pc(H.biaya[0],2,false)} dan jual ${pc(H.biaya[1],2,false)}. Hasilnya cenderung terlalu bagus, karena saham yang diuji adalah anggota LQ45 saat ini.</p>`;
+if(J.length)h+=`<h2>Catatan sinyal</h2><div class="tb"><table class="lebar"><tr><th>Sinyal</th><th>Kode</th><th>Masuk maks</th><th>Target</th><th>Batas rugi</th><th>Hasil</th></tr>${[...J].reverse().slice(0,60).map(j=>`<tr><td>${tg(j.tgl)}</td><td>${e(j.kode)}</td><td>${rp(j.masuk[1])}</td><td>${rp(j.target)}</td><td>${rp(j.cut_loss)}</td><td class="${wr(j.bersih||0)}">${!j.hasil?'menunggu':j.hasil==='batal'?'batal':e(j.hasil)+' '+pc(j.bersih)}</td></tr>`).join('')}</table></div>`;
+const k=[...H.tidak_terbaca,...H.tanpa_laporan];if(k.length)h+=`<h2>Data yang kurang</h2><p class="ket">${H.tidak_terbaca.length?'Harga tidak terbaca: '+e(H.tidak_terbaca.join(', '))+'. ':''}${H.tanpa_laporan.length?'Laporan keuangan belum bisa dihitung: '+e(H.tanpa_laporan.join(', '))+'.':''}</p>`;return h}
+
+/* ---------- lembar rincian ---------- */
+function rinciS(k,kode){const s=H.saham.find(x=>x.kode===kode),r=k==='harian'&&H.harian.find(x=>x.kode===kode);if(!s)return null;const m=k==='harian'?null:s[k];
+let h='<section class="gf" id="gR"></section>',g=[];
+if(r){h+=tangga(r.cut_loss,r.masuk[0],r.masuk[1],r.target,r.tutup)+daf([['Pola',e(r.pola)],['Volume dibanding rata-rata 20 hari',kali(r.vol_rasio)],['RSI',rp(r.rsi)]])+rinci(r.risiko);g=[['Target',r.target,'var(--naik)'],['Batas rugi',r.cut_loss,'var(--turun)']]}
+if(m&&k==='menengah'){h+=(m.status==='lolos'?tangga(m.cut_loss,m.masuk[0],m.masuk[1],m.target,s.harga):'')+`<h3>Syarat</h3>${syarat(m.syarat)}${rinci(m.risiko)}`;if(m.status==='lolos')g=[['Target',m.target,'var(--naik)'],['Batas rugi',m.cut_loss,'var(--turun)']]}
+if(m&&k==='panjang'){if(m.nilai_wajar)g=[['Nilai wajar',m.nilai_wajar,'var(--naik)'],['Masuk maks',m.harga_masuk_maks,'var(--biru)']];
+h+=kot([['Nilai wajar',rp(m.nilai_wajar)],['Diskon',pc(m.diskon,0,false),wr(m.diskon)],['Masuk maks',rp(m.harga_masuk_maks)],['PER',kali(s.per)],['PBV',kali(s.pbv)],['Laporan',tg(s.laporan).replace(/^\d+ /,'')]])+(m.taksiran_berjauhan?'<div class="pita awas"><b>Belum tentu murah.</b> Taksiran terendah masih di bawah harga sekarang. Pelajari dulu alasannya.</div>':'')+`<h3>Syarat</h3>${syarat(m.syarat)}${rinci(m.risiko)}<h3>Cara nilai wajar dihitung</h3><p class="kecil">Nilai tengah dari taksiran berikut.</p>${daf(Object.entries(m.rinci_nilai).map(([a,b])=>[e(a),rp(b)]))}${m.bank?'<p class="kecil">Cek NPL dan CAR di Stockbit, karena tidak tersedia di sumber data ini.</p>':''}${m.kas_belum_dicek?'<p class="kecil">Kas operasi 12 bulan terakhir tidak tersedia. Di Stockbit, cek Cash From Operations (TTM): sebaiknya positif.</p>':''}${m.siklikal?'<p class="kecil">Laba perusahaan ini mengikuti harga komoditas, jadi nilai wajarnya kurang pasti.</p>':''}`}
+if(s.peringatan.length)h=`<div class="pita awas" style="margin-top:4px">Tanda pelemahan: ${e(s.peringatan.join('; '))}.</div>`+h;
+return{j:s.kode,s:s.nama+(m?` · ${CAP[m.status]}`:''),h,g:()=>pasangGrafik($('#gR'),'saham',G=>G.s[kode]&&{nama:kode,t:G.t,awal:k==='harian'?'6B':k==='menengah'?'1T':'5T',fmt:rp,sumbu:smb,seri:[{n:'Harga',v:G.s[kode]}],garis:g.filter(x=>x[1]).map(([n,v,w])=>({n,v,w}))})}}
+function rinciR(j,id){const f=R&&R.daftar.find(x=>x.id===id);if(!f)return null;const g=R.jenis[j];
+const h=`<section class="gf" id="gR"></section>${kot([['1 bulan',pc(f.r1b),wr(f.r1b)],['6 bulan',pc(f.r6b),wr(f.r6b)],['1 tahun',pc(f.r1t),wr(f.r1t)],['3 thn, per thn',pc(f.r3t),wr(f.r3t)],['5 thn, per thn',pc(f.r5t),wr(f.r5t)],['Turun terdalam',pc(f.jatuh==null?null:-f.jatuh)]])}
+<h3>Syarat</h3>${syarat(f.syarat)}${j==='pendapatan-tetap'&&f.gejolak!=null&&f.gejolak<.005?'<div class="pita awas"><b>Harganya sangat mulus.</b> Bisa jadi isinya obligasi yang jarang diperdagangkan, sehingga risikonya belum tentu terlihat dari grafik. Baca laporan bulanannya.</div>':''}${rinci(f.risiko)}
+<h3>Keterangan</h3>${daf([['Harga per unit (NAB)',`${f.nab.toLocaleString('id-ID',{maximumFractionDigits:2})}, ${tg(f.tgl)}`],['Dana kelolaan',uang(f.dana)],['Biaya per tahun',`${pc(f.biaya,2,false)} (tengah ${pc(g.tengah.biaya,2,false)})`],['Umur data',rp(f.umur)+' tahun'],['Pembelian minimal di Bibit',f.minimal?'Rp'+rp(f.minimal):'–'],['Jenis',[f.syariah?'syariah':'konvensional',f.indeks?'indeks':'',f.dividen?'membagi dividen':''].filter(Boolean).join(', ')]])}<p class="kecil">Biaya tahunan sudah dipotong dari harga, jadi hasil di atas sudah bersih.</p>
+${f.aset.length?`<h3>Isi portofolio</h3><div class="brt">${f.aset.map(a=>`<div><span>${e(a.nama)}</span><span>${a.persen.toLocaleString('id-ID',{maximumFractionDigits:0})}%</span><i style="--v:${Math.max(0,Math.min(100,a.persen))}%"></i></div>`).join('')}</div>`:''}${f.isi.length?`<h3>Terbesar di dalamnya</h3><p>${e(f.isi.join(', '))}.</p>`:''}`;
+return{j:f.nama,s:f.manajer+` · ${CAP[f.status]}`,h,g:()=>pasangGrafik($('#gR'),'reksadana',G=>G.s[id]&&{nama:f.nama,t:G.t,awal:'3T',persen:true,fmt:pc,sumbu:smp,seri:[{n:'Reksa dana ini',v:G.s[id]},...(G.s['indeks-'+j]?[{n:'Rata-rata kelompok',v:G.s['indeks-'+j],w:'#8A9A95'}]:[]),...(j==='saham'&&G.s.ihsg?[{n:'IHSG',v:G.s.ihsg,w:'#C58A00'}]:[])]})}}
+function buka(a,b,c){const L=$('#lbr'),x=c&&(a==='saham'?rinciS(b,c):rinciR(b,c));if(!x){if(L.open)L.close();document.body.style.overflow='';return}
+L.innerHTML=`<div class="dk"><div><h2 id="lbrJ" tabindex="-1" autofocus style="outline:0">${e(x.j)}</h2><p class="kecil">${e(x.s)}</p></div><button class="ttp" aria-label="Tutup"><svg viewBox="0 0 20 20"><path d="M4 4l12 12M16 4L4 16"/></svg></button></div><div class="di">${x.h}</div>`;if(!L.open){L.showModal();document.body.style.overflow='hidden'}x.g()}
+const tutup=()=>{if(dariApp){dariApp=false;history.back()}else location.replace('#'+hal)};
+
+/* ---------- jalan ---------- */
+function menu(a,b){$('#nav').innerHTML=MENU.map(([k,n,s])=>`<a href="#${k}${s?'/'+pos[k]:''}" ${a===k&&(!s||innerWidth<=900)?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${IK[k]}</svg>${n}</a>${(s||[]).map(([x,y])=>`<a class="sub" href="#${k}/${x}" ${a===k&&b===x?'aria-current="page"':''}>${y}<em>${jml(k,x)}</em></a>`).join('')}`).join('')}
+function rute(){if(!H)return;let [a,b,c]=decodeURIComponent(location.hash.slice(1)||'beranda').split('/');const m=MENU.find(x=>x[0]===a);if(!m)a='beranda';if(m&&m[2]){if(!m[2].some(x=>x[0]===b))b=pos[a];pos[a]=b}else b='';
+const h=a+(b?'/'+b:'');if(h!==hal){hal=h;const sg=m&&m[2]?`<div class="sg" role="navigation" aria-label="Sub menu ${m[1]}">${m[2].map(([x,y])=>`<a href="#${a}/${x}" ${x===b?'aria-current="page"':''}>${y}</a>`).join('')}</div>`:'';
+$('#isi').innerHTML=sg+(a==='beranda'?beranda():a==='emas'?emas():a==='uji'?uji():a==='rd'?rd(b):b==='harian'?harian():saham(b))+`<footer>${a==='rd'?'Harga dari Bibit dan data makro dari Bank Indonesia, melalui dataset terbuka <a href="https://github.com/risan/reksadana-id">reksadana-id</a>. Baca prospektus sebelum membeli.':'Data Yahoo Finance. Cek lagi harga dan laporan keuangannya di Stockbit sebelum membeli.'} Hasil saringan aturan, bukan jaminan untung dan bukan nasihat investasi.</footer>`;
+menu(a,b);scrollTo(0,0);if(a==='emas')gEmas()}buka(a,b,c)}
+addEventListener('hashchange',rute);
+document.addEventListener('click',v=>{const t=v.target;if(t.id==='lbr'||t.closest('.ttp'))return tutup();const l=t.closest('a.brs');if(l)dariApp=l.hash.split('/').length>2;
+const b=t.closest('button');if(!b)return;if(b.dataset.tj){const y=scrollY;tujuan=tujuan===b.dataset.tj?'':b.dataset.tj;hal='';rute();scrollTo(0,y)}if(b.dataset.st){satEmas=b.dataset.st;gEmas()}
+if(b.dataset.s){const o=kini();o.s=b.dataset.s;document.querySelectorAll('.sr .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));isiUlang()}});
+const kini=()=>st(hal.startsWith('rd/')?'rd-'+hal.slice(3):hal.slice(6)),isiUlang=()=>$('#hs').innerHTML=hal.startsWith('rd/')?isiR(hal.slice(3)):isiS(hal.slice(6));
+for(const n of['input','change'])document.addEventListener(n,v=>{const f=v.target.dataset&&v.target.dataset.f;if(f&&kini()[f]!==v.target.value){kini()[f]=v.target.value;isiUlang()}});
+$('#lbr').addEventListener('cancel',v=>{v.preventDefault();tutup()});
+/* geser lembar ke bawah untuk menutup */
+{let y0=null;const L=$('#lbr');L.addEventListener('touchstart',v=>{y0=v.target.closest('.dk')?v.touches[0].clientY:null},{passive:true});L.addEventListener('touchmove',v=>{if(y0!=null)L.style.transform=`translateY(${Math.max(0,v.touches[0].clientY-y0)}px)`},{passive:true});L.addEventListener('touchend',v=>{if(y0==null)return;const d=v.changedTouches[0].clientY-y0;L.style.transform='';y0=null;if(d>90)tutup()})}
+let lw=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-lw)>40&&H){lw=innerWidth;const L=$('#lbr');hal='';if(!L.open)rute();else{L.close();rute()}}});
+async function mulai(){const a=async n=>{try{const r=await fetch(`data/${n}.json?${Date.now()}`,{cache:'no-store'});return r.ok?await r.json():null}catch(_){return null}};
+const [h,j,m,r]=await Promise.all(['hasil','jejak','emas','reksadana'].map(a));if(!h){if(!H)$('#isi').innerHTML='<h1>Data belum tersedia</h1><p class="ket">Periksa koneksi internet, lalu muat ulang halaman ini.</p>';return}
+const baru=!H||H.dibuat!==h.dibuat;H=h;J=j||[];M=m;R=r;if(!baru)return;GR={};$('#waktu').textContent=$('#waktu2').textContent='';$('#waktu').innerHTML='Data penutupan<br>'+e(H.tanggal_teks);$('#waktu2').textContent=H.tanggal_teks;hal='';rute()}
+const VERSI='2026-12-30-4';let dimuat=Date.now();
+async function cekVersi(){try{const t=await(await fetch('index.html?'+Date.now(),{cache:'no-store'})).text(),v=(t.match(/VERSI='([^']+)'/)||[])[1];if(v&&v!==VERSI&&!location.search.includes(v))location.replace('./?v='+encodeURIComponent(v)+location.hash)}catch(_){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-dimuat>6e4){dimuat=Date.now();mulai();cekVersi()}});
 mulai();cekVersi();
 </script>

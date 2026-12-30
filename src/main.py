@@ -10,11 +10,14 @@ from pathlib import Path
 import ambil_data
 import analisa
 import emas
+import grafik
 import kirim_telegram
+import reksadana
 import risiko
 
 AKAR = Path(__file__).resolve().parent.parent
 DATA = AKAR / "web" / "data"
+GRAFIK = AKAR / "web" / "grafik"  # dibuat ulang tiap kali, tidak disimpan ke riwayat repository
 ARSIP = AKAR / "data" / "fundamental.json"  # tidak ikut diterbitkan ke web
 WIB = timezone(timedelta(hours=7))
 BULAN = "Jan Feb Mar Apr Mei Jun Jul Agu Sep Okt Nov Des".split()
@@ -149,9 +152,24 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
     tulis(DATA / "hasil.json", hasil)
     print(f"Selesai: {len(daftar)} saham, data {hasil['tanggal']}, {len(harian)} rencana harian")
 
-    try:  # emas hanya pelengkap: gangguan di sini tidak boleh menahan hasil saham
-        logam = bersih(emas.jalan(cfg))
+    # Bagian di bawah ini pelengkap: gangguan pada salah satunya tidak boleh menahan yang lain.
+    try:
+        grafik.tulis(GRAFIK, "saham", grafik.susun({k: d["Close"] for k, d in pilihan.items()}))
+    except Exception as e:
+        print(f"::warning title=Grafik::Grafik saham tidak dibuat ({type(e).__name__}: {e})")
+    try:
+        dana, nab, banding = reksadana.jalan(mentah["^JKSE"]["Close"])
+        dana = bersih(dana)
+        tulis(DATA / "reksadana.json", dana)
+        grafik.tulis(GRAFIK, "reksadana", grafik.susun({**nab, **{f"indeks-{k}": v for k, v in banding.items()}, "ihsg": mentah["^JKSE"]["Close"]}))
+    except Exception as e:
+        dana = None
+        print(f"::warning title=Reksa dana::Data reksa dana tidak diperbarui ({type(e).__name__}: {e})")
+    try:
+        logam, deret = emas.jalan(cfg, dana and dana["makro"])
+        logam = bersih(logam)
         tulis(DATA / "emas.json", logam)
+        grafik.tulis(GRAFIK, "emas", grafik.susun(deret, tahun=None))
     except Exception as e:
         logam = None
         print(f"::warning title=Emas::Data emas tidak diperbarui ({type(e).__name__}: {e})")
@@ -160,7 +178,7 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
         pg = [{"kode": k, "harga": float(data[k]["Close"].iloc[-1]) if k in data else None,
                "dividen": float(data[k]["Dividen"].iloc[-1]) if k in data else 0,
                "peringatan": analisa.peringatan(data[k]) if k in data else []} for k in pegang]
-        kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", ""), logam))
+        kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", ""), logam, dana))
     else:
         print("Tidak ada data bursa baru (hari libur), pesan tidak dikirim.")
     return hasil
