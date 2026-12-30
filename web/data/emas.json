@@ -1,0 +1,137 @@
+{
+ "tanggal": "2026-12-30",
+ "usd": 3564.199951,
+ "kurs": 18480.0,
+ "gram": 2117654.419189,
+ "ubah_1b": -0.020822,
+ "ubah_1t": -0.129221,
+ "dari_puncak": -0.329836,
+ "puncak": 5318.399902,
+ "skor": -2,
+ "kondisi": "menekan",
+ "terbukti": true,
+ "faktor": [
+  {
+   "kelompok": "Harga emas",
+   "nama": "Tren emas dunia",
+   "nilai": "-16,1% dari rata-rata 200 hari",
+   "arah": -1
+  },
+  {
+   "kelompok": "Global",
+   "nama": "Dolar AS (DXY)",
+   "nilai": "106,9, +5,8% dari rata-rata 200 hari",
+   "arah": -1
+  },
+  {
+   "kelompok": "Global",
+   "nama": "Bunga obligasi AS 10 tahun",
+   "nilai": "5,08%, 6 bulan lalu 4,48%",
+   "arah": -1
+  },
+  {
+   "kelompok": "Global",
+   "nama": "Ketakutan pasar (VIX)",
+   "nilai": "15,6",
+   "arah": 0
+  },
+  {
+   "kelompok": "Nasional",
+   "nama": "Kurs rupiah",
+   "nilai": "Rp18.480, +3,9% dari rata-rata 200 hari",
+   "arah": 1
+  },
+  {
+   "kelompok": "Nasional",
+   "nama": "IHSG",
+   "nilai": "-15,9% dari rata-rata 200 hari",
+   "arah": null
+  },
+  {
+   "kelompok": "Nasional",
+   "nama": "BI Rate",
+   "nilai": "6,25% (per 2026-12-16)",
+   "arah": null
+  }
+ ],
+ "riwayat": {
+  "1 tahun": {
+   "semua": {
+    "bulan": 279,
+    "tengah": 0.132305,
+    "bawah": -0.018898,
+    "atas": 0.386084,
+    "naik": 0.853047,
+    "balik_modal": 0.46595
+   },
+   "mendukung": {
+    "bulan": 107,
+    "tengah": 0.166253,
+    "bawah": -0.05084,
+    "atas": 0.383103,
+    "naik": 0.813084,
+    "balik_modal": 0.53271
+   },
+   "campuran": {
+    "bulan": 152,
+    "tengah": 0.129746,
+    "bawah": -0.009781,
+    "atas": 0.405806,
+    "naik": 0.861842,
+    "balik_modal": 0.447368
+   },
+   "menekan": {
+    "bulan": 20,
+    "tengah": 0.111765,
+    "bawah": 0.006014,
+    "atas": 0.197178,
+    "naik": 1.0,
+    "balik_modal": 0.25
+   }
+  },
+  "3 tahun": {
+   "semua": {
+    "bulan": 255,
+    "tengah": 0.479325,
+    "bawah": 0.070665,
+    "atas": 1.041491,
+    "naik": 0.956863,
+    "balik_modal": 0.8
+   },
+   "mendukung": {
+    "bulan": 94,
+    "tengah": 0.581943,
+    "bawah": 0.019923,
+    "atas": 0.940156,
+    "naik": 0.914894,
+    "balik_modal": 0.734043
+   },
+   "campuran": {
+    "bulan": 141,
+    "tengah": 0.424629,
+    "bawah": 0.100531,
+    "atas": 1.142195,
+    "naik": 0.978723,
+    "balik_modal": 0.822695
+   },
+   "menekan": {
+    "bulan": 20,
+    "tengah": 0.436755,
+    "bawah": 0.188845,
+    "atas": 0.70732,
+    "naik": 1.0,
+    "balik_modal": 0.95
+   }
+  }
+ },
+ "sejak": "2002",
+ "produk": {
+  "produk": "Antam 1 gram",
+  "harga_beli": 2426070,
+  "harga_jual_kembali": 2120000,
+  "tanggal_harga": "2026-12-30",
+  "impas": 0.144373,
+  "premi": 0.14564
+ },
+ "usia_data_manual": 14
+}
