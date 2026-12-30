@@ -1,7 +1,7 @@
 {
  "tanggal": "2026-12-30",
  "tanggal_teks": "30 Des 2026",
- "dibuat": "2026-12-30T21:59+07:00",
+ "dibuat": "2026-12-30T22:19+07:00",
  "pasar": {
   "ihsg": 5151.48877,
   "ubah": 0.006032,
@@ -162,7 +162,7 @@
     "cut_loss": 8100,
     "target": 9600,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -962,7 +962,7 @@
     "taksiran_berjauhan": true,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -1218,7 +1218,7 @@
     "cut_loss": 2370,
     "target": 2760,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -1393,7 +1393,7 @@
     "cut_loss": 5275,
     "target": 6025,
     "risiko": {
-     "tingkat": "low",
+     "tingkat": "medium",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -1725,7 +1725,7 @@
     "cut_loss": 3170,
     "target": 3560,
     "risiko": {
-     "tingkat": "low",
+     "tingkat": "medium",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -1811,7 +1811,7 @@
     "taksiran_berjauhan": false,
     "siklikal": false,
     "risiko": {
-     "tingkat": "low",
+     "tingkat": "medium",
      "faktor": [
       {
        "nama": "Modal bank (ekuitas/aset)",
@@ -1890,7 +1890,7 @@
     "cut_loss": 2880,
     "target": 3420,
     "risiko": {
-     "tingkat": "low",
+     "tingkat": "medium",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -2222,7 +2222,7 @@
     "cut_loss": 3820,
     "target": 4480,
     "risiko": {
-     "tingkat": "low",
+     "tingkat": "medium",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -2497,7 +2497,7 @@
     "taksiran_berjauhan": false,
     "siklikal": true,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -3906,7 +3906,7 @@
     "taksiran_berjauhan": false,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -4079,7 +4079,7 @@
     "taksiran_berjauhan": false,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -4256,7 +4256,7 @@
     "taksiran_berjauhan": false,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -4862,7 +4862,7 @@
     "cut_loss": 7000,
     "target": 7825,
     "risiko": {
-     "tingkat": "low",
+     "tingkat": "medium",
      "faktor": [
       {
        "nama": "Gejolak harga setahun",
@@ -5314,7 +5314,7 @@
     "taksiran_berjauhan": false,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -5843,7 +5843,7 @@
     "taksiran_berjauhan": true,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -6898,7 +6898,7 @@
     "taksiran_berjauhan": true,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -7249,7 +7249,7 @@
     "taksiran_berjauhan": true,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -7601,7 +7601,7 @@
     "taksiran_berjauhan": true,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
@@ -7778,7 +7778,7 @@
     "taksiran_berjauhan": false,
     "siklikal": false,
     "risiko": {
-     "tingkat": "medium",
+     "tingkat": "high",
      "faktor": [
       {
        "nama": "Utang/ekuitas",
