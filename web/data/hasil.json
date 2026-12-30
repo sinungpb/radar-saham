@@ -1,7 +1,7 @@
 {
  "tanggal": "2026-12-30",
  "tanggal_teks": "30 Des 2026",
- "dibuat": "2026-12-30T20:53+07:00",
+ "dibuat": "2026-12-30T21:13+07:00",
  "pasar": {
   "ihsg": 5151.48877,
   "ubah": 0.006032,
@@ -31,11 +31,12 @@
    "harga": 8600.0,
    "ubah": 0.017751,
    "peringatan": [
-    "sudah 21% di bawah puncak 20 hari"
+    "sudah 14% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 64,
+    "skor": 67,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -50,6 +51,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -73,6 +79,7 @@
      "PBV historis": 10550,
      "ROE terhadap biaya modal": 22525
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -128,9 +135,10 @@
    "peringatan": [
     "sudah 22% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 85,
+    "skor": 88,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -145,6 +153,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -168,6 +181,7 @@
      "PBV historis": 2440,
      "ROE terhadap biaya modal": 1985
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -220,12 +234,11 @@
    "sektor": "Energy",
    "harga": 2260.0,
    "ubah": 0.013453,
-   "peringatan": [
-    "sudah 13% di bawah puncak 20 hari"
-   ],
+   "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 44,
+    "skor": 50,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -240,6 +253,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -263,6 +281,7 @@
      "PBV historis": 2630,
      "ROE terhadap biaya modal": 8050
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -316,6 +335,7 @@
    "harga": 1260.0,
    "ubah": 0.016129,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "pantau",
     "skor": 64,
@@ -333,6 +353,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -356,6 +381,7 @@
      "PBV historis": 1450,
      "ROE terhadap biaya modal": 1310
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -411,9 +437,10 @@
    "peringatan": [
     "sudah 15% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 40,
+    "skor": 46,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -429,6 +456,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "1 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -451,6 +483,7 @@
      "PBV historis": 10675,
      "ROE terhadap biaya modal": 1650
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -504,6 +537,7 @@
    "harga": 1055.0,
    "ubah": 0.0,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 100,
@@ -521,6 +555,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -544,6 +583,7 @@
      "PBV historis": 3450,
      "ROE terhadap biaya modal": 925
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -599,6 +639,7 @@
    "peringatan": [
     "sudah 11% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "pantau",
     "skor": 60,
@@ -616,6 +657,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -639,6 +685,7 @@
      "PBV historis": 2590,
      "ROE terhadap biaya modal": 1850
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -692,9 +739,10 @@
    "harga": 5525.0,
    "ubah": 0.004545,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 66,
+    "skor": 69,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -709,6 +757,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -732,6 +785,7 @@
      "PBV historis": 6975,
      "ROE terhadap biaya modal": 7925
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -785,6 +839,7 @@
    "harga": 6050.0,
    "ubah": 0.012552,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 100,
@@ -820,6 +875,7 @@
      "PBV historis": 10725,
      "ROE terhadap biaya modal": 4310
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -875,6 +931,7 @@
    "peringatan": [
     "sudah 11% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 94,
@@ -910,6 +967,7 @@
      "PBV historis": 5300,
      "ROE terhadap biaya modal": 4600
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -963,6 +1021,7 @@
    "harga": 3060.0,
    "ubah": 0.006579,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 99,
@@ -998,6 +1057,7 @@
      "PBV historis": 4980,
      "ROE terhadap biaya modal": 3700
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -1053,6 +1113,7 @@
    "peringatan": [
     "sudah 15% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
     "skor": 56,
@@ -1088,6 +1149,7 @@
      "PBV historis": 1395,
      "ROE terhadap biaya modal": 1850
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -1141,6 +1203,7 @@
    "harga": 4040.0,
    "ubah": 0.01,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 97,
@@ -1176,6 +1239,7 @@
      "PBV historis": 6350,
      "ROE terhadap biaya modal": 5675
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -1231,9 +1295,10 @@
    "peringatan": [
     "sudah 15% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 17,
+    "skor": 26,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1249,6 +1314,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "2 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1271,6 +1341,7 @@
      "PBV historis": 1935,
      "ROE terhadap biaya modal": 103
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -1326,9 +1397,10 @@
    "peringatan": [
     "sudah 21% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 15,
+    "skor": 24,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1344,6 +1416,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "1 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -1366,6 +1443,7 @@
      "PBV historis": 170,
      "ROE terhadap biaya modal": 60
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -1421,6 +1499,7 @@
    "peringatan": [
     "sudah 12% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 100,
@@ -1438,6 +1517,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -1461,6 +1545,7 @@
      "PBV historis": 6225,
      "ROE terhadap biaya modal": 1975
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -1516,9 +1601,10 @@
    "peringatan": [
     "sudah 18% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 37,
+    "skor": 31,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1533,6 +1619,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "0 dari 3 tahun",
+      "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "negatif",
       "lolos": false
      },
      {
@@ -1556,6 +1647,7 @@
      "PBV historis": 13100,
      "ROE terhadap biaya modal": 129
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -1611,9 +1703,10 @@
    "peringatan": [
     "sudah 25% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 45,
+    "skor": 48,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1628,6 +1721,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -1651,6 +1749,7 @@
      "PBV historis": 131,
      "ROE terhadap biaya modal": 168
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -1706,9 +1805,10 @@
    "peringatan": [
     "sudah 22% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 60,
+    "skor": 66,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1723,6 +1823,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -1746,6 +1851,7 @@
      "PBV historis": 860,
      "ROE terhadap biaya modal": 326
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -1801,6 +1907,7 @@
    "peringatan": [
     "sudah 13% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "pantau",
     "skor": 82,
@@ -1818,6 +1925,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -1841,6 +1953,7 @@
      "PBV historis": 535,
      "ROE terhadap biaya modal": 630
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -1896,9 +2009,10 @@
    "peringatan": [
     "sudah 14% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 85,
+    "skor": 88,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -1913,6 +2027,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -1936,6 +2055,7 @@
      "PBV historis": 870,
      "ROE terhadap biaya modal": 725
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -1989,9 +2109,10 @@
    "harga": 1885.0,
    "ubah": 0.013441,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 15,
+    "skor": 24,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2006,6 +2127,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2027,6 +2153,7 @@
     "rinci_nilai": {
      "PBV historis": 1720
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -2080,9 +2207,10 @@
    "harga": 16900.0,
    "ubah": -0.007342,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 76,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2097,6 +2225,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2119,6 +2252,7 @@
      "PER historis": 38450,
      "PBV historis": 17525
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -2172,9 +2306,10 @@
    "harga": 25.0,
    "ubah": 0.0,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 15,
+    "skor": 24,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2190,6 +2325,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "1 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2210,6 +2350,7 @@
     "rinci_nilai": {
      "PBV historis": 68
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -2265,9 +2406,10 @@
    "peringatan": [
     "sudah 8% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 30,
+    "skor": 36,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2283,6 +2425,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "1 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2305,6 +2452,7 @@
      "PBV historis": 645,
      "ROE terhadap biaya modal": 1590
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -2358,9 +2506,10 @@
    "harga": 6975.0,
    "ubah": -0.007117,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 85,
+    "skor": 88,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2375,6 +2524,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2398,6 +2552,7 @@
      "PBV historis": 14125,
      "ROE terhadap biaya modal": 6400
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -2453,9 +2608,10 @@
    "peringatan": [
     "sudah 9% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 68,
+    "skor": 74,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2470,6 +2626,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2493,6 +2654,7 @@
      "PBV historis": 5725,
      "ROE terhadap biaya modal": 635
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -2546,9 +2708,10 @@
    "harga": 7275.0,
    "ubah": 0.0,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 65,
+    "skor": 68,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2563,6 +2726,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2586,6 +2754,7 @@
      "PBV historis": 9050,
      "ROE terhadap biaya modal": 9500
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -2641,9 +2810,10 @@
    "peringatan": [
     "sudah 25% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 40,
+    "skor": 52,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2659,6 +2829,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "1 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -2681,6 +2856,7 @@
      "PBV historis": 2120,
      "ROE terhadap biaya modal": 3920
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -2736,9 +2912,10 @@
    "peringatan": [
     "sudah 10% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 76,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2753,6 +2930,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2776,6 +2958,7 @@
      "PBV historis": 11050,
      "ROE terhadap biaya modal": 11825
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -2831,9 +3014,10 @@
    "peringatan": [
     "tembus ke bawah MA20"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 85,
+    "skor": 88,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2848,6 +3032,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2871,6 +3060,7 @@
      "PBV historis": 5475,
      "ROE terhadap biaya modal": 1500
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -2924,9 +3114,10 @@
    "harga": 24675.0,
    "ubah": 0.018576,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 56,
+    "skor": 62,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2941,6 +3132,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -2964,6 +3160,7 @@
      "PBV historis": 33175,
      "ROE terhadap biaya modal": 82000
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -3019,9 +3216,10 @@
    "peringatan": [
     "sudah 18% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
-    "status": "lolos",
-    "skor": 100,
+    "status": "gugur",
+    "skor": 88,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3039,6 +3237,11 @@
       "lolos": true
      },
      {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "negatif",
+      "lolos": false
+     },
+     {
       "nama": "Laba tumbuh, tanpa tahun rugi",
       "nilai": "41% per tahun",
       "lolos": true
@@ -3049,7 +3252,7 @@
       "lolos": true
      }
     ],
-    "sehat": true,
+    "sehat": false,
     "bank": false,
     "nilai_wajar": 2420,
     "diskon": 0.488104,
@@ -3059,6 +3262,7 @@
      "PBV historis": 2420,
      "ROE terhadap biaya modal": 2240
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
@@ -3114,6 +3318,7 @@
    "peringatan": [
     "tembus ke bawah MA20"
    ],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 100,
@@ -3131,6 +3336,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3154,6 +3364,7 @@
      "PBV historis": 1725,
      "ROE terhadap biaya modal": 680
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -3209,9 +3420,10 @@
    "peringatan": [
     "sudah 14% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 36,
+    "skor": 42,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3227,6 +3439,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "2 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -3248,6 +3465,7 @@
      "PER historis": 87,
      "PBV historis": 650
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -3303,9 +3521,10 @@
    "peringatan": [
     "sudah 20% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 30,
+    "skor": 36,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3320,6 +3539,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3341,6 +3565,7 @@
     "rinci_nilai": {
      "PBV historis": 2800
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -3396,9 +3621,10 @@
    "peringatan": [
     "sudah 16% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 47,
+    "skor": 56,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3413,6 +3639,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3436,6 +3667,7 @@
      "PBV historis": 1595,
      "ROE terhadap biaya modal": 2780
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -3489,9 +3721,10 @@
    "harga": 1570.0,
    "ubah": 0.00641,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 31,
+    "skor": 37,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3506,6 +3739,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3529,6 +3767,7 @@
      "PBV historis": 2010,
      "ROE terhadap biaya modal": 1530
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -3584,9 +3823,10 @@
    "peringatan": [
     "sudah 13% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 58,
+    "skor": 61,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3601,6 +3841,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3624,6 +3869,7 @@
      "PBV historis": 3190,
      "ROE terhadap biaya modal": 5875
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -3677,9 +3923,10 @@
    "harga": 316.0,
    "ubah": 0.006369,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 68,
+    "skor": 71,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3694,6 +3941,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3717,6 +3969,7 @@
      "PBV historis": 498,
      "ROE terhadap biaya modal": 306
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -3772,9 +4025,10 @@
    "peringatan": [
     "sudah 15% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 70,
+    "skor": 76,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3789,6 +4043,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3811,6 +4070,7 @@
      "PER historis": 2250,
      "PBV historis": 4910
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": true
    },
@@ -3864,9 +4124,10 @@
    "harga": 2170.0,
    "ubah": -0.004587,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 54,
+    "skor": 60,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3881,6 +4142,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3904,6 +4170,7 @@
      "PBV historis": 3420,
      "ROE terhadap biaya modal": 1710
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -3957,9 +4224,10 @@
    "harga": 23750.0,
    "ubah": -0.014523,
    "peringatan": [],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 52,
+    "skor": 58,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -3974,6 +4242,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -3997,6 +4270,7 @@
      "PBV historis": 30525,
      "ROE terhadap biaya modal": 60125
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": true
    },
@@ -4050,8 +4324,9 @@
    "harga": 1410.0,
    "ubah": -0.010526,
    "peringatan": [
-    "sudah 15% di bawah puncak 20 hari"
+    "sudah 12% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "lolos",
     "skor": 100,
@@ -4069,6 +4344,11 @@
      {
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "3 dari 3 tahun",
+      "lolos": true
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
       "lolos": true
      },
      {
@@ -4092,6 +4372,7 @@
      "PBV historis": 4050,
      "ROE terhadap biaya modal": 276
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
     "siklikal": false
    },
@@ -4147,9 +4428,10 @@
    "peringatan": [
     "sudah 25% di bawah puncak 20 hari"
    ],
+   "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 55,
+    "skor": 64,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -4165,6 +4447,11 @@
       "nama": "Kas operasi positif 3 tahun",
       "nilai": "2 dari 3 tahun",
       "lolos": false
+     },
+     {
+      "nama": "Kas operasi 12 bulan terakhir positif",
+      "nilai": "positif",
+      "lolos": true
      },
      {
       "nama": "Laba tumbuh, tanpa tahun rugi",
@@ -4187,6 +4474,7 @@
      "PBV historis": 1455,
      "ROE terhadap biaya modal": 1355
     },
+    "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
     "siklikal": false
    },
