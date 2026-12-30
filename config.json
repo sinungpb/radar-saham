@@ -20,5 +20,13 @@
   },
   "biaya_beli": 0.0015,
   "biaya_jual": 0.0025,
-  "umur_fundamental_hari": 4
+  "umur_fundamental_hari": 4,
+  "emas": {
+    "produk": "Antam 1 gram",
+    "harga_beli": 2426070,
+    "harga_jual_kembali": 2120000,
+    "tanggal_harga": "2026-12-30",
+    "bi_rate": 6.25,
+    "tanggal_bi_rate": "2026-12-16"
+  }
 }

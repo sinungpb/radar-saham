@@ -9,7 +9,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-import ambil_data, analisa, kirim_telegram, main  # noqa: E401,E402
+import ambil_data, analisa, emas, kirim_telegram, main  # noqa: E401,E402
 
 CFG = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
 
@@ -164,7 +164,7 @@ def test_alur_lengkap(lingkungan, capsys):
     sore = datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB)
     h = main.jalan(sore, jeda=0)
     assert h["tanggal"] == "2026-12-30" and len(h["saham"]) == 45 and not h["tanpa_laporan"]
-    assert len(pesan) == 1 and "BBCA" in pesan[0] and len(pesan[0]) < 4000
+    assert len(pesan) == 1 and "BBCA" in pesan[0] and "<b>Emas</b>" in pesan[0] and (tmp / "web/emas.json").exists() and len(pesan[0]) < 4000
     main.jalan(sore, jeda=0)
     assert len(pesan) == 1, "data yang sama tidak dikirim dua kali"
     j = json.loads((tmp / "web/jejak.json").read_text())
@@ -237,3 +237,43 @@ def test_ambil_kas_12_bulan():
     assert ambil_data._kas_12_bulan(T(q[[kol[3]]], q)) == [1.0, "2026-09-30"]
     assert ambil_data._kas_12_bulan(T(pd.DataFrame(), q.iloc[:, 1:])) is None
     assert ambil_data._kas_12_bulan(T(None, q)) is None
+
+
+def _makro(n=6000, benih=5):
+    return {emas.SIMBOL[k]: pasar_acak(n, benih + i, a) for i, (k, a) in enumerate((("emas", 400), ("kurs", 9000), ("dolar", 100), ("bunga", 4), ("vix", 18), ("ihsg", 1000)))}
+
+
+def test_emas_harga_per_gram_dan_impas():
+    m = {s: _datar(h) for s, h in ((emas.SIMBOL["emas"], 3110.34768), (emas.SIMBOL["kurs"], 18000.0), (emas.SIMBOL["dolar"], 100.0), (emas.SIMBOL["bunga"], 4.0))}
+    h = emas.nilai(emas.gabung(m), emas.BAWAAN)
+    assert h["gram"] == pytest.approx(1_800_000) and h["produk"]["impas"] == pytest.approx(0.14437, abs=1e-5)
+    r = h["riwayat"]["1 tahun"]["semua"]
+    assert r["tengah"] == pytest.approx(0) and r["naik"] == 0 and r["balik_modal"] == 0
+
+
+def test_emas_arah_faktor():
+    idx = pd.bdate_range("2024-01-01", periods=600)
+    naik, turun = np.linspace(100, 200, 600), np.linspace(200, 100, 600)
+    def skor(e, k, dl, b):
+        d = pd.DataFrame({"emas": e, "kurs": k, "dolar": dl, "bunga": b / 40, "vix": 15.0, "ihsg": 1.0}, index=idx)
+        return emas.faktor(d).iloc[-1]
+    assert skor(naik, naik, turun, turun)["skor"] == 4 and skor(turun, turun, naik, naik)["skor"] == -4
+    x = skor(turun, naik, naik, naik)
+    assert (x["tren"], x["dolar"], x["bunga"], x["rupiah"], emas.kelompok(x["skor"])) == (-1, -1, -1, 1, "menekan")
+
+
+def test_emas_tidak_mengintip_dan_kurs_salah_dibuang():
+    d = emas.gabung(_makro())
+    f = emas.faktor(d)
+    for t in (f.index[500], f.index[3000]):
+        assert (emas.faktor(d.loc[:t]).iloc[-1] == f.loc[t]).all()
+    s = pd.Series(15000.0, index=pd.bdate_range("2024-01-01", periods=50)); s.iloc[20] = 1500.0
+    assert len(emas.bersihkan(s)) == 49
+
+
+def test_gangguan_emas_tidak_menahan_saham(lingkungan, monkeypatch, capsys):
+    tmp, pesan = lingkungan
+    def rusak(cfg): raise ValueError("uji")
+    monkeypatch.setattr(emas, "jalan", rusak)
+    main.jalan(datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB), jeda=0)
+    assert len(pesan) == 1 and "<b>Emas</b>" not in pesan[0] and "title=Emas" in capsys.readouterr().out

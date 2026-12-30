@@ -75,7 +75,25 @@ def pct(x, d=1):
     return f"{x * 100:+.{d}f}%".replace(".", ",")
 
 
-def susun(h, pegangan, url):
+EMAS = {"mendukung": "kondisi mendukung", "campuran": "kondisi campuran", "menekan": "kondisi belum mendukung"}
+
+
+def baris_emas(m):
+    tekan = [f["nama"] for f in m["faktor"] if f["arah"] == -1]
+    dukung = [f["nama"] for f in m["faktor"] if f["arah"] == 1]
+    b = ["", f"<b>Emas</b>: {EMAS[m['kondisi']]}",
+         f"Harga dunia Rp{rp(m['gram'])}/gram ({pct(m['ubah_1b'])} sebulan), US${rp(m['usd'])}/ons"]
+    if dukung:
+        b.append("Mendukung: " + html.escape(", ".join(dukung)))
+    if tekan:
+        b.append("Menekan: " + html.escape(", ".join(tekan)))
+    r = m["riwayat"]["1 tahun"][m["kondisi"]]
+    if r:
+        b.append(f"<i>Dulu pada kondisi serupa, {r['balik_modal'] * 100:.0f}% pembelian {html.escape(m['produk']['produk'])} sudah balik modal setelah 1 tahun.</i>")
+    return b
+
+
+def susun(h, pegangan, url, emas=None):
     e = html.escape
     b = [f"<b>Radar Saham</b>, data penutupan {h['tanggal_teks']}",
          f"IHSG {rp(h['pasar']['ihsg'])} ({pct(h['pasar']['ubah'])}), pasar {h['pasar']['kondisi']}", ""]
@@ -112,6 +130,8 @@ def susun(h, pegangan, url):
                 f"masuk {rentang(m['masuk'])}, target {rp(m['target'])}, batas rugi {rp(m['cut_loss'])}"))
         if len(lolos) > 5:
             b.append(f"  dan {len(lolos) - 5} lainnya di web app")
+    if emas:
+        b += baris_emas(emas)
     if url:
         b += ["", f'<a href="{e(url)}">Buka web app</a>']
     b.append("\n<i>Hasil saringan aturan, bukan jaminan untung.</i>")

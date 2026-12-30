@@ -9,6 +9,7 @@ from pathlib import Path
 
 import ambil_data
 import analisa
+import emas
 import kirim_telegram
 
 AKAR = Path(__file__).resolve().parent.parent
@@ -140,11 +141,18 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
     tulis(DATA / "hasil.json", hasil)
     print(f"Selesai: {len(daftar)} saham, data {hasil['tanggal']}, {len(harian)} rencana harian")
 
+    try:  # emas hanya pelengkap: gangguan di sini tidak boleh menahan hasil saham
+        logam = bersih(emas.jalan(cfg))
+        tulis(DATA / "emas.json", logam)
+    except Exception as e:
+        logam = None
+        print(f"::warning title=Emas::Data emas tidak diperbarui ({type(e).__name__}: {e})")
+
     if baru or paksa:
         pg = [{"kode": k, "harga": float(data[k]["Close"].iloc[-1]) if k in data else None,
                "dividen": float(data[k]["Dividen"].iloc[-1]) if k in data else 0,
                "peringatan": analisa.peringatan(data[k]) if k in data else []} for k in pegang]
-        kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", "")))
+        kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", ""), logam))
     else:
         print("Tidak ada data bursa baru (hari libur), pesan tidak dikirim.")
     return hasil

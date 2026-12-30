@@ -28,15 +28,15 @@ def _rapikan(df):
     return df if len(df) else None
 
 
-def harga(kode_yahoo, coba=3):
-    """{simbol: DataFrame harian 5 tahun}. Harga asli, hanya disesuaikan stock split."""
+def harga(kode_yahoo, coba=3, period="5y"):
+    """{simbol: DataFrame harian}. Harga asli, hanya disesuaikan stock split."""
     hasil, sisa = {}, list(kode_yahoo)
     for ke in range(coba):
         if not sisa:
             break
         if ke:
             time.sleep(30 * ke)
-        mentah = yf.download(sisa, period="5y", interval="1d", group_by="ticker",
+        mentah = yf.download(sisa, period=period, interval="1d", group_by="ticker",
                              auto_adjust=False, actions=True, threads=4, progress=False)
         for s in sisa:
             try:
