@@ -1,7 +1,7 @@
 {
  "tanggal": "2026-12-30",
  "tanggal_teks": "30 Des 2026",
- "dibuat": "2026-12-30T22:19+07:00",
+ "dibuat": "2026-12-31T18:52+07:00",
  "pasar": {
   "ihsg": 5151.48877,
   "ubah": 0.006032,
@@ -36,7 +36,7 @@
    "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 67,
+    "skor": 66,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -65,19 +65,19 @@
      },
      {
       "nama": "Diskon minimal 25%",
-      "nilai": "19%",
+      "nilai": "18%",
       "lolos": false
      }
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 10550,
-    "diskon": 0.185367,
-    "harga_masuk_maks": 7900,
+    "nilai_wajar": 10500,
+    "diskon": 0.182625,
+    "harga_masuk_maks": 7875,
     "rinci_nilai": {
-     "PER historis": 7775,
-     "PBV historis": 10550,
-     "ROE terhadap biaya modal": 22525
+     "PER historis": 7750,
+     "PBV historis": 10500,
+     "ROE terhadap biaya modal": 22450
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -197,8 +197,8 @@
      ]
     }
    },
-   "per": 4.232417,
-   "pbv": 0.954411,
+   "per": 4.246664,
+   "pbv": 0.957623,
    "laporan": "2026-09-30"
   },
   {
@@ -248,13 +248,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 1985,
-    "diskon": 0.519838,
-    "harga_masuk_maks": 1490,
+    "nilai_wajar": 1980,
+    "diskon": 0.518222,
+    "harga_masuk_maks": 1485,
     "rinci_nilai": {
-     "PER historis": 1800,
-     "PBV historis": 2440,
-     "ROE terhadap biaya modal": 1985
+     "PER historis": 1795,
+     "PBV historis": 2430,
+     "ROE terhadap biaya modal": 1980
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
@@ -374,8 +374,8 @@
      ]
     }
    },
-   "per": 5.493813,
-   "pbv": 1.200405,
+   "per": 5.512307,
+   "pbv": 1.204446,
    "laporan": "2026-09-30"
   },
   {
@@ -423,13 +423,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 2630,
-    "diskon": 0.141542,
-    "harga_masuk_maks": 1970,
+    "nilai_wajar": 2620,
+    "diskon": 0.138652,
+    "harga_masuk_maks": 1965,
     "rinci_nilai": {
-     "PER historis": 1355,
-     "PBV historis": 2630,
-     "ROE terhadap biaya modal": 8050
+     "PER historis": 1350,
+     "PBV historis": 2620,
+     "ROE terhadap biaya modal": 8025
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -549,8 +549,8 @@
      ]
     }
    },
-   "per": 5.31516,
-   "pbv": 0.700031,
+   "per": 5.333052,
+   "pbv": 0.702387,
    "laporan": "2026-09-30"
   },
   {
@@ -775,13 +775,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 3550,
-    "diskon": 0.103761,
+    "nilai_wajar": 3540,
+    "diskon": 0.100744,
     "harga_masuk_maks": 2660,
     "rinci_nilai": {
-     "PER historis": 3550,
-     "PBV historis": 10675,
-     "ROE terhadap biaya modal": 1650
+     "PER historis": 3540,
+     "PBV historis": 10625,
+     "ROE terhadap biaya modal": 1645
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -838,7 +838,7 @@
      },
      {
       "nama": "PER di bawah median historis",
-      "nilai": "9,6x vs median 111,8x",
+      "nilai": "9,7x vs median 111,8x",
       "lolos": true
      },
      {
@@ -901,8 +901,8 @@
      ]
     }
    },
-   "per": 9.622752,
-   "pbv": 2.020545,
+   "per": 9.655144,
+   "pbv": 2.027346,
    "laporan": "2026-09-30"
   },
   {
@@ -2308,12 +2308,12 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 670,
-    "diskon": 0.024537,
+    "nilai_wajar": 665,
+    "diskon": 0.021253,
     "harga_masuk_maks": 500,
     "rinci_nilai": {
-     "PER historis": 670,
-     "PBV historis": 1935,
+     "PER historis": 665,
+     "PBV historis": 1930,
      "ROE terhadap biaya modal": 103
     },
     "kas_belum_dicek": false,
@@ -2371,7 +2371,7 @@
      },
      {
       "nama": "PER di bawah median historis",
-      "nilai": "24,4x vs median 202,1x",
+      "nilai": "24,5x vs median 202,1x",
       "lolos": true
      },
      {
@@ -2434,8 +2434,8 @@
      ]
     }
    },
-   "per": 24.386587,
-   "pbv": 1.332992,
+   "per": 24.468679,
+   "pbv": 1.337479,
    "laporan": "2026-09-30"
   },
   {
@@ -2486,12 +2486,12 @@
     "sehat": false,
     "bank": false,
     "nilai_wajar": 100,
-    "diskon": -0.190576,
+    "diskon": -0.194584,
     "harga_masuk_maks": 75,
     "rinci_nilai": {
      "PER historis": 100,
-     "PBV historis": 170,
-     "ROE terhadap biaya modal": 60
+     "PBV historis": 169,
+     "ROE terhadap biaya modal": 59
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
@@ -2548,7 +2548,7 @@
      },
      {
       "nama": "PER di bawah median historis",
-      "nilai": "29,8x vs median 70,4x",
+      "nilai": "29,9x vs median 70,4x",
       "lolos": true
      },
      {
@@ -2611,8 +2611,8 @@
      ]
     }
    },
-   "per": 29.764412,
-   "pbv": 1.448296,
+   "per": 29.864607,
+   "pbv": 1.453171,
    "laporan": "2026-06-30"
   },
   {
@@ -2804,7 +2804,7 @@
    "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 31,
+    "skor": 30,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -2833,19 +2833,19 @@
      },
      {
       "nama": "Diskon minimal 25%",
-      "nilai": "7%",
+      "nilai": "6%",
       "lolos": false
      }
     ],
     "sehat": false,
     "bank": false,
     "nilai_wajar": 356,
-    "diskon": 0.065104,
+    "diskon": 0.061957,
     "harga_masuk_maks": 266,
     "rinci_nilai": {
      "PER historis": 356,
-     "PBV historis": 13100,
-     "ROE terhadap biaya modal": 129
+     "PBV historis": 13050,
+     "ROE terhadap biaya modal": 128
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -2965,8 +2965,8 @@
      ]
     }
    },
-   "per": 21.154624,
-   "pbv": 6.467241,
+   "per": 21.225836,
+   "pbv": 6.489011,
    "laporan": "2026-09-30"
   },
   {
@@ -3548,12 +3548,12 @@
     "sehat": false,
     "bank": false,
     "nilai_wajar": 870,
-    "diskon": 0.469057,
-    "harga_masuk_maks": 655,
+    "diskon": 0.46727,
+    "harga_masuk_maks": 650,
     "rinci_nilai": {
-     "PER historis": 1130,
+     "PER historis": 1125,
      "PBV historis": 870,
-     "ROE terhadap biaya modal": 725
+     "ROE terhadap biaya modal": 720
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
@@ -3673,8 +3673,8 @@
      ]
     }
    },
-   "per": 6.170808,
-   "pbv": 0.967105,
+   "per": 6.191581,
+   "pbv": 0.970361,
    "laporan": "2026-09-30"
   },
   {
@@ -4596,12 +4596,12 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 5725,
-    "diskon": 0.382343,
-    "harga_masuk_maks": 4290,
+    "nilai_wajar": 5700,
+    "diskon": 0.380264,
+    "harga_masuk_maks": 4280,
     "rinci_nilai": {
-     "PER historis": 6650,
-     "PBV historis": 5725,
+     "PER historis": 6625,
+     "PBV historis": 5700,
      "ROE terhadap biaya modal": 635
     },
     "kas_belum_dicek": false,
@@ -4659,7 +4659,7 @@
      },
      {
       "nama": "PER di bawah median historis",
-      "nilai": "11,8x vs median 32,0x",
+      "nilai": "11,9x vs median 32,0x",
       "lolos": true
      },
      {
@@ -4722,8 +4722,8 @@
      ]
     }
    },
-   "per": 11.824907,
-   "pbv": 0.702407,
+   "per": 11.864713,
+   "pbv": 0.704771,
    "laporan": "2026-09-30"
   },
   {
@@ -4948,13 +4948,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 2280,
-    "diskon": 0.44866,
-    "harga_masuk_maks": 1710,
+    "nilai_wajar": 2270,
+    "diskon": 0.446804,
+    "harga_masuk_maks": 1705,
     "rinci_nilai": {
-     "PER historis": 2280,
-     "PBV historis": 2120,
-     "ROE terhadap biaya modal": 3920
+     "PER historis": 2270,
+     "PBV historis": 2110,
+     "ROE terhadap biaya modal": 3910
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
@@ -5074,8 +5074,8 @@
      ]
     }
    },
-   "per": 13.783495,
-   "pbv": 0.292103,
+   "per": 13.829894,
+   "pbv": 0.293086,
    "laporan": "2026-09-30"
   },
   {
@@ -5125,13 +5125,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 11050,
-    "diskon": 0.484194,
-    "harga_masuk_maks": 8275,
+    "nilai_wajar": 11000,
+    "diskon": 0.482457,
+    "harga_masuk_maks": 8250,
     "rinci_nilai": {
-     "PER historis": 10500,
-     "PBV historis": 11050,
-     "ROE terhadap biaya modal": 11825
+     "PER historis": 10450,
+     "PBV historis": 11000,
+     "ROE terhadap biaya modal": 11775
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
@@ -5251,8 +5251,8 @@
      ]
     }
    },
-   "per": 2.873796,
-   "pbv": 0.231816,
+   "per": 2.88347,
+   "pbv": 0.232596,
    "laporan": "2026-09-30"
   },
   {
@@ -5442,7 +5442,7 @@
    "dividen": null,
    "panjang": {
     "status": "gugur",
-    "skor": 62,
+    "skor": 61,
     "syarat": [
      {
       "nama": "ROE di atas 15%",
@@ -5471,19 +5471,19 @@
      },
      {
       "nama": "Diskon minimal 25%",
-      "nilai": "26%",
+      "nilai": "25%",
       "lolos": true
      }
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 33175,
-    "diskon": 0.256746,
-    "harga_masuk_maks": 24875,
+    "nilai_wajar": 33075,
+    "diskon": 0.254244,
+    "harga_masuk_maks": 24800,
     "rinci_nilai": {
-     "PER historis": 16900,
-     "PBV historis": 33175,
-     "ROE terhadap biaya modal": 82000
+     "PER historis": 16850,
+     "PBV historis": 33075,
+     "ROE terhadap biaya modal": 81725
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -5603,8 +5603,8 @@
      ]
     }
    },
-   "per": 6.392935,
-   "pbv": 0.75212,
+   "per": 6.414455,
+   "pbv": 0.754652,
    "laporan": "2026-09-30"
   },
   {
@@ -6008,11 +6008,11 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 370,
-    "diskon": 0.060395,
+    "nilai_wajar": 368,
+    "diskon": 0.057232,
     "harga_masuk_maks": 276,
     "rinci_nilai": {
-     "PER historis": 87,
+     "PER historis": 86,
      "PBV historis": 650
     },
     "kas_belum_dicek": false,
@@ -6070,7 +6070,7 @@
      },
      {
       "nama": "PER di bawah median historis",
-      "nilai": "25,9x vs median 135,0x",
+      "nilai": "26,0x vs median 135,0x",
       "lolos": true
      },
      {
@@ -6133,8 +6133,8 @@
      ]
     }
    },
-   "per": 25.868194,
-   "pbv": 1.238544,
+   "per": 25.955273,
+   "pbv": 1.242713,
    "laporan": "2026-06-30"
   },
   {
@@ -6188,7 +6188,7 @@
     "diskon": null,
     "harga_masuk_maks": null,
     "rinci_nilai": {
-     "PBV historis": 2800
+     "PBV historis": 2790
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": false,
@@ -6308,8 +6308,8 @@
      ]
     }
    },
-   "per": 16.796356,
-   "pbv": 2.576122,
+   "per": 16.852897,
+   "pbv": 2.584794,
    "laporan": "2026-09-30"
   },
   {
@@ -6359,13 +6359,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 1595,
-    "diskon": 0.318077,
-    "harga_masuk_maks": 1195,
+    "nilai_wajar": 1590,
+    "diskon": 0.315782,
+    "harga_masuk_maks": 1190,
     "rinci_nilai": {
      "PER historis": 388,
-     "PBV historis": 1595,
-     "ROE terhadap biaya modal": 2780
+     "PBV historis": 1590,
+     "ROE terhadap biaya modal": 2770
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -6485,8 +6485,8 @@
      ]
     }
    },
-   "per": 14.451128,
-   "pbv": 0.664035,
+   "per": 14.499774,
+   "pbv": 0.66627,
    "laporan": "2026-03-31"
   },
   {
@@ -6534,13 +6534,13 @@
     ],
     "sehat": false,
     "bank": false,
-    "nilai_wajar": 1590,
-    "diskon": 0.012988,
-    "harga_masuk_maks": 1190,
+    "nilai_wajar": 1585,
+    "diskon": 0.009665,
+    "harga_masuk_maks": 1185,
     "rinci_nilai": {
-     "PER historis": 1590,
+     "PER historis": 1585,
      "PBV historis": 2010,
-     "ROE terhadap biaya modal": 1530
+     "ROE terhadap biaya modal": 1520
     },
     "kas_belum_dicek": false,
     "taksiran_berjauhan": true,
@@ -6660,8 +6660,8 @@
      ]
     }
    },
-   "per": 7.615766,
-   "pbv": 0.723333,
+   "per": 7.641403,
+   "pbv": 0.725768,
    "laporan": "2026-09-30"
   },
   {

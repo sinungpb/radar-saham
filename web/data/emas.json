@@ -1,11 +1,11 @@
 {
- "tanggal": "2026-12-30",
- "usd": 3564.600098,
- "kurs": 18480.0,
- "gram": 2117892.164541,
- "ubah_1b": -0.020712,
- "ubah_1t": -0.129123,
- "dari_puncak": -0.329761,
+ "tanggal": "2026-12-31",
+ "usd": 3533.600098,
+ "kurs": 18418.0,
+ "gram": 2092429.956211,
+ "ubah_1b": -0.016919,
+ "ubah_1t": -0.161858,
+ "dari_puncak": -0.33559,
  "puncak": 5318.399902,
  "skor": -2,
  "kondisi": "menekan",
@@ -14,37 +14,37 @@
   {
    "kelompok": "Harga emas",
    "nama": "Tren emas dunia",
-   "nilai": "-16,1% dari rata-rata 200 hari",
+   "nilai": "-16,7% dari rata-rata 200 hari",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Dolar AS (DXY)",
-   "nilai": "106,9, +5,8% dari rata-rata 200 hari",
+   "nilai": "107,0, +6,0% dari rata-rata 200 hari",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Bunga obligasi AS 10 tahun",
-   "nilai": "5,07%, 6 bulan lalu 4,48%",
+   "nilai": "5,06%, 6 bulan lalu 4,53%",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Ketakutan pasar (VIX)",
-   "nilai": "15,6",
+   "nilai": "17,8",
    "arah": 0
   },
   {
    "kelompok": "Nasional",
    "nama": "Kurs rupiah",
-   "nilai": "Rp18.480, +3,9% dari rata-rata 200 hari",
+   "nilai": "Rp18.418, +3,5% dari rata-rata 200 hari",
    "arah": 1
   },
   {
    "kelompok": "Nasional",
    "nama": "IHSG",
-   "nilai": "-15,9% dari rata-rata 200 hari",
+   "nilai": "-15,7% dari rata-rata 200 hari",
    "arah": null
   },
   {
@@ -94,7 +94,7 @@
     "bulan": 255,
     "tengah": 0.479325,
     "bawah": 0.070665,
-    "atas": 1.041491,
+    "atas": 1.035526,
     "naik": 0.956863,
     "balik_modal": 0.8
    },
@@ -131,7 +131,7 @@
   "harga_jual_kembali": 2120000,
   "tanggal_harga": "2026-12-30",
   "impas": 0.144373,
-  "premi": 0.145512
+  "premi": 0.159451
  },
- "usia_data_manual": 0
+ "usia_data_manual": 1
 }
