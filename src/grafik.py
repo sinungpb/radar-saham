@@ -8,7 +8,7 @@ import pandas as pd
 def _ringkas(x):
     if x is None or x != x or math.isinf(x):
         return None
-    return round(x, 2) if abs(x) < 100 else round(x, 1) if abs(x) < 10000 else round(x)
+    return round(x, 4) if abs(x) < 10 else round(x, 2) if abs(x) < 100 else round(x, 1) if abs(x) < 10000 else round(x)
 
 
 def susun(deret, tahun=5):

@@ -28,5 +28,6 @@
     "tanggal_harga": "2026-12-30",
     "bi_rate": 6.25,
     "tanggal_bi_rate": "2026-12-16"
-  }
+  },
+  "kripto": { "koin": ["BTC", "ETH", "USDT", "BNB", "SOL", "XRP"] }
 }

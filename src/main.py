@@ -12,12 +12,15 @@ import analisa
 import emas
 import grafik
 import kirim_telegram
+import kripto
+import kunci
 import reksadana
 import risiko
 
 AKAR = Path(__file__).resolve().parent.parent
-DATA = AKAR / "web" / "data"
-GRAFIK = AKAR / "web" / "grafik"  # dibuat ulang tiap kali, tidak disimpan ke riwayat repository
+WEB = AKAR / "web"
+DATA = AKAR / "kerja"  # folder sementara; hasilnya dipindahkan ke web oleh kunci.terbitkan
+GRAFIK = DATA / "grafik"
 ARSIP = AKAR / "data" / "fundamental.json"  # tidak ikut diterbitkan ke web
 WIB = timezone(timedelta(hours=7))
 BULAN = "Jan Feb Mar Apr Mei Jun Jul Agu Sep Okt Nov Des".split()
@@ -82,6 +85,8 @@ def perbarui_jejak(jejak, data, cfg):
 def jalan(sekarang=None, paksa=False, jeda=1.5):
     sekarang = sekarang or datetime.now(WIB)
     cfg = json.loads((AKAR / "config.json").read_text("utf-8"))
+    kred = kunci.kredensial()
+    kunci.buka(WEB, DATA, kred, kunci.kredensial("_LAMA"))
     saham = cfg["saham"]
     pegang = [k.strip().upper().removesuffix(".JK") for k in os.environ.get("PEGANGAN", "").split(",") if k.strip()]
     mentah = ambil_data.harga([k + ".JK" for k in dict.fromkeys(saham + pegang)] + ["^JKSE", "IDR=X"])
@@ -174,11 +179,21 @@ def jalan(sekarang=None, paksa=False, jeda=1.5):
         logam = None
         print(f"::warning title=Emas::Data emas tidak diperbarui ({type(e).__name__}: {e})")
 
+    try:
+        koin, deret = kripto.jalan(cfg)
+        koin = bersih(koin)
+        tulis(DATA / "kripto.json", koin)
+        grafik.tulis(GRAFIK, "kripto", grafik.susun(deret, tahun=None))
+    except Exception as e:
+        koin = None
+        print(f"::warning title=Kripto::Data kripto tidak diperbarui ({type(e).__name__}: {e})")
+
+    kunci.terbitkan(WEB, DATA, kred)
     if baru or paksa:
         pg = [{"kode": k, "harga": float(data[k]["Close"].iloc[-1]) if k in data else None,
                "dividen": float(data[k]["Dividen"].iloc[-1]) if k in data else 0,
                "peringatan": analisa.peringatan(data[k]) if k in data else []} for k in pegang]
-        kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", ""), logam, dana))
+        kirim_telegram.kirim(kirim_telegram.susun(bersih(hasil), pg, os.environ.get("URL_WEB", ""), logam, dana, koin))
     else:
         print("Tidak ada data bursa baru (hari libur), pesan tidak dikirim.")
     return hasil

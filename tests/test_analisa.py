@@ -9,7 +9,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-import ambil_data, analisa, emas, kirim_telegram, main, reksadana, risiko, grafik  # noqa: E401,E402
+import ambil_data, analisa, emas, kirim_telegram, kripto, kunci, main, reksadana, risiko, grafik  # noqa: E401,E402
 
 CFG = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
 
@@ -152,7 +152,8 @@ def lingkungan(monkeypatch, tmp_path):
         return pd.concat(b, axis=1)
     monkeypatch.setattr(ambil_data.yf, "download", unduh)
     monkeypatch.setattr(ambil_data.yf, "Ticker", TickerPalsu)
-    monkeypatch.setattr(main, "DATA", tmp_path / "web"); monkeypatch.setattr(main, "ARSIP", tmp_path / "f.json"); monkeypatch.setattr(main, "GRAFIK", tmp_path / "web/grafik")
+    monkeypatch.setattr(main, "WEB", tmp_path / "situs"); monkeypatch.setattr(main, "DATA", tmp_path / "web"); monkeypatch.setattr(main, "ARSIP", tmp_path / "f.json"); monkeypatch.setattr(main, "GRAFIK", tmp_path / "web/grafik")
+    monkeypatch.setattr(kripto, "_opsional", lambda *a, **k: None)
     monkeypatch.setattr(reksadana, "unduh", lambda t: _dataset(tmp_path / "rd"))
     pesan = []
     monkeypatch.setattr(kirim_telegram, "kirim", pesan.append)
@@ -169,10 +170,10 @@ def test_alur_lengkap(lingkungan, capsys):
     main.jalan(sore, jeda=0)
     assert len(pesan) == 1, "data yang sama tidak dikirim dua kali"
     j = json.loads((tmp / "web/jejak.json").read_text())
-    assert "<b>Reksa dana</b>" in pesan[0] and {p.stem for p in (tmp / "web/grafik").iterdir()} == {"saham", "reksadana", "emas"}
+    assert "<b>Reksa dana</b>" in pesan[0] and {p.stem for p in (tmp / "web/grafik").iterdir()} == {"saham", "reksadana", "emas", "kripto"}
     assert json.loads((tmp / "web/emas.json").read_text())["faktor"][-1]["nilai"].startswith("7,00%"), "BI Rate otomatis"
     assert len(j) == len({(x["tgl"], x["kode"]) for x in j})
-    assert "ZZZZ" not in capsys.readouterr().out and "ZZZZ" not in (tmp / "web/hasil.json").read_text()
+    assert "ZZZZ" not in capsys.readouterr().out and "ZZZZ" not in (tmp / "situs/data/hasil.json").read_text()
 
 
 def test_bar_belum_tutup_dibuang(lingkungan):
@@ -279,10 +280,11 @@ def test_gangguan_emas_tidak_menahan_saham(lingkungan, monkeypatch, capsys):
     def rusak(*_): raise ValueError("uji")
     monkeypatch.setattr(emas, "jalan", rusak)
     monkeypatch.setattr(reksadana, "unduh", rusak)
+    monkeypatch.setattr(kripto, "jalan", rusak)
     main.jalan(datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB), jeda=0)
     assert len(pesan) == 1 and "<b>Emas</b>" not in pesan[0] and "Reksa dana" not in pesan[0]
     log = capsys.readouterr().out
-    assert "title=Emas" in log and "title=Reksa dana" in log
+    assert "title=Emas" in log and "title=Reksa dana" in log and "title=Kripto" in log
 
 
 U = {"gejolak": .20, "jatuh1": .10, "jatuh3": .20, "transaksi": 500e9, "atr": .015}
@@ -366,3 +368,86 @@ def test_grafik_harian_lalu_mingguan():
 def test_pesan_dipotong_per_baris():
     x = kirim_telegram.potong("\n".join(["<b>baris</b>"] * 500))
     assert len(x) <= 4000 and x.endswith("</b>")
+
+
+KRED = {"WEB_USERNAME": "Sinung", "WEB_PASSWORD": "kalimat-uji-panjang"}
+
+
+def _isi_web(tmp):
+    return {str(p.relative_to(tmp / "situs")): p.read_bytes() for p in (tmp / "situs").rglob("*") if p.is_file()}
+
+
+def test_terkunci_dari_awal_sampai_akhir(lingkungan, monkeypatch):
+    tmp, pesan = lingkungan
+    monkeypatch.setattr(kunci, "PUTARAN", 1000)
+    sore = lambda h: datetime(2026, 12, h, 18, 17, tzinfo=main.WIB)
+    main.jalan(sore(30), jeda=0)  # versi lama, belum dikunci
+    assert "data/hasil.json" in _isi_web(tmp) and "grafik/emas.json" in _isi_web(tmp)
+    (tmp / "situs/data/jejak.json").write_text('[{"tgl": "2020-01-01", "kode": "LAMA", "hasil": "batal"}]')
+    for k, v in KRED.items():
+        monkeypatch.setenv(k, v)
+    main.jalan(sore(30), jeda=0)
+    w = _isi_web(tmp)
+    assert set(w) == {"data/kunci.json"} | {f"data/{n}.kunci" for n in ("hasil", "jejak", "emas", "reksadana", "kripto")} | {f"grafik/{n}.kunci" for n in ("saham", "emas", "reksadana", "kripto")}
+    assert not any(b"BBCA" in v or b"kalimat-uji" in v for v in w.values()), "tidak boleh ada isi yang terbaca"
+    assert len(pesan) == 1, "tanggal data lama tetap dikenali setelah dikunci"
+    main.jalan(sore(30), jeda=0)
+    assert json.loads(_isi_web(tmp)["data/kunci.json"])["garam"] == json.loads(w["data/kunci.json"])["garam"], "perangkat tetap masuk"
+    # ganti password sambil mengisi yang lama: catatan simulasi ikut terbawa
+    monkeypatch.setenv("WEB_PASSWORD", "password-baru-panjang"); monkeypatch.setenv("WEB_PASSWORD_LAMA", KRED["WEB_PASSWORD"])
+    main.jalan(sore(30), jeda=0)
+    assert any(j["kode"] == "LAMA" for j in json.loads((tmp / "web/jejak.json").read_text()))
+    kepala = json.loads(_isi_web(tmp)["data/kunci.json"])
+    assert kunci._coba(kepala, ("sinung", "password-baru-panjang")) and not kunci._coba(kepala, ("sinung", KRED["WEB_PASSWORD"]))
+
+
+def test_password_lemah_atau_setengah_diisi_ditolak(monkeypatch):
+    assert kunci.kredensial() is None
+    monkeypatch.setenv("WEB_USERNAME", "a")
+    with pytest.raises(RuntimeError): kunci.kredensial()
+    monkeypatch.setenv("WEB_PASSWORD", "pendek")
+    with pytest.raises(RuntimeError): kunci.kredensial()
+
+
+def test_password_diganti_tanpa_yang_lama(lingkungan, monkeypatch, capsys):
+    tmp, _ = lingkungan
+    monkeypatch.setattr(kunci, "PUTARAN", 1000)
+    for k, v in KRED.items():
+        monkeypatch.setenv(k, v)
+    sore = datetime(2026, 12, 30, 18, 17, tzinfo=main.WIB)
+    main.jalan(sore, jeda=0)
+    monkeypatch.setenv("WEB_PASSWORD", "password-baru-panjang")
+    main.jalan(sore, jeda=0)
+    assert (tmp / "situs/data/lama/jejak.kunci").exists() and "title=Password" in capsys.readouterr().out
+
+
+def _makro_datar(idx):
+    return {"dolar": pd.Series(100.0, idx), "bunga": pd.Series(4.0, idx)}
+
+
+def test_kripto_cicil_dan_sekaligus_hitungan_tangan():
+    idx = pd.date_range("2016-01-31", "2024-12-31", freq="ME")
+    p = pd.Series(100 * 1.02 ** np.arange(len(idx)), index=idx)
+    lama, _, sejak = kripto.riwayat(p, pd.Series(0, index=idx))
+    assert lama["1 tahun"]["sekaligus"]["tengah"] == pytest.approx(1.02 ** 12 - 1) and sejak == "2016"
+    assert lama["1 tahun"]["cicil"]["tengah"] == pytest.approx(np.mean([1.02 ** (12 - i) for i in range(12)]) - 1)
+    assert lama["4 tahun"]["sekaligus"]["contoh"] == len(idx) - 48
+
+
+def test_kripto_risiko_dan_stablecoin():
+    idx = pd.date_range("2018-01-01", "2026-12-31")
+    s = pd.Series(np.r_[np.linspace(100, 1000, 1500), np.linspace(1000, 100, len(idx) - 1500)], idx)
+    h = kripto.nilai("ETH", s, s * 16000, s, _makro_datar(idx))
+    assert h["risiko"]["tingkat"] == "high" and h["terdalam"] == pytest.approx(-.9) and h["kondisi"] == "menekan"
+    assert [f["arah"] for f in h["faktor"]] == [-1, -1, 0, 0]
+    assert len(kripto.nilai("BTC", s, s, s, _makro_datar(idx))["faktor"]) == 3
+    u = pd.Series(1.0, idx); u.iloc[-100] = .96
+    h = kripto.nilai("USDT", u, u * 18000, s, _makro_datar(idx))
+    assert h["kondisi"] is None and h["rp"] == 18000 and h["geser_maks"] == pytest.approx(.04) and h["risiko"]["tingkat"] == "high"
+
+
+def test_kripto_tidak_mengintip():
+    a, b = (pasar_acak(1500, n)["Close"] for n in (8, 9))
+    mk = {"dolar": pasar_acak(1500, 10)["Close"], "bunga": pasar_acak(1500, 11)["Close"] / 500}
+    f = kripto.faktor(a, b, mk); t = f.index[700]
+    assert (kripto.faktor(a.loc[:t], b.loc[:t], {k: v.loc[:t] for k, v in mk.items()}).iloc[-1] == f.loc[t]).all()

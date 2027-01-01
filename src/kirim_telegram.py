@@ -112,7 +112,18 @@ def baris_dana(r):
     return b
 
 
-def susun(h, pegangan, url, emas=None, dana=None):
+def baris_kripto(m):
+    b = ["", "<b>Kripto</b>, semuanya High risk kecuali USDT"]
+    for k in m["koin"]:
+        if k["stabil"]:
+            b.append(f"• {k['kode']}: Rp{rp(k['rp'])}")
+        else:
+            harga = rp(k["usd"]) if k["usd"] >= 100 else f"{k['usd']:.2f}".replace(".", ",")
+            b.append(f"• {k['kode']}: US${harga} ({pct(k['r1h'])}), {EMAS[k['kondisi']]}")
+    return b
+
+
+def susun(h, pegangan, url, emas=None, dana=None, koin=None):
     e = html.escape
     b = [f"<b>Radar Saham</b>, data penutupan {h['tanggal_teks']}",
          f"IHSG {rp(h['pasar']['ihsg'])} ({pct(h['pasar']['ubah'])}), pasar {h['pasar']['kondisi']}", ""]
@@ -153,6 +164,8 @@ def susun(h, pegangan, url, emas=None, dana=None):
         b += baris_emas(emas)
     if dana:
         b += baris_dana(dana)
+    if koin:
+        b += baris_kripto(koin)
     if url:
         b += ["", f'<a href="{e(url)}">Buka web app</a>']
     b.append("\n<i>Hasil saringan aturan, bukan jaminan untung.</i>")
