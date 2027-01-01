@@ -2,7 +2,7 @@ name: Analisa saham
 
 on:
   schedule:
-    - cron: "17 11 * * 1-5"   # 18.17 WIB, Senin-Jumat
+    - cron: "17 11 * * *"   # 18.17 WIB setiap hari; kripto tetap buka di akhir pekan
   workflow_dispatch:
 
 permissions:
@@ -32,6 +32,9 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PEGANGAN: ${{ secrets.PEGANGAN }}
+          WEB_USERNAME: ${{ secrets.WEB_USERNAME }}
+          WEB_PASSWORD: ${{ secrets.WEB_PASSWORD }}
+          WEB_PASSWORD_LAMA: ${{ secrets.WEB_PASSWORD_LAMA }}
           URL_WEB: ${{ steps.pages.outputs.base_url }}
           PAKSA: ${{ github.event_name == 'workflow_dispatch' && 'ya' || '' }}
         run: python src/main.py
