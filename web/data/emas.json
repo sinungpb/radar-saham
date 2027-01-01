@@ -1,11 +1,11 @@
 {
- "tanggal": "2026-12-31",
- "usd": 3533.600098,
+ "tanggal": "2027-01-01",
+ "usd": 3596.699951,
  "kurs": 18418.0,
- "gram": 2092429.956211,
- "ubah_1b": -0.016919,
- "ubah_1t": -0.161858,
- "dari_puncak": -0.33559,
+ "gram": 2129794.689084,
+ "ubah_1b": 0.008466,
+ "ubah_1t": -0.145658,
+ "dari_puncak": -0.323725,
  "puncak": 5318.399902,
  "skor": -2,
  "kondisi": "menekan",
@@ -14,37 +14,37 @@
   {
    "kelompok": "Harga emas",
    "nama": "Tren emas dunia",
-   "nilai": "-16,7% dari rata-rata 200 hari",
+   "nilai": "-15,1% dari rata-rata 200 hari",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Dolar AS (DXY)",
-   "nilai": "107,0, +6,0% dari rata-rata 200 hari",
+   "nilai": "107,4, +6,3% dari rata-rata 200 hari",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Bunga obligasi AS 10 tahun",
-   "nilai": "5,06%, 6 bulan lalu 4,53%",
+   "nilai": "5,20%, 6 bulan lalu 4,57%",
    "arah": -1
   },
   {
    "kelompok": "Global",
    "nama": "Ketakutan pasar (VIX)",
-   "nilai": "17,8",
+   "nilai": "17,7",
    "arah": 0
   },
   {
    "kelompok": "Nasional",
    "nama": "Kurs rupiah",
-   "nilai": "Rp18.418, +3,5% dari rata-rata 200 hari",
+   "nilai": "Rp18.418, +3,4% dari rata-rata 200 hari",
    "arah": 1
   },
   {
    "kelompok": "Nasional",
    "nama": "IHSG",
-   "nilai": "-15,7% dari rata-rata 200 hari",
+   "nilai": "-15,6% dari rata-rata 200 hari",
    "arah": null
   },
   {
@@ -57,20 +57,20 @@
  "riwayat": {
   "1 tahun": {
    "semua": {
-    "bulan": 279,
-    "tengah": 0.132305,
-    "bawah": -0.018898,
-    "atas": 0.386084,
-    "naik": 0.853047,
-    "balik_modal": 0.46595
+    "bulan": 280,
+    "tengah": 0.131778,
+    "bawah": -0.022508,
+    "atas": 0.385304,
+    "naik": 0.85,
+    "balik_modal": 0.464286
    },
    "mendukung": {
-    "bulan": 107,
-    "tengah": 0.166253,
-    "bawah": -0.05084,
-    "atas": 0.383103,
-    "naik": 0.813084,
-    "balik_modal": 0.53271
+    "bulan": 108,
+    "tengah": 0.165857,
+    "bawah": -0.060162,
+    "atas": 0.382935,
+    "naik": 0.805556,
+    "balik_modal": 0.527778
    },
    "campuran": {
     "bulan": 152,
@@ -91,20 +91,20 @@
   },
   "3 tahun": {
    "semua": {
-    "bulan": 255,
-    "tengah": 0.479325,
-    "bawah": 0.070665,
-    "atas": 1.035526,
-    "naik": 0.956863,
-    "balik_modal": 0.8
+    "bulan": 256,
+    "tengah": 0.479721,
+    "bawah": 0.070704,
+    "atas": 1.047597,
+    "naik": 0.957031,
+    "balik_modal": 0.800781
    },
    "mendukung": {
-    "bulan": 94,
-    "tengah": 0.581943,
-    "bawah": 0.019923,
-    "atas": 0.940156,
-    "naik": 0.914894,
-    "balik_modal": 0.734043
+    "bulan": 95,
+    "tengah": 0.58239,
+    "bawah": 0.020181,
+    "atas": 0.942495,
+    "naik": 0.915789,
+    "balik_modal": 0.736842
    },
    "campuran": {
     "bulan": 141,
@@ -131,7 +131,7 @@
   "harga_jual_kembali": 2120000,
   "tanggal_harga": "2026-12-30",
   "impas": 0.144373,
-  "premi": 0.159451
+  "premi": 0.13911
  },
- "usia_data_manual": 1
+ "usia_data_manual": 2
 }
